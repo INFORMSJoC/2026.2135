@@ -1,0 +1,138 @@
+
+================================================================
+  Flow-based LIP solver for WS_400_k4_p005_s1_400_800.dat
+  |V|=400, |E|=800, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=400 |E|=800
+[heuristic] trying 400 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=218  start=1  terminal=235  (vertex 1, idx=0, time=0.3s)
+[heuristic]   new best: length=227  start=257  terminal=260  (vertex 257, idx=6, time=2.0s)
+[heuristic]   new best: length=232  start=258  terminal=261  (vertex 258, idx=12, time=3.8s)
+[heuristic]   new best: length=244  start=118  terminal=50  (vertex 118, idx=18, time=5.5s)
+[heuristic]   progress: 50/400 starts  best=244  time=14.7s
+[heuristic]   new best: length=245  start=314  terminal=33  (vertex 314, idx=61, time=17.9s)
+[heuristic]   new best: length=246  start=127  terminal=327  (vertex 127, idx=81, time=23.7s)
+[heuristic]   new best: length=253  start=225  terminal=20  (vertex 225, idx=91, time=26.6s)
+[heuristic]   progress: 100/400 starts  best=253  time=29.2s
+[heuristic]   progress: 150/400 starts  best=253  time=44.0s
+[heuristic]   progress: 200/400 starts  best=253  time=58.7s
+[heuristic]   progress: 250/400 starts  best=253  time=73.2s
+[heuristic]   new best: length=255  start=272  terminal=276  (vertex 272, idx=278, time=81.5s)
+[heuristic]   progress: 300/400 starts  best=255  time=87.9s
+[heuristic]   progress: 350/400 starts  best=255  time=102.6s
+[heuristic] warm-start complete: length=255  start=272  terminal=276  total_time=116.77s
+[heuristic] warm-start path: [272, 270, 269, 267, 266, 264, 262, 261, 259, 258, 256, 255, 253, 252, 250, 249, 247, 246, 244, 243, 241, 240, 238, 237, 235, 234, 233, 231, 230, 228, 227, 225, 224, 222, 221, 219, 218, 216, 215, 213, 211, 210, 209, 207, 206, 204, 203, 201, 200, 198, 197, 195, 194, 192, 190, 188, 186, 185, 183, 182, 180, 179, 177, 175, 174, 172, 171, 169, 167, 166, 164, 163, 161, 160, 158, 156, 155, 153, 152, 150, 149, 147, 145, 143, 142, 140, 139, 137, 136, 135, 133, 132, 130, 129, 127, 126, 125, 123, 122, 120, 119, 117, 116, 114, 113, 111, 110, 108, 107, 105, 104, 102, 100, 99, 97, 96, 94, 93, 91, 90, 88, 87, 85, 84, 82, 80, 81, 79, 77, 76, 74, 73, 71, 70, 68, 67, 65, 64, 62, 61, 59, 58, 56, 55, 53, 51, 49, 47, 46, 44, 43, 41, 39, 38, 36, 35, 33, 32, 30, 28, 27, 25, 23, 21, 19, 17, 16, 14, 13, 11, 10, 8, 7, 5, 4, 2, 1, 399, 398, 396, 395, 393, 391, 389, 388, 386, 385, 383, 382, 380, 379, 377, 376, 374, 373, 371, 370, 368, 367, 365, 364, 362, 361, 359, 358, 356, 355, 353, 352, 350, 349, 347, 346, 344, 343, 341, 340, 338, 336, 334, 332, 330, 329, 327, 325, 323, 322, 320, 318, 317, 315, 313, 311, 309, 308, 306, 305, 303, 301, 299, 297, 296, 294, 292, 291, 289, 288, 286, 285, 283, 282, 280, 279, 277, 276]
+
+  Heuristic: 255 vertices, valid=True, time=116.77s
+
+  Enumerating induced 4-cycles ...
+  14 induced 4-cycles  (0.001s)
+  Enumerating common-neighbor pairs ...
+  644 pairs with >= 2 common neighbors  (0.001s)
+
+  Stage 2: Flow MIP  (budget 3483s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 4000 variables, 6660 constraints
+  Warm start applied: True  (heuristic path = 255 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Tue Aug 25 04:29:49 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.4832287969999888e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 6660 rows, 4000 columns and 21032 nonzeros (Max)
+Model fingerprint: 0xc3fe4f6e
+Model has 400 linear objective coefficients
+Variable types: 2000 continuous, 2000 integer (2000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+02]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 3e+00]
+
+Loaded user MIP start with objective 255
+
+Presolve removed 336 rows and 0 columns
+Presolve time: 0.02s
+Presolved: 6324 rows, 4000 columns, 19688 nonzeros
+Variable types: 2000 continuous, 2000 integer (2000 binary)
+
+Root relaxation: objective 2.669972e+02, 5935 iterations, 0.27 seconds (0.55 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  266.99722    0 1112  255.00000  266.99722  4.70%     -    0s
+H    0     0                     256.0000000  266.99722  4.30%     -    0s
+     0     0  264.04839    0 1077  256.00000  264.04839  3.14%     -    1s
+     0     0  264.04839    0 1095  256.00000  264.04839  3.14%     -    1s
+     0     0  264.04839    0 1094  256.00000  264.04839  3.14%     -    1s
+H    0     0                     257.0000000  264.04839  2.74%     -    1s
+     0     0  264.04839    0 1093  257.00000  264.04839  2.74%     -    1s
+H    0     0                     258.0000000  264.04839  2.34%     -    1s
+H    0     0                     260.0000000  264.04839  1.56%     -    1s
+H    0     0                     261.0000000  264.04839  1.17%     -    1s
+     0     0  263.54290    0 1144  261.00000  263.54290  0.97%     -    1s
+H    0     0                     262.0000000  263.54290  0.59%     -    1s
+     0     0  263.50287    0 1119  262.00000  263.50287  0.57%     -    1s
+     0     0  263.49474    0 1117  262.00000  263.49474  0.57%     -    1s
+     0     0  263.48750    0 1099  262.00000  263.48750  0.57%     -    1s
+     0     0  263.27117    0 1124  262.00000  263.27117  0.49%     -    1s
+     0     0  263.27117    0 1126  262.00000  263.27117  0.49%     -    1s
+
+Cutting planes:
+  Gomory: 6
+  Implied bound: 1
+  MIR: 104
+  Flow cover: 702
+  Zero half: 101
+  Network: 10
+  RLT: 115
+  Relax-and-lift: 14
+  BQP: 27
+
+Explored 1 nodes (17854 simplex iterations) in 2.27 seconds (4.30 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 7: 262 261 260 ... 255
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.620000000000e+02, best bound 2.620000000000e+02, gap 0.0000%
+
+================================================================
+  SUMMARY for WS_400_k4_p005_s1_400_800.dat
+================================================================
+  |V|=400  |E|=800  bipartite=False
+  Heuristic LB           : 255 vertices  (116.77s)
+  Warm start applied     : True
+  4-cycle cuts           : 14
+  Common-neighbor cuts   : 644
+  Model                  : 4000 vars, 6660 constrs
+  Objective (LB)         : 262
+  Best bound (UB)        : 262.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 262 vertices
+  Path valid             : True
+  MIP solve time         : 2.27s
+  Total wall time        : 119.10s
+================================================================
+

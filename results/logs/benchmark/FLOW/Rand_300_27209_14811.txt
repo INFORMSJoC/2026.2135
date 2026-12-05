@@ -1,0 +1,131 @@
+
+================================================================
+  Flow-based LIP solver for Rand_300_27209_14811.dat
+  |V|=300, |E|=27209, bipartite=False
+  use_heuristic=False, valid_ineq=False
+================================================================
+
+  Stage 1: Heuristic warm start DISABLED
+  ----------------------------------------------------------
+
+  Valid inequalities DISABLED (no cuts will be added)
+
+  Stage 2: Flow MIP  (budget 3600s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 82827 variables, 137547 constraints
+  Warm start skipped  (use_heuristic=False)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Tue Apr  7 17:54:47 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5999942491999973e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 137547 rows, 82827 columns and 466153 nonzeros (Max)
+Model fingerprint: 0x1c61a962
+Model has 300 linear objective coefficients
+Variable types: 54718 continuous, 28109 integer (28109 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+Found heuristic solution: objective 2.0000000
+Presolve time: 0.67s
+Presolved: 137547 rows, 82827 columns, 466153 nonzeros
+Variable types: 54718 continuous, 28109 integer (28109 binary)
+
+Deterministic concurrent LP optimizer: primal and dual simplex (primal and dual model)
+Showing primal log only...
+
+Root relaxation presolved: 137547 rows, 82827 columns, 466153 nonzeros
+
+Concurrent spin time: 1.85s (can be avoided by choosing Method=3)
+
+Solved with primal simplex
+
+Root relaxation: objective 1.508310e+02, 29622 iterations, 4.79 seconds (8.99 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  150.83096    0 27809    2.00000  150.83096  7442%     -   18s
+H    0     0                       6.0000000  150.83096  2414%     -   71s
+H    0     0                       7.0000000  150.83096  2055%     -   72s
+H    0     0                       9.0000000  150.83096  1576%     -   72s
+H    0     0                      10.0000000  150.83096  1408%     -   72s
+H    0     0                      11.0000000  150.83096  1271%     -   73s
+     0     0  141.54112    0 24129   11.00000  141.54112  1187%     - 1273s
+     0     0  123.64926    0 6808   11.00000  123.64926  1024%     - 2147s
+     0     0  110.70458    0 2971   11.00000  110.70458   906%     - 2371s
+     0     0  110.70458    0 2573   11.00000  110.70458   906%     - 2440s
+     0     0  110.70458    0 1827   11.00000  110.70458   906%     - 2526s
+     0     0  110.70458    0 1888   11.00000  110.70458   906%     - 2546s
+     0     0  110.70458    0 1852   11.00000  110.70458   906%     - 2632s
+     0     0  110.70458    0 2015   11.00000  110.70458   906%     - 2694s
+     0     0  110.70458    0 2171   11.00000  110.70458   906%     - 2751s
+     0     0  110.70458    0 2268   11.00000  110.70458   906%     - 2809s
+     0     0  110.59787    0 2519   11.00000  110.59787   905%     - 2876s
+     0     0  110.50247    0 2556   11.00000  110.50247   905%     - 2902s
+     0     0  109.99730    0 2773   11.00000  109.99730   900%     - 3008s
+     0     0  107.22285    0 2985   11.00000  107.22285   875%     - 3078s
+     0     0  107.22285    0 3174   11.00000  107.22285   875%     - 3130s
+     0     0  107.22285    0 3339   11.00000  107.22285   875%     - 3149s
+     0     0  107.22285    0 3285   11.00000  107.22285   875%     - 3152s
+     0     0  107.22285    0 3374   11.00000  107.22285   875%     - 3163s
+     0     0  107.22285    0 3435   11.00000  107.22285   875%     - 3175s
+     0     0  107.22285    0 3470   11.00000  107.22285   875%     - 3180s
+     0     0  107.22285    0 3467   11.00000  107.22285   875%     - 3184s
+     0     0  107.22285    0 3482   11.00000  107.22285   875%     - 3186s
+     0     0  107.22285    0 3500   11.00000  107.22285   875%     - 3189s
+     0     0  105.62729    0 2946   11.00000  105.62729   860%     - 3597s
+
+Cutting planes:
+  Lift-and-project: 2
+  MIR: 41
+  Flow cover: 262
+  Zero half: 10
+  RLT: 517
+  BQP: 2362
+
+Explored 1 nodes (1238386 simplex iterations) in 3600.21 seconds (6956.15 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 6: 11 10 9 ... 2
+
+Time limit reached
+Best objective 1.100000000000e+01, best bound 1.050000000000e+02, gap 854.5455%
+
+================================================================
+  SUMMARY for Rand_300_27209_14811.dat
+================================================================
+  |V|=300  |E|=27209  bipartite=False
+  Heuristic LB           : DISABLED
+  Warm start applied     : False
+  4-cycle cuts           : 0
+  Common-neighbor cuts   : 0
+  Model                  : 82827 vars, 137547 constrs
+  Objective (LB)         : 11
+  Best bound (UB)        : 105.0000
+  MIP gap                : 854.55%
+  Gurobi status          : TIME_LIMIT
+  Path length            : 11 vertices
+  Path valid             : True
+  MIP solve time         : 3600.45s
+  Total wall time        : 3601.44s
+  Path                   : [9, 33, 50, 108, 261, 292, 69, 170, 235, 3, 288]
+================================================================
+

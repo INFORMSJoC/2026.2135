@@ -1,0 +1,611 @@
+[
+  {
+    "name": "ER_150_p002_s0_142_246",
+    "family": "er",
+    "n": 142,
+    "m": 246,
+    "density": 0.024573,
+    "connected": true,
+    "spec": {
+      "family": "er",
+      "n": 150,
+      "p": 0.02,
+      "seed": 1000
+    }
+  },
+  {
+    "name": "ER_150_p002_s1_144_232",
+    "family": "er",
+    "n": 144,
+    "m": 232,
+    "density": 0.022533,
+    "connected": true,
+    "spec": {
+      "family": "er",
+      "n": 150,
+      "p": 0.02,
+      "seed": 1001
+    }
+  },
+  {
+    "name": "ER_150_p005_s0_150_591",
+    "family": "er",
+    "n": 150,
+    "m": 591,
+    "density": 0.052886,
+    "connected": true,
+    "spec": {
+      "family": "er",
+      "n": 150,
+      "p": 0.05,
+      "seed": 1000
+    }
+  },
+  {
+    "name": "ER_150_p005_s1_150_566",
+    "family": "er",
+    "n": 150,
+    "m": 566,
+    "density": 0.050649,
+    "connected": true,
+    "spec": {
+      "family": "er",
+      "n": 150,
+      "p": 0.05,
+      "seed": 1001
+    }
+  },
+  {
+    "name": "ER_150_p015_s0_150_1707",
+    "family": "er",
+    "n": 150,
+    "m": 1707,
+    "density": 0.152752,
+    "connected": true,
+    "spec": {
+      "family": "er",
+      "n": 150,
+      "p": 0.15,
+      "seed": 1000
+    }
+  },
+  {
+    "name": "ER_150_p015_s1_150_1724",
+    "family": "er",
+    "n": 150,
+    "m": 1724,
+    "density": 0.154273,
+    "connected": true,
+    "spec": {
+      "family": "er",
+      "n": 150,
+      "p": 0.15,
+      "seed": 1001
+    }
+  },
+  {
+    "name": "ER_250_p002_s0_248_634",
+    "family": "er",
+    "n": 248,
+    "m": 634,
+    "density": 0.0207,
+    "connected": true,
+    "spec": {
+      "family": "er",
+      "n": 250,
+      "p": 0.02,
+      "seed": 1000
+    }
+  },
+  {
+    "name": "ER_250_p002_s1_250_660",
+    "family": "er",
+    "n": 250,
+    "m": 660,
+    "density": 0.021205,
+    "connected": true,
+    "spec": {
+      "family": "er",
+      "n": 250,
+      "p": 0.02,
+      "seed": 1001
+    }
+  },
+  {
+    "name": "ER_250_p005_s0_250_1581",
+    "family": "er",
+    "n": 250,
+    "m": 1581,
+    "density": 0.050795,
+    "connected": true,
+    "spec": {
+      "family": "er",
+      "n": 250,
+      "p": 0.05,
+      "seed": 1000
+    }
+  },
+  {
+    "name": "ER_250_p005_s1_250_1556",
+    "family": "er",
+    "n": 250,
+    "m": 1556,
+    "density": 0.049992,
+    "connected": true,
+    "spec": {
+      "family": "er",
+      "n": 250,
+      "p": 0.05,
+      "seed": 1001
+    }
+  },
+  {
+    "name": "ER_250_p015_s0_250_4728",
+    "family": "er",
+    "n": 250,
+    "m": 4728,
+    "density": 0.151904,
+    "connected": true,
+    "spec": {
+      "family": "er",
+      "n": 250,
+      "p": 0.15,
+      "seed": 1000
+    }
+  },
+  {
+    "name": "ER_250_p015_s1_250_4700",
+    "family": "er",
+    "n": 250,
+    "m": 4700,
+    "density": 0.151004,
+    "connected": true,
+    "spec": {
+      "family": "er",
+      "n": 250,
+      "p": 0.15,
+      "seed": 1001
+    }
+  },
+  {
+    "name": "WS_200_k4_p005_s0_200_400",
+    "family": "ws",
+    "n": 200,
+    "m": 400,
+    "density": 0.020101,
+    "connected": true,
+    "spec": {
+      "family": "ws",
+      "n": 200,
+      "k": 4,
+      "p": 0.05,
+      "seed": 2000
+    }
+  },
+  {
+    "name": "WS_200_k4_p005_s1_200_400",
+    "family": "ws",
+    "n": 200,
+    "m": 400,
+    "density": 0.020101,
+    "connected": true,
+    "spec": {
+      "family": "ws",
+      "n": 200,
+      "k": 4,
+      "p": 0.05,
+      "seed": 2001
+    }
+  },
+  {
+    "name": "WS_200_k6_p01_s0_200_600",
+    "family": "ws",
+    "n": 200,
+    "m": 600,
+    "density": 0.030151,
+    "connected": true,
+    "spec": {
+      "family": "ws",
+      "n": 200,
+      "k": 6,
+      "p": 0.1,
+      "seed": 2000
+    }
+  },
+  {
+    "name": "WS_200_k6_p01_s1_200_600",
+    "family": "ws",
+    "n": 200,
+    "m": 600,
+    "density": 0.030151,
+    "connected": true,
+    "spec": {
+      "family": "ws",
+      "n": 200,
+      "k": 6,
+      "p": 0.1,
+      "seed": 2001
+    }
+  },
+  {
+    "name": "WS_400_k4_p005_s0_400_800",
+    "family": "ws",
+    "n": 400,
+    "m": 800,
+    "density": 0.010025,
+    "connected": true,
+    "spec": {
+      "family": "ws",
+      "n": 400,
+      "k": 4,
+      "p": 0.05,
+      "seed": 2000
+    }
+  },
+  {
+    "name": "WS_400_k4_p005_s1_400_800",
+    "family": "ws",
+    "n": 400,
+    "m": 800,
+    "density": 0.010025,
+    "connected": true,
+    "spec": {
+      "family": "ws",
+      "n": 400,
+      "k": 4,
+      "p": 0.05,
+      "seed": 2001
+    }
+  },
+  {
+    "name": "WS_400_k6_p01_s0_400_1200",
+    "family": "ws",
+    "n": 400,
+    "m": 1200,
+    "density": 0.015038,
+    "connected": true,
+    "spec": {
+      "family": "ws",
+      "n": 400,
+      "k": 6,
+      "p": 0.1,
+      "seed": 2000
+    }
+  },
+  {
+    "name": "WS_400_k6_p01_s1_400_1200",
+    "family": "ws",
+    "n": 400,
+    "m": 1200,
+    "density": 0.015038,
+    "connected": true,
+    "spec": {
+      "family": "ws",
+      "n": 400,
+      "k": 6,
+      "p": 0.1,
+      "seed": 2001
+    }
+  },
+  {
+    "name": "RGG_200_r012_s0_198_771",
+    "family": "rgg",
+    "n": 198,
+    "m": 771,
+    "density": 0.039532,
+    "connected": true,
+    "spec": {
+      "family": "rgg",
+      "n": 200,
+      "radius": 0.12,
+      "seed": 3000
+    }
+  },
+  {
+    "name": "RGG_200_r012_s1_200_795",
+    "family": "rgg",
+    "n": 200,
+    "m": 795,
+    "density": 0.03995,
+    "connected": true,
+    "spec": {
+      "family": "rgg",
+      "n": 200,
+      "radius": 0.12,
+      "seed": 3001
+    }
+  },
+  {
+    "name": "RGG_300_r01_s0_299_1255",
+    "family": "rgg",
+    "n": 299,
+    "m": 1255,
+    "density": 0.02817,
+    "connected": true,
+    "spec": {
+      "family": "rgg",
+      "n": 300,
+      "radius": 0.1,
+      "seed": 3000
+    }
+  },
+  {
+    "name": "RGG_300_r01_s1_300_1244",
+    "family": "rgg",
+    "n": 300,
+    "m": 1244,
+    "density": 0.027737,
+    "connected": true,
+    "spec": {
+      "family": "rgg",
+      "n": 300,
+      "radius": 0.1,
+      "seed": 3001
+    }
+  },
+  {
+    "name": "RGG_500_r0075_s0_483_1956",
+    "family": "rgg",
+    "n": 483,
+    "m": 1956,
+    "density": 0.016804,
+    "connected": true,
+    "spec": {
+      "family": "rgg",
+      "n": 500,
+      "radius": 0.075,
+      "seed": 3000
+    }
+  },
+  {
+    "name": "RGG_500_r0075_s1_499_1961",
+    "family": "rgg",
+    "n": 499,
+    "m": 1961,
+    "density": 0.015783,
+    "connected": true,
+    "spec": {
+      "family": "rgg",
+      "n": 500,
+      "radius": 0.075,
+      "seed": 3001
+    }
+  },
+  {
+    "name": "REG_200_d3_s0_200_300",
+    "family": "reg",
+    "n": 200,
+    "m": 300,
+    "density": 0.015075,
+    "connected": true,
+    "spec": {
+      "family": "reg",
+      "n": 200,
+      "d": 3,
+      "seed": 4000
+    }
+  },
+  {
+    "name": "REG_200_d3_s1_200_300",
+    "family": "reg",
+    "n": 200,
+    "m": 300,
+    "density": 0.015075,
+    "connected": true,
+    "spec": {
+      "family": "reg",
+      "n": 200,
+      "d": 3,
+      "seed": 4001
+    }
+  },
+  {
+    "name": "REG_200_d4_s0_200_400",
+    "family": "reg",
+    "n": 200,
+    "m": 400,
+    "density": 0.020101,
+    "connected": true,
+    "spec": {
+      "family": "reg",
+      "n": 200,
+      "d": 4,
+      "seed": 4000
+    }
+  },
+  {
+    "name": "REG_200_d4_s1_200_400",
+    "family": "reg",
+    "n": 200,
+    "m": 400,
+    "density": 0.020101,
+    "connected": true,
+    "spec": {
+      "family": "reg",
+      "n": 200,
+      "d": 4,
+      "seed": 4001
+    }
+  },
+  {
+    "name": "REG_300_d3_s0_300_450",
+    "family": "reg",
+    "n": 300,
+    "m": 450,
+    "density": 0.010033,
+    "connected": true,
+    "spec": {
+      "family": "reg",
+      "n": 300,
+      "d": 3,
+      "seed": 4000
+    }
+  },
+  {
+    "name": "REG_300_d3_s1_300_450",
+    "family": "reg",
+    "n": 300,
+    "m": 450,
+    "density": 0.010033,
+    "connected": true,
+    "spec": {
+      "family": "reg",
+      "n": 300,
+      "d": 3,
+      "seed": 4001
+    }
+  },
+  {
+    "name": "GRID_15_15_225_420",
+    "family": "grid",
+    "n": 225,
+    "m": 420,
+    "density": 0.016667,
+    "connected": true,
+    "spec": {
+      "family": "grid",
+      "rows": 15,
+      "cols": 15
+    }
+  },
+  {
+    "name": "GRID_20_20_400_760",
+    "family": "grid",
+    "n": 400,
+    "m": 760,
+    "density": 0.009524,
+    "connected": true,
+    "spec": {
+      "family": "grid",
+      "rows": 20,
+      "cols": 20
+    }
+  },
+  {
+    "name": "GRID_25_25_625_1200",
+    "family": "grid",
+    "n": 625,
+    "m": 1200,
+    "density": 0.006154,
+    "connected": true,
+    "spec": {
+      "family": "grid",
+      "rows": 25,
+      "cols": 25
+    }
+  },
+  {
+    "name": "CUBE_7_128_448",
+    "family": "cube",
+    "n": 128,
+    "m": 448,
+    "density": 0.055118,
+    "connected": true,
+    "spec": {
+      "family": "cube",
+      "k": 7
+    }
+  },
+  {
+    "name": "CUBE_8_256_1024",
+    "family": "cube",
+    "n": 256,
+    "m": 1024,
+    "density": 0.031373,
+    "connected": true,
+    "spec": {
+      "family": "cube",
+      "k": 8
+    }
+  },
+  {
+    "name": "CUBE_10_1024_5120",
+    "family": "cube",
+    "n": 1024,
+    "m": 5120,
+    "density": 0.009775,
+    "connected": true,
+    "spec": {
+      "family": "cube",
+      "k": 10
+    }
+  },
+  {
+    "name": "TREE_200_s0_200_199",
+    "family": "tree",
+    "n": 200,
+    "m": 199,
+    "density": 0.01,
+    "connected": true,
+    "spec": {
+      "family": "tree",
+      "n": 200,
+      "seed": 5000
+    }
+  },
+  {
+    "name": "TREE_200_s1_200_199",
+    "family": "tree",
+    "n": 200,
+    "m": 199,
+    "density": 0.01,
+    "connected": true,
+    "spec": {
+      "family": "tree",
+      "n": 200,
+      "seed": 5001
+    }
+  },
+  {
+    "name": "TREE_500_s0_500_499",
+    "family": "tree",
+    "n": 500,
+    "m": 499,
+    "density": 0.004,
+    "connected": true,
+    "spec": {
+      "family": "tree",
+      "n": 500,
+      "seed": 5000
+    }
+  },
+  {
+    "name": "TREE_500_s1_500_499",
+    "family": "tree",
+    "n": 500,
+    "m": 499,
+    "density": 0.004,
+    "connected": true,
+    "spec": {
+      "family": "tree",
+      "n": 500,
+      "seed": 5001
+    }
+  },
+  {
+    "name": "CAVE_20_8_160_560",
+    "family": "caveman",
+    "n": 160,
+    "m": 560,
+    "density": 0.044025,
+    "connected": true,
+    "spec": {
+      "family": "caveman",
+      "cliques": 20,
+      "size": 8
+    }
+  },
+  {
+    "name": "CAVE_30_6_180_450",
+    "family": "caveman",
+    "n": 180,
+    "m": 450,
+    "density": 0.027933,
+    "connected": true,
+    "spec": {
+      "family": "caveman",
+      "cliques": 30,
+      "size": 6
+    }
+  }
+]

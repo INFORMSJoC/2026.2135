@@ -1,0 +1,63 @@
+
+Gurobi 13.0.0 (win64) logging started Wed Aug 26 13:27:52 2026
+
+Set parameter TimeLimit to value 3600
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Set parameter LazyConstraints to value 1
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3600
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+LazyConstraints  1
+
+Optimize a model with 194 rows, 92 columns and 559 nonzeros (Max)
+Model fingerprint: 0x86101450
+Model has 20 linear objective coefficients
+Variable types: 0 continuous, 92 integer (92 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+Found heuristic solution: objective 5.0000000
+Presolve time: 0.00s
+Presolved: 194 rows, 92 columns, 559 nonzeros
+Variable types: 0 continuous, 92 integer (92 binary)
+
+Root relaxation: objective 1.235294e+01, 132 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   12.35294    0   47    5.00000   12.35294   147%     -    0s
+H    0     0                       6.0000000   12.35294   106%     -    0s
+     0     0   12.35294    0   47    6.00000   12.35294   106%     -    0s
+     0     0   11.25000    0   45    6.00000   11.25000  87.5%     -    0s
+     0     0   10.85000    0   44    6.00000   10.85000  80.8%     -    0s
+H    0     0                       9.0000000   10.85000  20.6%     -    0s
+H    0     0                      10.0000000   10.85000  8.50%     -    0s
+     0     0   10.85000    0   44   10.00000   10.85000  8.50%     -    0s
+
+Cutting planes:
+  Gomory: 1
+  Zero half: 6
+  RLT: 7
+  BQP: 4
+  Lazy constraints: 1
+
+Explored 1 nodes (211 simplex iterations) in 0.02 seconds (0.01 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 4: 10 9 6 5 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.000000000000e+01, best bound 1.000000000000e+01, gap 0.0000%
+
+User-callback calls 147, time in user-callback 0.00 sec

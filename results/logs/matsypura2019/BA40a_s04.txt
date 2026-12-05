@@ -1,0 +1,103 @@
+
+================================================================
+  Flow-based LIP solver for BA40a_s04.dat
+  |V|=40, |E|=76, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=40 |E|=76
+[heuristic] trying 40 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=10  start=2  terminal=37  (vertex 2, idx=0, time=0.0s)
+[heuristic]   new best: length=13  start=8  terminal=38  (vertex 8, idx=1, time=0.0s)
+[heuristic]   new best: length=15  start=10  terminal=38  (vertex 10, idx=2, time=0.0s)
+[heuristic]   new best: length=16  start=11  terminal=38  (vertex 11, idx=3, time=0.0s)
+[heuristic]   new best: length=17  start=23  terminal=38  (vertex 23, idx=12, time=0.1s)
+[heuristic]   new best: length=18  start=25  terminal=38  (vertex 25, idx=13, time=0.2s)
+[heuristic] warm-start complete: length=18  start=25  terminal=38  total_time=0.43s
+[heuristic] warm-start path: [25, 24, 11, 31, 35, 19, 36, 9, 32, 7, 10, 22, 13, 17, 15, 39, 14, 38]
+
+  Heuristic: 18 vertices, valid=True, time=0.43s
+
+  Enumerating induced 4-cycles ...
+  25 induced 4-cycles  (0.000s)
+  Enumerating common-neighbor pairs ...
+  71 pairs with >= 2 common neighbors  (0.002s)
+
+  Stage 2: Flow MIP  (budget 3600s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 388 variables, 678 constraints
+  Warm start applied: True  (heuristic path = 18 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Wed Aug 26 14:20:26 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5995675036000030e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 678 rows, 388 columns and 2171 nonzeros (Max)
+Model fingerprint: 0x44973975
+Model has 40 linear objective coefficients
+Variable types: 192 continuous, 196 integer (196 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 9e+00]
+
+Loaded user MIP start with objective 18
+
+Presolve removed 39 rows and 2 columns
+Presolve time: 0.00s
+Presolved: 639 rows, 386 columns, 2022 nonzeros
+Variable types: 192 continuous, 194 integer (194 binary)
+
+Root relaxation: cutoff, 348 iterations, 0.02 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0     cutoff    0        18.00000   18.00000  0.00%     -    0s
+
+Explored 1 nodes (348 simplex iterations) in 0.02 seconds (0.01 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 18 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.800000000000e+01, best bound 1.800000000000e+01, gap 0.0000%
+
+================================================================
+  SUMMARY for BA40a_s04.dat
+================================================================
+  |V|=40  |E|=76  bipartite=False
+  Heuristic LB           : 18 vertices  (0.43s)
+  Warm start applied     : True
+  4-cycle cuts           : 25
+  Common-neighbor cuts   : 71
+  Model                  : 388 vars, 678 constrs
+  Objective (LB)         : 18
+  Best bound (UB)        : 18.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 18 vertices
+  Path valid             : True
+  MIP solve time         : 0.01s
+  Total wall time        : 0.45s
+  Path                   : [25, 24, 11, 31, 35, 19, 36, 9, 32, 7, 10, 22, 13, 17, 15, 39, 14, 38]
+================================================================
+

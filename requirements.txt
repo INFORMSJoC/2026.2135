@@ -1,0 +1,5 @@
+gurobipy>=10.0
+networkx>=2.8
+pandas>=1.5
+openpyxl>=3.0
+ortools>=9.6  # optional: CP-SAT post-processing of the heuristic on dense graphs

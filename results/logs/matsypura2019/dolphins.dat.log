@@ -1,0 +1,6 @@
+Solving instance dolphins.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True
+Done. Objective=24  Gap=0.00%  Status=2  Lazycuts=25  4cycles=59  CNcuts=219  Time=2.8s  Results -> results/results_matsypura2019_CUT_H_V.xlsx

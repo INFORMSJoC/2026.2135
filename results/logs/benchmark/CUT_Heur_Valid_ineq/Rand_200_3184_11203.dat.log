@@ -1,0 +1,6 @@
+Solving instance Rand_200_3184_11203.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True
+Done. Objective=36  Gap=86.11%  Status=9  Lazycuts=0  4cycles=88697  CNcuts=19239  Time=3600.7s  Results -> results/results_CUT_Heur_Valid_ineq.xlsx

@@ -1,0 +1,143 @@
+
+================================================================
+  Flow-based LIP solver for mg-godfather2.dat
+  |V|=78, |E|=219, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=78 |E|=219
+[heuristic] trying 78 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=13  start=16  terminal=0  (vertex 16, idx=0, time=0.0s)
+[heuristic]   new best: length=17  start=75  terminal=64  (vertex 75, idx=4, time=0.1s)
+[heuristic]   new best: length=18  start=0  terminal=64  (vertex 0, idx=5, time=0.1s)
+[heuristic]   progress: 50/78 starts  best=18  time=0.8s
+[heuristic] warm-start complete: length=18  start=0  terminal=64  total_time=1.11s
+[heuristic] warm-start path: [0, 27, 24, 17, 69, 67, 35, 30, 36, 57, 11, 41, 59, 34, 61, 51, 62, 64]
+
+  Heuristic: 18 vertices, valid=True, time=1.11s
+
+  Enumerating induced 4-cycles ...
+  16 induced 4-cycles  (0.000s)
+  Enumerating common-neighbor pairs ...
+  483 pairs with >= 2 common neighbors  (0.003s)
+
+  Stage 2: Flow MIP  (budget 3599s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 969 variables, 1986 constraints
+  Warm start applied: True  (heuristic path = 18 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Thu Aug 27 05:57:36 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3598.8855052
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 1986 rows, 969 columns and 7246 nonzeros (Max)
+Model fingerprint: 0x833a3679
+Model has 78 linear objective coefficients
+Variable types: 516 continuous, 453 integer (453 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 8e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 3e+01]
+
+Loaded user MIP start with objective 18
+
+Presolve removed 77 rows and 16 columns
+Presolve time: 0.02s
+Presolved: 1909 rows, 953 columns, 6992 nonzeros
+Variable types: 516 continuous, 437 integer (437 binary)
+
+Root relaxation: objective 3.700000e+01, 799 iterations, 0.02 seconds (0.02 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   37.00000    0  110   18.00000   37.00000   106%     -    0s
+     0     0   30.36752    0  143   18.00000   30.36752  68.7%     -    0s
+     0     0   30.27653    0  157   18.00000   30.27653  68.2%     -    0s
+     0     0   30.27261    0  158   18.00000   30.27261  68.2%     -    0s
+     0     0   30.27091    0  156   18.00000   30.27091  68.2%     -    0s
+     0     0   28.92954    0  155   18.00000   28.92954  60.7%     -    0s
+     0     0   28.66827    0  172   18.00000   28.66827  59.3%     -    0s
+     0     0   28.52262    0  175   18.00000   28.52262  58.5%     -    0s
+     0     0   28.49085    0  182   18.00000   28.49085  58.3%     -    0s
+     0     0   28.45221    0  185   18.00000   28.45221  58.1%     -    0s
+     0     0   28.45192    0  190   18.00000   28.45192  58.1%     -    0s
+     0     0   27.59216    0  173   18.00000   27.59216  53.3%     -    0s
+     0     0   27.40452    0  165   18.00000   27.40452  52.2%     -    0s
+     0     0   27.31620    0  180   18.00000   27.31620  51.8%     -    0s
+     0     0   27.27516    0  190   18.00000   27.27516  51.5%     -    0s
+     0     0   27.27016    0  185   18.00000   27.27016  51.5%     -    0s
+     0     0   27.26565    0  187   18.00000   27.26565  51.5%     -    0s
+     0     0   27.26526    0  182   18.00000   27.26526  51.5%     -    0s
+     0     0   25.72328    0  184   18.00000   25.72328  42.9%     -    0s
+     0     0   25.72328    0  179   18.00000   25.72328  42.9%     -    0s
+     0     0   24.77599    0  177   18.00000   24.77599  37.6%     -    0s
+     0     0   24.77599    0  186   18.00000   24.77599  37.6%     -    0s
+     0     0   24.77599    0  183   18.00000   24.77599  37.6%     -    0s
+     0     0   24.77599    0  183   18.00000   24.77599  37.6%     -    0s
+     0     0   24.77599    0  178   18.00000   24.77599  37.6%     -    0s
+     0     0   24.77599    0  184   18.00000   24.77599  37.6%     -    0s
+     0     0   24.77599    0  184   18.00000   24.77599  37.6%     -    0s
+     0     0   24.65694    0  177   18.00000   24.65694  37.0%     -    0s
+     0     0   24.65694    0  172   18.00000   24.65694  37.0%     -    0s
+     0     2   24.65694    0  172   18.00000   24.65694  37.0%     -    0s
+
+Cutting planes:
+  Gomory: 8
+  Lift-and-project: 3
+  Cover: 9
+  Implied bound: 12
+  MIR: 60
+  Flow cover: 155
+  Zero half: 89
+  Network: 5
+  RLT: 49
+  Relax-and-lift: 7
+  BQP: 22
+
+Explored 688 nodes (50111 simplex iterations) in 1.40 seconds (2.10 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 18 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.800000000000e+01, best bound 1.800000000000e+01, gap 0.0000%
+
+================================================================
+  SUMMARY for mg-godfather2.dat
+================================================================
+  |V|=78  |E|=219  bipartite=False
+  Heuristic LB           : 18 vertices  (1.11s)
+  Warm start applied     : True
+  4-cycle cuts           : 16
+  Common-neighbor cuts   : 483
+  Model                  : 969 vars, 1986 constrs
+  Objective (LB)         : 18
+  Best bound (UB)        : 18.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 18 vertices
+  Path valid             : True
+  MIP solve time         : 1.40s
+  Total wall time        : 2.53s
+  Path                   : [0, 27, 24, 17, 69, 67, 35, 30, 36, 57, 11, 41, 59, 34, 61, 51, 62, 64]
+================================================================
+

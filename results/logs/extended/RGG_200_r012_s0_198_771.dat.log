@@ -1,0 +1,6 @@
+Solving instance RGG_200_r012_s0_198_771.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True
+Done. Objective=76  Gap=11.84%  Status=9  Lazycuts=1716  4cycles=61  CNcuts=1407  Time=3601.1s  Results -> results/results_ext_CUT_H_V.xlsx

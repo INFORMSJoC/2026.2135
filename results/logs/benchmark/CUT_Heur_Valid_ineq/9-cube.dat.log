@@ -1,0 +1,6 @@
+Solving instance 9-cube.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True
+Done. Objective=171  Gap=66.08%  Status=9  Lazycuts=14  4cycles=4608  CNcuts=9216  Time=3600.8s  Results -> results/results_CUT_Heur_Valid_ineq.xlsx

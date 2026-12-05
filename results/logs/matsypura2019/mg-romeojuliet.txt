@@ -1,0 +1,130 @@
+
+================================================================
+  Flow-based LIP solver for mg-romeojuliet.dat
+  |V|=41, |E|=120, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=41 |E|=120
+[heuristic] trying 41 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=8  start=19  terminal=22  (vertex 19, idx=0, time=0.0s)
+[heuristic]   new best: length=9  start=22  terminal=17  (vertex 22, idx=1, time=0.0s)
+[heuristic] warm-start complete: length=9  start=22  terminal=17  total_time=0.28s
+[heuristic] warm-start path: [22, 5, 15, 11, 14, 2, 24, 0, 17]
+
+  Heuristic: 9 vertices, valid=True, time=0.28s
+
+  Enumerating induced 4-cycles ...
+  14 induced 4-cycles  (0.000s)
+  Enumerating common-neighbor pairs ...
+  290 pairs with >= 2 common neighbors  (0.002s)
+
+  Stage 2: Flow MIP  (budget 3600s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 524 variables, 1111 constraints
+  Warm start applied: True  (heuristic path = 9 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Thu Aug 27 06:55:54 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5997122497999953e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 1111 rows, 524 columns and 4053 nonzeros (Max)
+Model fingerprint: 0x8dee0dcd
+Model has 41 linear objective coefficients
+Variable types: 281 continuous, 243 integer (243 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+01]
+
+Loaded user MIP start with objective 9
+
+Presolve removed 24 rows and 10 columns
+Presolve time: 0.02s
+Presolved: 1087 rows, 514 columns, 3992 nonzeros
+Variable types: 281 continuous, 233 integer (233 binary)
+
+Root relaxation: objective 1.823077e+01, 402 iterations, 0.00 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   18.23077    0   91    9.00000   18.23077   103%     -    0s
+     0     0   13.81987    0   51    9.00000   13.81987  53.6%     -    0s
+     0     0   13.00000    0   73    9.00000   13.00000  44.4%     -    0s
+     0     0   13.00000    0   61    9.00000   13.00000  44.4%     -    0s
+     0     0   13.00000    0   75    9.00000   13.00000  44.4%     -    0s
+     0     0   13.00000    0   67    9.00000   13.00000  44.4%     -    0s
+     0     0   13.00000    0   87    9.00000   13.00000  44.4%     -    0s
+     0     0   13.00000    0   79    9.00000   13.00000  44.4%     -    0s
+     0     0   13.00000    0   80    9.00000   13.00000  44.4%     -    0s
+     0     0   13.00000    0   79    9.00000   13.00000  44.4%     -    0s
+     0     0   13.00000    0   78    9.00000   13.00000  44.4%     -    0s
+     0     0   13.00000    0   80    9.00000   13.00000  44.4%     -    0s
+     0     0   13.00000    0   92    9.00000   13.00000  44.4%     -    0s
+     0     0   13.00000    0   79    9.00000   13.00000  44.4%     -    0s
+     0     0   12.98068    0   78    9.00000   12.98068  44.2%     -    0s
+     0     0   12.90698    0   81    9.00000   12.90698  43.4%     -    0s
+     0     0   12.90698    0   79    9.00000   12.90698  43.4%     -    0s
+     0     0   12.90698    0   83    9.00000   12.90698  43.4%     -    0s
+     0     0   12.90698    0   84    9.00000   12.90698  43.4%     -    0s
+     0     0   12.90476    0   90    9.00000   12.90476  43.4%     -    0s
+     0     0   12.90476    0   85    9.00000   12.90476  43.4%     -    0s
+     0     2   12.90476    0   85    9.00000   12.90476  43.4%     -    0s
+
+Cutting planes:
+  Gomory: 7
+  Cover: 4
+  MIR: 8
+  Flow cover: 41
+  Zero half: 20
+  Network: 5
+  RLT: 24
+  BQP: 22
+
+Explored 97 nodes (8126 simplex iterations) in 0.42 seconds (0.53 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 9 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 9.000000000000e+00, best bound 9.000000000000e+00, gap 0.0000%
+
+================================================================
+  SUMMARY for mg-romeojuliet.dat
+================================================================
+  |V|=41  |E|=120  bipartite=False
+  Heuristic LB           : 9 vertices  (0.28s)
+  Warm start applied     : True
+  4-cycle cuts           : 14
+  Common-neighbor cuts   : 290
+  Model                  : 524 vars, 1111 constrs
+  Objective (LB)         : 9
+  Best bound (UB)        : 9.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 9 vertices
+  Path valid             : True
+  MIP solve time         : 0.41s
+  Total wall time        : 0.71s
+  Path                   : [17, 0, 24, 2, 14, 11, 15, 5, 22]
+================================================================
+

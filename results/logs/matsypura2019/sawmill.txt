@@ -1,0 +1,120 @@
+
+================================================================
+  Flow-based LIP solver for sawmill.dat
+  |V|=36, |E|=62, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=36 |E|=62
+[heuristic] trying 36 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=18  start=0  terminal=13  (vertex 0, idx=0, time=0.0s)
+[heuristic] warm-start complete: length=18  start=0  terminal=13  total_time=0.37s
+[heuristic] warm-start path: [0, 11, 35, 1, 2, 31, 32, 33, 29, 26, 24, 15, 19, 5, 7, 8, 12, 13]
+
+  Heuristic: 18 vertices, valid=True, time=0.37s
+
+  Enumerating induced 4-cycles ...
+  9 induced 4-cycles  (0.000s)
+  Enumerating common-neighbor pairs ...
+  33 pairs with >= 2 common neighbors  (0.000s)
+
+  Stage 2: Flow MIP  (budget 3600s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 330 variables, 534 constraints
+  Warm start applied: True  (heuristic path = 18 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Thu Aug 27 06:57:10 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5996323993000115e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 534 rows, 330 columns and 1660 nonzeros (Max)
+Model fingerprint: 0xe4e2afc7
+Model has 36 linear objective coefficients
+Variable types: 160 continuous, 170 integer (170 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 7e+00]
+
+Loaded user MIP start with objective 18
+
+Presolve removed 35 rows and 10 columns
+Presolve time: 0.00s
+Presolved: 499 rows, 320 columns, 1555 nonzeros
+Variable types: 160 continuous, 160 integer (160 binary)
+
+Root relaxation: objective 2.144444e+01, 285 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   21.44444    0   69   18.00000   21.44444  19.1%     -    0s
+     0     0   19.97392    0   84   18.00000   19.97392  11.0%     -    0s
+     0     0   19.96841    0   82   18.00000   19.96841  10.9%     -    0s
+     0     0   19.96792    0   80   18.00000   19.96792  10.9%     -    0s
+     0     0   19.96792    0   80   18.00000   19.96792  10.9%     -    0s
+     0     0   19.47917    0   78   18.00000   19.47917  8.22%     -    0s
+     0     0   19.47917    0   70   18.00000   19.47917  8.22%     -    0s
+     0     0   19.43590    0   67   18.00000   19.43590  7.98%     -    0s
+     0     0   19.42857    0   68   18.00000   19.42857  7.94%     -    0s
+     0     0   19.42857    0   58   18.00000   19.42857  7.94%     -    0s
+     0     0   19.38797    0   58   18.00000   19.38797  7.71%     -    0s
+     0     0   19.33324    0   57   18.00000   19.33324  7.41%     -    0s
+     0     0     cutoff    0        18.00000   18.00000  0.00%     -    0s
+
+Cutting planes:
+  Gomory: 2
+  Cover: 3
+  Implied bound: 2
+  Flow cover: 27
+  Zero half: 7
+  Network: 1
+  RLT: 5
+  BQP: 1
+
+Explored 1 nodes (855 simplex iterations) in 0.05 seconds (0.05 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 18 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.800000000000e+01, best bound 1.800000000000e+01, gap 0.0000%
+
+================================================================
+  SUMMARY for sawmill.dat
+================================================================
+  |V|=36  |E|=62  bipartite=False
+  Heuristic LB           : 18 vertices  (0.37s)
+  Warm start applied     : True
+  4-cycle cuts           : 9
+  Common-neighbor cuts   : 33
+  Model                  : 330 vars, 534 constrs
+  Objective (LB)         : 18
+  Best bound (UB)        : 18.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 18 vertices
+  Path valid             : True
+  MIP solve time         : 0.05s
+  Total wall time        : 0.42s
+  Path                   : [0, 11, 35, 1, 2, 31, 32, 33, 29, 26, 24, 15, 19, 5, 7, 8, 12, 13]
+================================================================
+

@@ -1,0 +1,148 @@
+
+================================================================
+  Flow-based LIP solver for huck.dat
+  |V|=69, |E|=297, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=69 |E|=297
+[heuristic] trying 69 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=8  start=5  terminal=29  (vertex 5, idx=0, time=0.0s)
+[heuristic]   new best: length=9  start=29  terminal=46  (vertex 29, idx=5, time=0.1s)
+[heuristic]   progress: 50/69 starts  best=9  time=0.5s
+[heuristic] warm-start complete: length=9  start=29  terminal=46  total_time=0.61s
+[heuristic] warm-start path: [29, 64, 0, 14, 35, 16, 24, 45, 46]
+
+  Heuristic: 9 vertices, valid=True, time=0.61s
+
+  Enumerating induced 4-cycles ...
+  11 induced 4-cycles  (0.001s)
+  Enumerating common-neighbor pairs ...
+  627 pairs with >= 2 common neighbors  (0.003s)
+
+  Stage 2: Flow MIP  (budget 3599s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 1167 variables, 2470 constraints
+  Warm start applied: True  (heuristic path = 9 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Thu Aug 27 05:30:16 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5993811538000009e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 2470 rows, 1167 columns and 10212 nonzeros (Max)
+Model fingerprint: 0x68058432
+Model has 69 linear objective coefficients
+Variable types: 663 continuous, 504 integer (504 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 4e+01]
+
+Loaded user MIP start with objective 9
+
+Presolve removed 28 rows and 10 columns
+Presolve time: 0.02s
+Presolved: 2442 rows, 1157 columns, 10135 nonzeros
+Variable types: 663 continuous, 494 integer (494 binary)
+
+Root relaxation: objective 3.545510e+01, 1011 iterations, 0.02 seconds (0.04 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   35.45510    0  222    9.00000   35.45510   294%     -    0s
+     0     0   27.00135    0  226    9.00000   27.00135   200%     -    0s
+     0     0   26.87336    0  226    9.00000   26.87336   199%     -    0s
+     0     0   26.00905    0  218    9.00000   26.00905   189%     -    0s
+     0     0   25.81199    0  211    9.00000   25.81199   187%     -    0s
+     0     0   25.72381    0  212    9.00000   25.72381   186%     -    0s
+     0     0   25.72381    0  212    9.00000   25.72381   186%     -    0s
+     0     0   25.72381    0  214    9.00000   25.72381   186%     -    0s
+     0     0   25.70000    0  216    9.00000   25.70000   186%     -    0s
+     0     0   25.52322    0  219    9.00000   25.52322   184%     -    0s
+     0     0   25.52322    0  222    9.00000   25.52322   184%     -    0s
+     0     0   24.97336    0  216    9.00000   24.97336   177%     -    0s
+     0     0   24.87560    0  223    9.00000   24.87560   176%     -    0s
+     0     0   24.75000    0  223    9.00000   24.75000   175%     -    0s
+     0     0   24.73333    0  227    9.00000   24.73333   175%     -    0s
+     0     0   24.63333    0  224    9.00000   24.63333   174%     -    0s
+     0     0   24.59394    0  225    9.00000   24.59394   173%     -    0s
+     0     0   24.59394    0  226    9.00000   24.59394   173%     -    0s
+     0     0   24.59394    0  227    9.00000   24.59394   173%     -    0s
+     0     0   24.29850    0  205    9.00000   24.29850   170%     -    0s
+     0     0   24.10205    0  221    9.00000   24.10205   168%     -    0s
+     0     0   24.05535    0  225    9.00000   24.05535   167%     -    0s
+     0     0   24.00634    0  227    9.00000   24.00634   167%     -    0s
+     0     0   23.98393    0  224    9.00000   23.98393   166%     -    0s
+     0     0   23.97115    0  240    9.00000   23.97115   166%     -    0s
+     0     0   23.94926    0  239    9.00000   23.94926   166%     -    0s
+     0     0   23.94569    0  239    9.00000   23.94569   166%     -    0s
+     0     0   23.93707    0  245    9.00000   23.93707   166%     -    0s
+     0     0   23.93567    0  245    9.00000   23.93567   166%     -    0s
+     0     0   23.93488    0  242    9.00000   23.93488   166%     -    0s
+     0     0   23.56329    0  227    9.00000   23.56329   162%     -    0s
+     0     0   23.56329    0  221    9.00000   23.56329   162%     -    0s
+     0     2   23.56329    0  221    9.00000   23.56329   162%     -    1s
+  1164   455   12.00000   17   30    9.00000   18.15410   102%  69.1    5s
+  9355    99     cutoff   15         9.00000   12.65426  40.6%  44.5   10s
+
+Cutting planes:
+  Gomory: 1
+  Cover: 60
+  Implied bound: 6
+  MIR: 296
+  StrongCG: 2
+  Flow cover: 746
+  Inf proof: 7
+  Zero half: 324
+  Network: 18
+  RLT: 61
+  Relax-and-lift: 6
+  BQP: 168
+
+Explored 10468 nodes (450404 simplex iterations) in 10.37 seconds (11.41 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 9 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 9.000000000000e+00, best bound 9.000000000000e+00, gap 0.0000%
+
+================================================================
+  SUMMARY for huck.dat
+================================================================
+  |V|=69  |E|=297  bipartite=False
+  Heuristic LB           : 9 vertices  (0.61s)
+  Warm start applied     : True
+  4-cycle cuts           : 11
+  Common-neighbor cuts   : 627
+  Model                  : 1167 vars, 2470 constrs
+  Objective (LB)         : 9
+  Best bound (UB)        : 9.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 9 vertices
+  Path valid             : True
+  MIP solve time         : 10.37s
+  Total wall time        : 11.01s
+  Path                   : [29, 64, 0, 14, 35, 16, 24, 45, 46]
+================================================================
+

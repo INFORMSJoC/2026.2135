@@ -1,0 +1,6 @@
+Solving instance WS_200_k6_p01_s1_200_600.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True
+Done. Objective=100  Gap=2.00%  Status=9  Lazycuts=377  4cycles=60  CNcuts=826  Time=3600.4s  Results -> results/results_ext_CUT_H_V.xlsx

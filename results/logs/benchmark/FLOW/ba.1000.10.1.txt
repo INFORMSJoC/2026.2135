@@ -1,0 +1,177 @@
+
+================================================================
+  Flow-based LIP solver for ba.1000.10.1.dat
+  |V|=1000, |E|=9900, bipartite=False
+  use_heuristic=False, valid_ineq=False
+================================================================
+
+  Stage 1: Heuristic warm start DISABLED
+  ----------------------------------------------------------
+
+  Valid inequalities DISABLED (no cuts will be added)
+
+  Stage 2: Flow MIP  (budget 3600s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 33700 variables, 54502 constraints
+  Warm start skipped  (use_heuristic=False)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Tue Apr  7 20:48:51 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5999969333999979e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 54502 rows, 33700 columns and 180300 nonzeros (Max)
+Model fingerprint: 0xedab90d0
+Model has 1000 linear objective coefficients
+Variable types: 20800 continuous, 12900 integer (12900 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+03]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+Presolve time: 0.15s
+Presolved: 54502 rows, 33700 columns, 180300 nonzeros
+Variable types: 20800 continuous, 12900 integer (12900 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+   21013    4.3124257e+02   0.000000e+00   1.252273e+05      5s
+   34222    5.0348565e+02   0.000000e+00   1.156433e+04     10s
+   44230    5.0816329e+02   0.000000e+00   1.156936e+05     15s
+Warning: Markowitz tolerance tightened to 0.125
+   50840    5.1161847e+02   0.000000e+00   7.681766e+04     20s
+   56960    5.1576468e+02   0.000000e+00   5.046091e+03     25s
+   62760    5.2064524e+02   0.000000e+00   1.100359e+05     30s
+   68270    5.2398351e+02   0.000000e+00   8.742164e+03     35s
+   73680    5.2701799e+02   0.000000e+00   2.627487e+03     40s
+Concurrent spin time: 3.28s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+   46365    5.6083409e+02   0.000000e+00   0.000000e+00     40s
+
+Root relaxation: objective 5.608341e+02, 46365 iterations, 39.99 seconds (120.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  560.83409    0 6025          -  560.83409      -     -   47s
+H    0     0                     164.0000000  560.83409   242%     -  101s
+H    0     0                     166.0000000  560.83409   238%     -  101s
+H    0     0                     175.0000000  560.83409   220%     -  101s
+H    0     0                     192.0000000  560.83409   192%     -  101s
+H    0     0                     199.0000000  560.83409   182%     -  101s
+H    0     0                     200.0000000  524.55586   162%     -  292s
+H    0     0                     202.0000000  524.55586   160%     -  292s
+H    0     0                     203.0000000  524.55586   158%     -  292s
+H    0     0                     206.0000000  524.55586   155%     -  292s
+H    0     0                     220.0000000  524.55586   138%     -  292s
+H    0     0                     221.0000000  524.55586   137%     -  292s
+H    0     0                     225.0000000  524.55586   133%     -  292s
+H    0     0                     226.0000000  524.55586   132%     -  292s
+H    0     0                     227.0000000  524.55586   131%     -  292s
+H    0     0                     229.0000000  524.55586   129%     -  292s
+H    0     0                     232.0000000  524.55586   126%     -  292s
+H    0     0                     233.0000000  524.55586   125%     -  292s
+H    0     0                     242.0000000  524.55586   117%     -  292s
+     0     0  522.66700    0 4160  242.00000  522.66700   116%     -  476s
+H    0     0                     248.0000000  522.66700   111%     -  481s
+H    0     0                     249.0000000  522.66700   110%     -  500s
+H    0     0                     251.0000000  522.66700   108%     -  500s
+H    0     0                     254.0000000  522.66700   106%     -  500s
+H    0     0                     258.0000000  522.66700   103%     -  500s
+H    0     0                     259.0000000  522.66700   102%     -  500s
+H    0     0                     263.0000000  522.66700  98.7%     -  500s
+H    0     0                     270.0000000  522.66700  93.6%     -  500s
+H    0     0                     275.0000000  522.66700  90.1%     -  500s
+H    0     0                     277.0000000  522.66700  88.7%     -  500s
+H    0     0                     278.0000000  522.66700  88.0%     -  500s
+     0     0  521.65806    0 4356  278.00000  521.65806  87.6%     -  502s
+     0     0  521.65806    0 4347  278.00000  521.65806  87.6%     -  505s
+     0     0  521.65806    0 4356  278.00000  521.65806  87.6%     -  505s
+     0     0  519.38241    0 4321  278.00000  519.38241  86.8%     -  634s
+H    0     0                     279.0000000  519.38241  86.2%     -  635s
+H    0     0                     280.0000000  519.38241  85.5%     -  635s
+     0     0  519.12085    0 4231  280.00000  519.12085  85.4%     -  653s
+     0     0  517.96764    0 4213  280.00000  517.96764  85.0%     -  659s
+     0     0  517.96764    0 4200  280.00000  517.96764  85.0%     -  660s
+     0     0  517.96764    0 4194  280.00000  517.96764  85.0%     -  660s
+     0     0  517.37503    0 4126  280.00000  517.37503  84.8%     -  812s
+H    0     0                     282.0000000  517.19822  83.4%     -  826s
+H    0     0                     286.0000000  517.19822  80.8%     -  826s
+H    0     0                     289.0000000  517.19822  79.0%     -  826s
+H    0     0                     292.0000000  517.19822  77.1%     -  826s
+     0     0  517.19822    0 4109  292.00000  517.19822  77.1%     -  826s
+     0     0  517.17750    0 4114  292.00000  517.17750  77.1%     -  827s
+     0     0  517.17498    0 4109  292.00000  517.17498  77.1%     -  827s
+     0     0  517.08525    0 4125  292.00000  517.08525  77.1%     -  981s
+     0     0  517.08253    0 4125  292.00000  517.08253  77.1%     -  994s
+     0     0  516.99712    0 4093  292.00000  516.99712  77.1%     - 1008s
+     0     0  516.99712    0 3991  292.00000  516.99712  77.1%     - 1014s
+H    0     0                     297.0000000  516.99712  74.1%     - 1548s
+H    0     0                     299.0000000  516.99712  72.9%     - 1601s
+H    0     2                     301.0000000  516.99712  71.8%     - 2057s
+     0     2  516.99712    0 3990  301.00000  516.99712  71.8%     - 2057s
+     1     4  516.57821    1 4130  301.00000  516.99456  71.8% 13374 2198s
+     3     8  516.20947    2 4121  301.00000  516.57580  71.6% 24132 2379s
+     7    16  515.81692    3 4113  301.00000  516.20946  71.5% 27985 2552s
+    15    32  515.36867    4 4155  301.00000  515.81691  71.4% 32935 2860s
+    31    43  505.16547    5 3930  301.00000  515.36860  71.2% 50735 3404s
+    42    54  504.43649    6 4194  301.00000  515.36851  71.2% 56008 3600s
+
+Cutting planes:
+  MIR: 1532
+  Flow cover: 14554
+  Zero half: 283
+  Mod-K: 5
+  RLT: 1052
+  BQP: 574
+
+Explored 53 nodes (2856665 simplex iterations) in 3600.55 seconds (6671.72 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 10: 301 299 297 ... 278
+
+Time limit reached
+Best objective 3.010000000000e+02, best bound 5.150000000000e+02, gap 71.0963%
+
+================================================================
+  SUMMARY for ba.1000.10.1.dat
+================================================================
+  |V|=1000  |E|=9900  bipartite=False
+  Heuristic LB           : DISABLED
+  Warm start applied     : False
+  4-cycle cuts           : 0
+  Common-neighbor cuts   : 0
+  Model                  : 33700 vars, 54502 constrs
+  Objective (LB)         : 301
+  Best bound (UB)        : 515.0000
+  MIP gap                : 71.10%
+  Gurobi status          : TIME_LIMIT
+  Path length            : 301 vertices
+  Path valid             : True
+  MIP solve time         : 3600.55s
+  Total wall time        : 3600.94s
+================================================================
+

@@ -1,0 +1,160 @@
+
+================================================================
+  Flow-based LIP solver for CAVE_20_8_160_560.dat
+  |V|=160, |E|=560, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=160 |E|=560
+[heuristic] trying 160 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=41  start=1  terminal=153  (vertex 1, idx=0, time=0.1s)
+[heuristic]   progress: 50/160 starts  best=41  time=2.3s
+[heuristic]   progress: 100/160 starts  best=41  time=4.5s
+[heuristic]   progress: 150/160 starts  best=41  time=6.6s
+[heuristic] warm-start complete: length=41  start=1  terminal=153  total_time=6.99s
+[heuristic] warm-start path: [1, 7, 8, 15, 16, 23, 24, 31, 32, 39, 40, 47, 48, 55, 56, 63, 64, 71, 72, 79, 80, 87, 88, 95, 96, 103, 104, 111, 112, 119, 120, 127, 128, 135, 136, 143, 144, 151, 152, 154, 153]
+
+  Heuristic: 41 vertices, valid=True, time=6.99s
+
+  Enumerating induced 4-cycles ...
+  0 induced 4-cycles  (0.000s)
+  Enumerating common-neighbor pairs ...
+  560 pairs with >= 2 common neighbors  (0.001s)
+
+  Stage 2: Flow MIP  (budget 3593s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 2320 variables, 4162 constraints
+  Warm start applied: True  (heuristic path = 41 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Sat Aug 22 16:56:12 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3593.0102004
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 4162 rows, 2320 columns and 15680 nonzeros (Max)
+Model fingerprint: 0x0b668ec8
+Model has 160 linear objective coefficients
+Variable types: 1280 continuous, 1040 integer (1040 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+02]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+01]
+
+Loaded user MIP start with objective 41
+
+Presolve time: 0.03s
+Presolved: 4162 rows, 2320 columns, 15680 nonzeros
+Variable types: 1280 continuous, 1040 integer (1040 binary)
+
+Root relaxation: objective 9.357317e+01, 1384 iterations, 0.04 seconds (0.07 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   93.57317    0  731   41.00000   93.57317   128%     -    0s
+     0     0   75.71660    0  726   41.00000   75.71660  84.7%     -    0s
+     0     0   75.71660    0  715   41.00000   75.71660  84.7%     -    0s
+     0     0   75.71660    0  721   41.00000   75.71660  84.7%     -    0s
+     0     0   71.20485    0  738   41.00000   71.20485  73.7%     -    0s
+     0     0   70.84642    0  712   41.00000   70.84642  72.8%     -    0s
+     0     0   70.67762    0  706   41.00000   70.67762  72.4%     -    0s
+     0     0   70.11111    0  710   41.00000   70.11111  71.0%     -    0s
+     0     0   70.11111    0  720   41.00000   70.11111  71.0%     -    0s
+     0     0   70.11111    0  718   41.00000   70.11111  71.0%     -    0s
+     0     0   70.11111    0  718   41.00000   70.11111  71.0%     -    0s
+     0     0   70.11111    0  722   41.00000   70.11111  71.0%     -    0s
+     0     0   70.11111    0  726   41.00000   70.11111  71.0%     -    1s
+     0     0   70.11111    0  720   41.00000   70.11111  71.0%     -    1s
+     0     0   67.88542    0  660   41.00000   67.88542  65.6%     -    1s
+     0     0   67.17755    0  651   41.00000   67.17755  63.8%     -    1s
+     0     0   66.78973    0  645   41.00000   66.78973  62.9%     -    1s
+     0     0   66.52609    0  648   41.00000   66.52609  62.3%     -    1s
+     0     0   66.38721    0  654   41.00000   66.38721  61.9%     -    1s
+     0     0   66.30441    0  667   41.00000   66.30441  61.7%     -    1s
+     0     0   66.26637    0  674   41.00000   66.26637  61.6%     -    1s
+     0     0   66.23842    0  681   41.00000   66.23842  61.6%     -    1s
+     0     0   66.21221    0  678   41.00000   66.21221  61.5%     -    1s
+     0     0   66.19831    0  683   41.00000   66.19831  61.5%     -    1s
+     0     0   66.19429    0  694   41.00000   66.19429  61.4%     -    1s
+     0     0   66.18692    0  695   41.00000   66.18692  61.4%     -    1s
+     0     0   66.17934    0  691   41.00000   66.17934  61.4%     -    1s
+     0     0   66.17801    0  698   41.00000   66.17801  61.4%     -    1s
+     0     0   64.44599    0  606   41.00000   64.44599  57.2%     -    2s
+     0     0   64.22162    0  638   41.00000   64.22162  56.6%     -    2s
+     0     0   64.12195    0  647   41.00000   64.12195  56.4%     -    2s
+     0     0   64.07557    0  658   41.00000   64.07557  56.3%     -    2s
+     0     0   64.04809    0  667   41.00000   64.04809  56.2%     -    2s
+     0     0   64.03359    0  677   41.00000   64.03359  56.2%     -    2s
+     0     0   64.02836    0  684   41.00000   64.02836  56.2%     -    2s
+     0     0   64.02300    0  689   41.00000   64.02300  56.2%     -    2s
+     0     0   64.02128    0  687   41.00000   64.02128  56.1%     -    2s
+     0     0   62.58404    0  602   41.00000   62.58404  52.6%     -    2s
+     0     0   62.58404    0  602   41.00000   62.58404  52.6%     -    2s
+     0     2   62.58404    0  601   41.00000   62.58404  52.6%     -    3s
+   143   167   53.89242   13  511   41.00000   56.65595  38.2%   937    5s
+   503   277     cutoff   14        41.00000   56.33449  37.4%   516   10s
+   894   393   46.32642   23  330   41.00000   56.16351  37.0%   385   15s
+  2810  1028   51.80680   16  484   41.00000   54.36312  32.6%   245   20s
+  5394  1486 infeasible   14        41.00000   53.57156  30.7%   222   25s
+  7559  1898   50.73730   16  410   41.00000   52.25670  27.5%   217   30s
+  8093  1912   47.44152   23  581   41.00000   52.15538  27.2%   216   35s
+  8118  1930   45.71425   24  510   41.00000   51.32838  25.2%   219   40s
+  8133  1940   42.16525   22  541   41.00000   43.78340  6.79%   219   47s
+  8337  1881   42.81872   40  229   41.00000   42.88056  4.59%   225   50s
+
+Cutting planes:
+  Gomory: 5
+  Cover: 25
+  Implied bound: 5
+  MIR: 30
+  Flow cover: 420
+  Zero half: 384
+  RLT: 13
+  Relax-and-lift: 1
+  BQP: 71
+
+Explored 8460 nodes (1917393 simplex iterations) in 50.81 seconds (99.55 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 41 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.100000000000e+01, best bound 4.100000000000e+01, gap 0.0000%
+
+================================================================
+  SUMMARY for CAVE_20_8_160_560.dat
+================================================================
+  |V|=160  |E|=560  bipartite=False
+  Heuristic LB           : 41 vertices  (6.99s)
+  Warm start applied     : True
+  4-cycle cuts           : 0
+  Common-neighbor cuts   : 560
+  Model                  : 2320 vars, 4162 constrs
+  Objective (LB)         : 41
+  Best bound (UB)        : 41.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 41 vertices
+  Path valid             : True
+  MIP solve time         : 50.81s
+  Total wall time        : 57.86s
+  Path                   : [1, 7, 8, 15, 16, 23, 24, 31, 32, 39, 40, 47, 48, 55, 56, 63, 64, 71, 72, 79, 80, 87, 88, 95, 96, 103, 104, 111, 112, 119, 120, 127, 128, 135, 136, 143, 144, 151, 152, 154, 153]
+================================================================
+

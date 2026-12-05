@@ -1,0 +1,61 @@
+
+Gurobi 13.0.0 (win64) logging started Wed Aug 26 16:54:35 2026
+
+Set parameter TimeLimit to value 3600
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Set parameter LazyConstraints to value 1
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3600
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+LazyConstraints  1
+
+Optimize a model with 309 rows, 157 columns and 884 nonzeros (Max)
+Model fingerprint: 0x843aebd3
+Model has 40 linear objective coefficients
+Variable types: 0 continuous, 157 integer (157 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+Presolve time: 0.00s
+Presolved: 309 rows, 157 columns, 884 nonzeros
+Variable types: 0 continuous, 157 integer (157 binary)
+Found heuristic solution: objective 2.0000000
+
+Root relaxation: objective 2.075000e+01, 301 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   20.75000    0   70    2.00000   20.75000   938%     -    0s
+H    0     0                      18.0000000   20.75000  15.3%     -    0s
+     0     0   19.85714    0   76   18.00000   19.85714  10.3%     -    0s
+     0     0   19.50000    0   16   18.00000   19.50000  8.33%     -    0s
+     0     0   19.50000    0   16   18.00000   19.50000  8.33%     -    0s
+H    0     0                      19.0000000   19.50000  2.63%     -    0s
+     0     0   19.50000    0   16   19.00000   19.50000  2.63%     -    0s
+
+Cutting planes:
+  Gomory: 1
+  Lift-and-project: 5
+  RLT: 2
+  Lazy constraints: 2
+
+Explored 1 nodes (358 simplex iterations) in 0.02 seconds (0.02 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 3: 19 18 2 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.900000000000e+01, best bound 1.900000000000e+01, gap 0.0000%
+
+User-callback calls 134, time in user-callback 0.00 sec

@@ -1,0 +1,155 @@
+
+================================================================
+  Flow-based LIP solver for jean.dat
+  |V|=77, |E|=254, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=77 |E|=254
+[heuristic] trying 77 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=9  start=0  terminal=40  (vertex 0, idx=0, time=0.0s)
+[heuristic]   new best: length=10  start=4  terminal=40  (vertex 4, idx=2, time=0.0s)
+[heuristic]   new best: length=11  start=45  terminal=70  (vertex 45, idx=11, time=0.2s)
+[heuristic]   progress: 50/77 starts  best=11  time=0.6s
+[heuristic] warm-start complete: length=11  start=45  terminal=70  total_time=0.91s
+[heuristic] warm-start path: [45, 30, 66, 7, 27, 37, 68, 71, 20, 38, 70]
+
+  Heuristic: 11 vertices, valid=True, time=0.91s
+
+  Enumerating induced 4-cycles ...
+  45 induced 4-cycles  (0.000s)
+  Enumerating common-neighbor pairs ...
+  446 pairs with >= 2 common neighbors  (0.003s)
+
+  Stage 2: Flow MIP  (budget 3599s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 1070 variables, 2148 constraints
+  Warm start applied: True  (heuristic path = 11 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Thu Aug 27 05:31:28 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5990835179999995e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 2148 rows, 1070 columns and 8341 nonzeros (Max)
+Model fingerprint: 0x1d689b0d
+Model has 77 linear objective coefficients
+Variable types: 585 continuous, 485 integer (485 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 8e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 3e+01]
+
+Loaded user MIP start with objective 11
+
+Presolve removed 100 rows and 34 columns
+Presolve time: 0.01s
+Presolved: 2048 rows, 1036 columns, 8060 nonzeros
+Variable types: 585 continuous, 451 integer (451 binary)
+
+Root relaxation: objective 3.318350e+01, 848 iterations, 0.02 seconds (0.03 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   33.18350    0  207   11.00000   33.18350   202%     -    0s
+     0     0   26.37594    0  217   11.00000   26.37594   140%     -    0s
+     0     0   26.37594    0  218   11.00000   26.37594   140%     -    0s
+     0     0   26.37594    0  219   11.00000   26.37594   140%     -    0s
+     0     0   24.95690    0  212   11.00000   24.95690   127%     -    0s
+     0     0   24.83574    0  215   11.00000   24.83574   126%     -    0s
+     0     0   24.83574    0  212   11.00000   24.83574   126%     -    0s
+     0     0   24.83574    0  214   11.00000   24.83574   126%     -    0s
+     0     0   24.83574    0  215   11.00000   24.83574   126%     -    0s
+     0     0   24.33128    0  190   11.00000   24.33128   121%     -    0s
+     0     0   24.16612    0  197   11.00000   24.16612   120%     -    0s
+     0     0   24.10458    0  189   11.00000   24.10458   119%     -    0s
+     0     0   24.08827    0  190   11.00000   24.08827   119%     -    0s
+     0     0   24.07122    0  195   11.00000   24.07122   119%     -    0s
+     0     0   24.04316    0  195   11.00000   24.04316   119%     -    0s
+     0     0   24.04049    0  199   11.00000   24.04049   119%     -    0s
+     0     0   24.03996    0  194   11.00000   24.03996   119%     -    0s
+     0     0   23.60250    0  186   11.00000   23.60250   115%     -    0s
+     0     0   23.43667    0  187   11.00000   23.43667   113%     -    0s
+     0     0   23.39655    0  186   11.00000   23.39655   113%     -    0s
+     0     0   23.36906    0  196   11.00000   23.36906   112%     -    0s
+     0     0   23.35646    0  195   11.00000   23.35646   112%     -    0s
+     0     0   23.35218    0  192   11.00000   23.35218   112%     -    0s
+     0     0   23.34460    0  194   11.00000   23.34460   112%     -    0s
+     0     0   23.34420    0  194   11.00000   23.34420   112%     -    0s
+     0     0   23.11376    0  198   11.00000   23.11376   110%     -    0s
+     0     0   23.05012    0  198   11.00000   23.05012   110%     -    0s
+     0     0   23.03288    0  201   11.00000   23.03288   109%     -    0s
+     0     0   23.02152    0  206   11.00000   23.02152   109%     -    0s
+     0     0   23.01052    0  204   11.00000   23.01052   109%     -    0s
+     0     0   23.00367    0  200   11.00000   23.00367   109%     -    0s
+     0     0   22.98081    0  198   11.00000   22.98081   109%     -    0s
+     0     0   22.97672    0  197   11.00000   22.97672   109%     -    0s
+     0     0   22.96831    0  198   11.00000   22.96831   109%     -    0s
+     0     0   22.96264    0  199   11.00000   22.96264   109%     -    0s
+     0     0   22.96044    0  201   11.00000   22.96044   109%     -    0s
+     0     0   22.95837    0  199   11.00000   22.95837   109%     -    0s
+     0     0   22.95774    0  200   11.00000   22.95774   109%     -    0s
+     0     0   22.82604    0  180   11.00000   22.82604   108%     -    0s
+     0     0   22.82604    0  177   11.00000   22.82604   108%     -    0s
+     0     2   22.82604    0  177   11.00000   22.82604   108%     -    1s
+  2170   475 infeasible   22        11.00000   16.93229  53.9%  50.2    5s
+
+Cutting planes:
+  Gomory: 7
+  Cover: 30
+  Implied bound: 17
+  MIR: 146
+  Flow cover: 567
+  Inf proof: 4
+  Zero half: 170
+  Network: 9
+  RLT: 42
+  Relax-and-lift: 1
+  BQP: 149
+
+Explored 6236 nodes (269879 simplex iterations) in 7.47 seconds (9.99 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 11 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.100000000000e+01, best bound 1.100000000000e+01, gap 0.0000%
+
+================================================================
+  SUMMARY for jean.dat
+================================================================
+  |V|=77  |E|=254  bipartite=False
+  Heuristic LB           : 11 vertices  (0.91s)
+  Warm start applied     : True
+  4-cycle cuts           : 45
+  Common-neighbor cuts   : 446
+  Model                  : 1070 vars, 2148 constrs
+  Objective (LB)         : 11
+  Best bound (UB)        : 11.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 11 vertices
+  Path valid             : True
+  MIP solve time         : 7.47s
+  Total wall time        : 8.41s
+  Path                   : [45, 30, 66, 7, 27, 37, 68, 71, 20, 38, 70]
+================================================================
+

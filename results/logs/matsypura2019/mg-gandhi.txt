@@ -1,0 +1,144 @@
+
+================================================================
+  Flow-based LIP solver for mg-gandhi.dat
+  |V|=76, |E|=200, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=76 |E|=200
+[heuristic] trying 76 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=7  start=2  terminal=57  (vertex 2, idx=0, time=0.0s)
+[heuristic]   new best: length=8  start=10  terminal=17  (vertex 10, idx=1, time=0.0s)
+[heuristic]   new best: length=9  start=42  terminal=17  (vertex 42, idx=4, time=0.1s)
+[heuristic]   new best: length=10  start=17  terminal=44  (vertex 17, idx=20, time=0.2s)
+[heuristic]   progress: 50/76 starts  best=10  time=0.4s
+[heuristic] warm-start complete: length=10  start=17  terminal=44  total_time=0.57s
+[heuristic] warm-start path: [17, 50, 7, 35, 5, 49, 62, 66, 72, 44]
+
+  Heuristic: 10 vertices, valid=True, time=0.57s
+
+  Enumerating induced 4-cycles ...
+  4 induced 4-cycles  (0.000s)
+  Enumerating common-neighbor pairs ...
+  521 pairs with >= 2 common neighbors  (0.003s)
+
+  Stage 2: Flow MIP  (budget 3599s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 904 variables, 1907 constraints
+  Warm start applied: True  (heuristic path = 10 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Thu Aug 27 05:57:07 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5994244918000040e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 1907 rows, 904 columns and 6808 nonzeros (Max)
+Model fingerprint: 0x660e63ac
+Model has 76 linear objective coefficients
+Variable types: 476 continuous, 428 integer (428 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 8e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 4e+01]
+
+Loaded user MIP start with objective 10
+
+Presolve removed 70 rows and 20 columns
+Presolve time: 0.02s
+Presolved: 1837 rows, 884 columns, 6596 nonzeros
+Variable types: 476 continuous, 408 integer (408 binary)
+
+Root relaxation: objective 3.378261e+01, 750 iterations, 0.00 seconds (0.02 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   33.78261    0  107   10.00000   33.78261   238%     -    0s
+     0     0   29.20202    0  146   10.00000   29.20202   192%     -    0s
+     0     0   29.08842    0  146   10.00000   29.08842   191%     -    0s
+     0     0   29.08842    0  151   10.00000   29.08842   191%     -    0s
+     0     0   26.19645    0  162   10.00000   26.19645   162%     -    0s
+     0     0   25.72947    0  157   10.00000   25.72947   157%     -    0s
+     0     0   25.70652    0  164   10.00000   25.70652   157%     -    0s
+     0     0   25.65582    0  157   10.00000   25.65582   157%     -    0s
+     0     0   25.65294    0  156   10.00000   25.65294   157%     -    0s
+     0     0   25.64753    0  159   10.00000   25.64753   156%     -    0s
+     0     0   25.64229    0  155   10.00000   25.64229   156%     -    0s
+     0     0   25.64229    0  155   10.00000   25.64229   156%     -    0s
+     0     0   23.37044    0  152   10.00000   23.37044   134%     -    0s
+     0     0   22.95166    0  159   10.00000   22.95166   130%     -    0s
+     0     0   22.80765    0  160   10.00000   22.80765   128%     -    0s
+     0     0   22.74546    0  165   10.00000   22.74546   127%     -    0s
+     0     0   22.72150    0  170   10.00000   22.72150   127%     -    0s
+     0     0   22.72139    0  173   10.00000   22.72139   127%     -    0s
+     0     0   17.60934    0  155   10.00000   17.60934  76.1%     -    0s
+     0     0   17.60934    0  148   10.00000   17.60934  76.1%     -    0s
+     0     0   17.60934    0  150   10.00000   17.60934  76.1%     -    0s
+     0     0   17.60934    0  158   10.00000   17.60934  76.1%     -    0s
+     0     0   17.60934    0  161   10.00000   17.60934  76.1%     -    0s
+     0     0   17.55775    0  144   10.00000   17.55775  75.6%     -    0s
+     0     0   17.55775    0  148   10.00000   17.55775  75.6%     -    0s
+     0     0   16.82719    0  138   10.00000   16.82719  68.3%     -    0s
+     0     0   16.82719    0  137   10.00000   16.82719  68.3%     -    0s
+     0     2   16.82719    0  137   10.00000   16.82719  68.3%     -    0s
+
+Cutting planes:
+  Gomory: 10
+  Lift-and-project: 2
+  Cover: 15
+  Implied bound: 8
+  MIR: 53
+  StrongCG: 3
+  Flow cover: 231
+  Inf proof: 3
+  Zero half: 103
+  Network: 14
+  RLT: 45
+  Relax-and-lift: 4
+  BQP: 21
+
+Explored 1455 nodes (53634 simplex iterations) in 1.49 seconds (1.97 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 10 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.000000000000e+01, best bound 1.000000000000e+01, gap 0.0000%
+
+================================================================
+  SUMMARY for mg-gandhi.dat
+================================================================
+  |V|=76  |E|=200  bipartite=False
+  Heuristic LB           : 10 vertices  (0.57s)
+  Warm start applied     : True
+  4-cycle cuts           : 4
+  Common-neighbor cuts   : 521
+  Model                  : 904 vars, 1907 constrs
+  Objective (LB)         : 10
+  Best bound (UB)        : 10.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 10 vertices
+  Path valid             : True
+  MIP solve time         : 1.48s
+  Total wall time        : 2.08s
+  Path                   : [17, 50, 7, 35, 5, 49, 62, 66, 72, 44]
+================================================================
+

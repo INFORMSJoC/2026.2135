@@ -1,0 +1,88 @@
+
+Gurobi 13.0.0 (win64) logging started Wed Aug 26 13:29:13 2026
+
+Set parameter TimeLimit to value 3600
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Set parameter LazyConstraints to value 1
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3600
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+LazyConstraints  1
+
+Optimize a model with 194 rows, 92 columns and 559 nonzeros (Max)
+Model fingerprint: 0x1a30c100
+Model has 20 linear objective coefficients
+Variable types: 0 continuous, 92 integer (92 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+Found heuristic solution: objective 4.0000000
+Presolve removed 4 rows and 2 columns
+Presolve time: 0.00s
+Presolved: 190 rows, 90 columns, 549 nonzeros
+Variable types: 0 continuous, 90 integer (90 binary)
+
+Root relaxation: objective 1.150000e+01, 151 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   11.50000    0   50    4.00000   11.50000   188%     -    0s
+H    0     0                       8.0000000   11.50000  43.8%     -    0s
+     0     0   10.80675    0   50    8.00000   10.80675  35.1%     -    0s
+     0     0   10.80675    0   51    8.00000   10.80675  35.1%     -    0s
+     0     0   10.61838    0   42    8.00000   10.61838  32.7%     -    0s
+     0     0   10.53604    0   49    8.00000   10.53604  31.7%     -    0s
+     0     0   10.48438    0   52    8.00000   10.48438  31.1%     -    0s
+     0     0   10.46837    0   50    8.00000   10.46837  30.9%     -    0s
+     0     0   10.38740    0   58    8.00000   10.38740  29.8%     -    0s
+     0     0   10.36517    0   58    8.00000   10.36517  29.6%     -    0s
+     0     0   10.33292    0   53    8.00000   10.33292  29.2%     -    0s
+     0     0   10.33095    0   54    8.00000   10.33095  29.1%     -    0s
+     0     0   10.32422    0   54    8.00000   10.32422  29.1%     -    0s
+     0     0   10.31164    0   56    8.00000   10.31164  28.9%     -    0s
+     0     0   10.31107    0   54    8.00000   10.31107  28.9%     -    0s
+     0     0   10.24795    0   54    8.00000   10.24795  28.1%     -    0s
+     0     0   10.23637    0   54    8.00000   10.23637  28.0%     -    0s
+     0     0   10.23081    0   53    8.00000   10.23081  27.9%     -    0s
+     0     0   10.22616    0   54    8.00000   10.22616  27.8%     -    0s
+     0     0   10.20433    0   57    8.00000   10.20433  27.6%     -    0s
+     0     0   10.20433    0   57    8.00000   10.20433  27.6%     -    0s
+H    0     0                       9.0000000   10.20433  13.4%     -    0s
+     0     0   10.20433    0   46    9.00000   10.20433  13.4%     -    0s
+     0     0   10.20433    0   42    9.00000   10.20433  13.4%     -    0s
+     0     0   10.20433    0   49    9.00000   10.20433  13.4%     -    0s
+     0     0   10.20433    0   56    9.00000   10.20433  13.4%     -    0s
+     0     0   10.20433    0   55    9.00000   10.20433  13.4%     -    0s
+     0     0   10.19663    0   50    9.00000   10.19663  13.3%     -    0s
+     0     0   10.17771    0   49    9.00000   10.17771  13.1%     -    0s
+     0     0   10.15328    0   58    9.00000   10.15328  12.8%     -    0s
+     0     0   10.15088    0   57    9.00000   10.15088  12.8%     -    0s
+     0     0   10.14821    0   60    9.00000   10.14821  12.8%     -    0s
+     0     0   10.14821    0   60    9.00000   10.14821  12.8%     -    0s
+     0     2   10.14821    0   60    9.00000   10.14821  12.8%     -    0s
+
+Cutting planes:
+  Gomory: 8
+  Zero half: 13
+  RLT: 3
+
+Explored 5 nodes (1071 simplex iterations) in 0.15 seconds (0.15 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 3: 9 8 4 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 9.000000000000e+00, best bound 9.000000000000e+00, gap 0.0000%
+
+User-callback calls 319, time in user-callback 0.00 sec

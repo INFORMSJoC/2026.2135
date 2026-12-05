@@ -1,0 +1,141 @@
+
+================================================================
+  Flow-based LIP solver for mg-pulpfiction.dat
+  |V|=38, |E|=102, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=38 |E|=102
+[heuristic] trying 38 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=6  start=28  terminal=32  (vertex 28, idx=0, time=0.0s)
+[heuristic]   new best: length=7  start=32  terminal=23  (vertex 32, idx=2, time=0.0s)
+[heuristic] warm-start complete: length=7  start=32  terminal=23  total_time=0.17s
+[heuristic] warm-start path: [32, 24, 13, 2, 19, 12, 23]
+
+  Heuristic: 7 vertices, valid=True, time=0.17s
+
+  Enumerating induced 4-cycles ...
+  0 induced 4-cycles  (0.000s)
+  Enumerating common-neighbor pairs ...
+  248 pairs with >= 2 common neighbors  (0.002s)
+
+  Stage 2: Flow MIP  (budget 3600s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 458 variables, 950 constraints
+  Warm start applied: True  (heuristic path = 7 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Thu Aug 27 06:55:44 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5998309645999980e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 950 rows, 458 columns and 3371 nonzeros (Max)
+Model fingerprint: 0x8bd460af
+Model has 38 linear objective coefficients
+Variable types: 242 continuous, 216 integer (216 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 3e+01]
+
+Loaded user MIP start with objective 7
+
+Presolve removed 25 rows and 4 columns
+Presolve time: 0.00s
+Presolved: 925 rows, 454 columns, 3285 nonzeros
+Variable types: 242 continuous, 212 integer (212 binary)
+
+Root relaxation: objective 1.950000e+01, 409 iterations, 0.00 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   19.50000    0   40    7.00000   19.50000   179%     -    0s
+     0     0   17.00000    0   91    7.00000   17.00000   143%     -    0s
+     0     0   17.00000    0   91    7.00000   17.00000   143%     -    0s
+     0     0   16.12482    0   92    7.00000   16.12482   130%     -    0s
+     0     0   15.98587    0   96    7.00000   15.98587   128%     -    0s
+     0     0   15.91717    0   94    7.00000   15.91717   127%     -    0s
+     0     0   15.87310    0   97    7.00000   15.87310   127%     -    0s
+     0     0   15.86751    0   92    7.00000   15.86751   127%     -    0s
+     0     0   15.86157    0   93    7.00000   15.86157   127%     -    0s
+     0     0   15.86148    0   93    7.00000   15.86148   127%     -    0s
+     0     0   14.83333    0   93    7.00000   14.83333   112%     -    0s
+     0     0   14.77974    0  106    7.00000   14.77974   111%     -    0s
+     0     0   14.67895    0  106    7.00000   14.67895   110%     -    0s
+     0     0   14.67661    0  107    7.00000   14.67661   110%     -    0s
+     0     0   14.64074    0  112    7.00000   14.64074   109%     -    0s
+     0     0   14.55000    0  108    7.00000   14.55000   108%     -    0s
+     0     0   14.50000    0  107    7.00000   14.50000   107%     -    0s
+     0     0   14.50000    0  109    7.00000   14.50000   107%     -    0s
+     0     0   14.47170    0  109    7.00000   14.47170   107%     -    0s
+     0     0   14.47170    0  110    7.00000   14.47170   107%     -    0s
+     0     0   14.47170    0  108    7.00000   14.47170   107%     -    0s
+     0     0   14.46337    0  108    7.00000   14.46337   107%     -    0s
+     0     0   11.97194    0  103    7.00000   11.97194  71.0%     -    0s
+     0     0   11.97194    0  109    7.00000   11.97194  71.0%     -    0s
+     0     0   11.86396    0  105    7.00000   11.86396  69.5%     -    0s
+     0     0   11.86396    0  107    7.00000   11.86396  69.5%     -    0s
+     0     0   11.86396    0  106    7.00000   11.86396  69.5%     -    0s
+     0     0   10.80891    0   99    7.00000   10.80891  54.4%     -    0s
+     0     0   10.80891    0   99    7.00000   10.80891  54.4%     -    0s
+     0     2   10.80891    0   95    7.00000   10.80891  54.4%     -    0s
+
+Cutting planes:
+  Gomory: 6
+  Lift-and-project: 2
+  Cover: 12
+  MIR: 23
+  Flow cover: 69
+  Inf proof: 1
+  Zero half: 25
+  Network: 11
+  RLT: 12
+  Relax-and-lift: 3
+  BQP: 9
+
+Explored 189 nodes (6920 simplex iterations) in 0.50 seconds (0.58 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 7 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.000000000000e+00, best bound 7.000000000000e+00, gap 0.0000%
+
+================================================================
+  SUMMARY for mg-pulpfiction.dat
+================================================================
+  |V|=38  |E|=102  bipartite=False
+  Heuristic LB           : 7 vertices  (0.17s)
+  Warm start applied     : True
+  4-cycle cuts           : 0
+  Common-neighbor cuts   : 248
+  Model                  : 458 vars, 950 constrs
+  Objective (LB)         : 7
+  Best bound (UB)        : 7.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 7 vertices
+  Path valid             : True
+  MIP solve time         : 0.50s
+  Total wall time        : 0.68s
+  Path                   : [23, 12, 19, 2, 13, 24, 32]
+================================================================
+

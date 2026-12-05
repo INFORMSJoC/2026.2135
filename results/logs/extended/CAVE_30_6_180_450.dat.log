@@ -1,0 +1,6 @@
+Solving instance CAVE_30_6_180_450.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True
+Done. Objective=61  Gap=37.70%  Status=9  Lazycuts=2409  4cycles=0  CNcuts=450  Time=3600.4s  Results -> results/results_ext_CUT_H_V.xlsx

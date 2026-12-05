@@ -1,0 +1,6 @@
+Solving instance Toro_10_10_1187.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=False
+Done. Objective=59  Gap=3.39%  Status=9  Lazycuts=12565  4cycles=0  CNcuts=0  Time=3600.3s  Results -> results/results_CUT_Heur.xlsx

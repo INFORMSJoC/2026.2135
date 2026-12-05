@@ -1,0 +1,162 @@
+
+================================================================
+  Flow-based LIP solver for ba.1000.10.2.dat
+  |V|=1000, |E|=9900, bipartite=False
+  use_heuristic=True, valid_ineq=False
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=1000 |E|=9900
+[heuristic] trying 1000 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=257  start=226  terminal=836  (vertex 226, idx=0, time=1.0s)
+[heuristic]   new best: length=265  start=300  terminal=145  (vertex 300, idx=4, time=3.9s)
+[heuristic]   progress: 50/1000 starts  best=265  time=36.2s
+[heuristic]   new best: length=266  start=516  terminal=912  (vertex 516, idx=51, time=36.9s)
+[heuristic]   new best: length=267  start=587  terminal=759  (vertex 587, idx=72, time=51.4s)
+[heuristic]   progress: 100/1000 starts  best=267  time=71.5s
+[heuristic]   new best: length=274  start=712  terminal=963  (vertex 712, idx=132, time=94.1s)
+[heuristic]   progress: 150/1000 starts  best=274  time=106.7s
+[heuristic]   progress: 200/1000 starts  best=274  time=142.0s
+[heuristic]   progress: 250/1000 starts  best=274  time=177.3s
+[heuristic]   new best: length=275  start=934  terminal=449  (vertex 934, idx=263, time=186.4s)
+[heuristic]   progress: 300/1000 starts  best=275  time=212.6s
+[heuristic]   progress: 350/1000 starts  best=275  time=246.3s
+[heuristic]   progress: 400/1000 starts  best=275  time=281.0s
+[heuristic]   progress: 450/1000 starts  best=275  time=316.3s
+[heuristic]   progress: 500/1000 starts  best=275  time=351.3s
+[heuristic]   main loop budget 360.0s reached — stopping after 514 starts
+[heuristic] warm-start complete: length=275  start=934  terminal=449  total_time=360.40s
+[heuristic] warm-start path: [934, 881, 854, 772, 804, 591, 448, 269, 846, 616, 624, 560, 909, 979, 714, 815, 603, 820, 791, 627, 712, 508, 172, 765, 643, 727, 601, 665, 801, 327, 790, 622, 983, 802, 902, 610, 851, 510, 436, 975, 563, 630, 233, 226, 486, 647, 837, 932, 828, 397, 565, 892, 497, 943, 722, 924, 566, 988, 675, 620, 599, 536, 720, 935, 753, 706, 799, 866, 931, 702, 806, 898, 876, 375, 956, 358, 576, 500, 822, 745, 138, 666, 764, 832, 760, 521, 841, 865, 583, 871, 282, 974, 229, 585, 976, 724, 322, 640, 575, 558, 401, 529, 925, 673, 915, 568, 715, 425, 393, 429, 514, 744, 324, 246, 440, 505, 883, 343, 835, 788, 698, 405, 654, 667, 169, 752, 347, 810, 506, 901, 904, 617, 836, 686, 464, 966, 108, 614, 433, 277, 93, 636, 813, 848, 973, 911, 542, 777, 318, 864, 597, 231, 386, 949, 161, 279, 495, 369, 918, 767, 893, 879, 323, 87, 528, 68, 725, 779, 996, 747, 868, 994, 990, 430, 855, 900, 696, 750, 334, 582, 997, 773, 818, 498, 921, 320, 769, 431, 711, 903, 738, 650, 770, 596, 688, 856, 726, 819, 885, 590, 77, 537, 897, 968, 633, 372, 778, 768, 795, 798, 755, 607, 928, 849, 452, 685, 376, 482, 952, 484, 635, 411, 896, 735, 444, 301, 800, 132, 294, 547, 404, 645, 523, 512, 415, 940, 190, 290, 953, 634, 534, 642, 567, 330, 373, 182, 705, 428, 262, 492, 260, 971, 348, 917, 910, 678, 894, 811, 476, 463, 957, 657, 364, 644, 847, 625, 623, 927, 782, 531, 128, 938, 823, 308, 449]
+
+  Heuristic: 275 vertices, valid=True, time=360.40s
+
+  Valid inequalities DISABLED (no cuts will be added)
+
+  Stage 2: Flow MIP  (budget 3240s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 33700 variables, 54502 constraints
+  Warm start applied: True  (heuristic path = 275 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Thu Apr  9 01:39:13 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.2395914500999934e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 54502 rows, 33700 columns and 180300 nonzeros (Max)
+Model fingerprint: 0x92de22fa
+Model has 1000 linear objective coefficients
+Variable types: 20800 continuous, 12900 integer (12900 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+03]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+
+Loaded user MIP start with objective 275
+
+Presolve time: 0.15s
+Presolved: 54502 rows, 33700 columns, 180300 nonzeros
+Variable types: 20800 continuous, 12900 integer (12900 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+   20521    4.0444214e+02   0.000000e+00   6.702940e+04      5s
+   29171    4.8083963e+02   0.000000e+00   8.721164e+05     10s
+   39370    5.0118845e+02   0.000000e+00   1.409440e+04     15s
+   48346    5.0396246e+02   0.000000e+00   9.847805e+03     20s
+   54412    5.0717939e+02   0.000000e+00   2.009793e+06     25s
+   59042    5.1280739e+02   0.000000e+00   1.317909e+05     30s
+   63372    5.1873140e+02   0.000000e+00   6.563160e+04     35s
+   67442    5.2348306e+02   0.000000e+00   2.552774e+05     40s
+Concurrent spin time: 3.18s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+   50533    5.5825292e+02   0.000000e+00   0.000000e+00     44s
+
+Root relaxation: objective 5.582529e+02, 50533 iterations, 43.91 seconds (126.96 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  558.25292    0 6210  275.00000  558.25292   103%     -   51s
+H    0     0                     278.0000000  558.25292   101%     -   54s
+H    0     0                     281.0000000  558.25292  98.7%     -   56s
+H    0     0                     284.0000000  558.25292  96.6%     -  115s
+H    0     0                     287.0000000  558.25292  94.5%     -  115s
+H    0     0                     292.0000000  558.25292  91.2%     -  115s
+     0     0  515.27984    0 4842  292.00000  515.27984  76.5%     -  694s
+     0     0  515.15988    0 4520  292.00000  515.15988  76.4%     -  788s
+     0     0  515.15988    0 4408  292.00000  515.15988  76.4%     -  812s
+     0     0  514.68825    0 4415  292.00000  514.68825  76.3%     -  818s
+     0     0  514.68825    0 4421  292.00000  514.68825  76.3%     -  818s
+H    0     0                     294.0000000  514.68825  75.1%     -  981s
+     0     0  514.68825    0 4411  294.00000  514.68825  75.1%     -  981s
+     0     0  514.68825    0 4386  294.00000  514.68825  75.1%     - 1015s
+     0     0  514.50099    0 4346  294.00000  514.50099  75.0%     - 1020s
+     0     0  514.48645    0 4318  294.00000  514.48645  75.0%     - 1024s
+     0     0  514.48551    0 4318  294.00000  514.48551  75.0%     - 1024s
+     0     0  514.40954    0 4293  294.00000  514.40954  75.0%     - 1285s
+     0     0  514.40410    0 4306  294.00000  514.40410  75.0%     - 1287s
+     0     0  514.40364    0 4308  294.00000  514.40364  75.0%     - 1287s
+     0     0  514.33326    0 4296  294.00000  514.33326  74.9%     - 1479s
+     0     0  514.33057    0 4297  294.00000  514.33057  74.9%     - 1481s
+     0     0  514.27197    0 4254  294.00000  514.27197  74.9%     - 1671s
+     0     0  514.27197    0 4062  294.00000  514.27197  74.9%     - 1683s
+
+Cutting planes:
+  Flow cover: 50
+  Zero half: 178
+  Mod-K: 3
+  RLT: 647
+  BQP: 371
+
+Explored 1 nodes (458488 simplex iterations) in 3240.15 seconds (5950.96 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 7: 294 292 287 ... 275
+
+Time limit reached
+Best objective 2.940000000000e+02, best bound 5.140000000000e+02, gap 74.8299%
+
+================================================================
+  SUMMARY for ba.1000.10.2.dat
+================================================================
+  |V|=1000  |E|=9900  bipartite=False
+  Heuristic LB           : 275 vertices  (360.40s)
+  Warm start applied     : True
+  4-cycle cuts           : 0
+  Common-neighbor cuts   : 0
+  Model                  : 33700 vars, 54502 constrs
+  Objective (LB)         : 294
+  Best bound (UB)        : 514.0000
+  MIP gap                : 74.83%
+  Gurobi status          : TIME_LIMIT
+  Path length            : 294 vertices
+  Path valid             : True
+  MIP solve time         : 3240.40s
+  Total wall time        : 3601.22s
+================================================================
+

@@ -1,0 +1,6 @@
+Solving instance mg-braveheart.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True
+Done. Objective=11  Gap=0.00%  Status=2  Lazycuts=295  4cycles=19  CNcuts=875  Time=3.2s  Results -> results/results_matsypura2019_CUT_H_V.xlsx

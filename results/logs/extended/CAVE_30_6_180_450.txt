@@ -1,0 +1,146 @@
+
+================================================================
+  Flow-based LIP solver for CAVE_30_6_180_450.dat
+  |V|=180, |E|=450, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=180 |E|=450
+[heuristic] trying 180 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=61  start=1  terminal=175  (vertex 1, idx=0, time=0.1s)
+[heuristic]   progress: 50/180 starts  best=61  time=2.6s
+[heuristic]   progress: 100/180 starts  best=61  time=4.9s
+[heuristic]   progress: 150/180 starts  best=61  time=7.2s
+[heuristic] warm-start complete: length=61  start=1  terminal=175  total_time=8.50s
+[heuristic] warm-start path: [1, 5, 6, 11, 12, 17, 18, 23, 24, 29, 30, 35, 36, 41, 42, 47, 48, 53, 54, 59, 60, 65, 66, 71, 72, 77, 78, 83, 84, 89, 90, 95, 96, 101, 102, 107, 108, 113, 114, 119, 120, 125, 126, 131, 132, 137, 138, 143, 144, 149, 150, 155, 156, 161, 162, 167, 168, 173, 174, 176, 175]
+
+  Heuristic: 61 vertices, valid=True, time=8.50s
+
+  Enumerating induced 4-cycles ...
+  0 induced 4-cycles  (0.000s)
+  Enumerating common-neighbor pairs ...
+  450 pairs with >= 2 common neighbors  (0.001s)
+
+  Stage 2: Flow MIP  (budget 3591s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 2070 variables, 3602 constraints
+  Warm start applied: True  (heuristic path = 61 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Sat Aug 22 17:57:16 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5914955966999996e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 3602 rows, 2070 columns and 12270 nonzeros (Max)
+Model fingerprint: 0x2c39d042
+Model has 180 linear objective coefficients
+Variable types: 1080 continuous, 990 integer (990 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+02]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 7e+00]
+
+Loaded user MIP start with objective 61
+
+Presolve time: 0.02s
+Presolved: 3602 rows, 2070 columns, 12270 nonzeros
+Variable types: 1080 continuous, 990 integer (990 binary)
+
+Root relaxation: objective 1.103333e+02, 1411 iterations, 0.02 seconds (0.04 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  110.33333    0  626   61.00000  110.33333  80.9%     -    0s
+     0     0   92.95278    0  602   61.00000   92.95278  52.4%     -    0s
+     0     0   92.33810    0  591   61.00000   92.33810  51.4%     -    0s
+     0     0   89.83240    0  591   61.00000   89.83240  47.3%     -    0s
+     0     0   89.83240    0  578   61.00000   89.83240  47.3%     -    0s
+     0     0   89.83240    0  579   61.00000   89.83240  47.3%     -    0s
+     0     0   89.83240    0  572   61.00000   89.83240  47.3%     -    0s
+     0     0   89.83240    0  573   61.00000   89.83240  47.3%     -    0s
+     0     0   88.23926    0  575   61.00000   88.23926  44.7%     -    0s
+     0     0   86.49045    0  514   61.00000   86.49045  41.8%     -    0s
+     0     0   85.09538    0  461   61.00000   85.09538  39.5%     -    0s
+     0     0   84.21631    0  499   61.00000   84.21631  38.1%     -    0s
+     0     0   84.05529    0  497   61.00000   84.05529  37.8%     -    0s
+     0     0   84.05529    0  496   61.00000   84.05529  37.8%     -    0s
+     0     0   84.05529    0  493   61.00000   84.05529  37.8%     -    0s
+     0     0   84.05529    0  495   61.00000   84.05529  37.8%     -    0s
+     0     0   84.05529    0  491   61.00000   84.05529  37.8%     -    0s
+     0     0   84.05529    0  504   61.00000   84.05529  37.8%     -    0s
+     0     0   84.05529    0  505   61.00000   84.05529  37.8%     -    0s
+     0     0   77.82724    0  445   61.00000   77.82724  27.6%     -    1s
+     0     0   77.38266    0  433   61.00000   77.38266  26.9%     -    1s
+     0     0   77.26722    0  430   61.00000   77.26722  26.7%     -    1s
+     0     0   77.21421    0  439   61.00000   77.21421  26.6%     -    1s
+     0     0   77.19224    0  437   61.00000   77.19224  26.5%     -    1s
+     0     0   77.18701    0  423   61.00000   77.18701  26.5%     -    1s
+     0     0   77.17870    0  425   61.00000   77.17870  26.5%     -    1s
+     0     0   77.17870    0  426   61.00000   77.17870  26.5%     -    1s
+     0     0   73.83618    0  457   61.00000   73.83618  21.0%     -    1s
+     0     0   72.89280    0  397   61.00000   72.89280  19.5%     -    1s
+     0     0   72.64124    0  390   61.00000   72.64124  19.1%     -    1s
+     0     0   72.63262    0  392   61.00000   72.63262  19.1%     -    1s
+     0     0   72.60057    0  389   61.00000   72.60057  19.0%     -    1s
+     0     0   72.60057    0  387   61.00000   72.60057  19.0%     -    1s
+     0     0   66.22639    0  481   61.00000   66.22639  8.57%     -    1s
+     0     0   66.22639    0  406   61.00000   66.22639  8.57%     -    1s
+     0     2   66.22639    0  404   61.00000   66.22639  8.57%     -    1s
+   548     2     cutoff   76        61.00000   62.00000  1.64%   383    5s
+
+Cutting planes:
+  Gomory: 130
+  Cover: 29
+  MIR: 53
+  Flow cover: 562
+  Zero half: 264
+  Network: 4
+  RLT: 141
+  Relax-and-lift: 15
+  BQP: 173
+
+Explored 566 nodes (240135 simplex iterations) in 5.27 seconds (9.84 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 61 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 6.100000000000e+01, best bound 6.100000000000e+01, gap 0.0000%
+
+================================================================
+  SUMMARY for CAVE_30_6_180_450.dat
+================================================================
+  |V|=180  |E|=450  bipartite=False
+  Heuristic LB           : 61 vertices  (8.50s)
+  Warm start applied     : True
+  4-cycle cuts           : 0
+  Common-neighbor cuts   : 450
+  Model                  : 2070 vars, 3602 constrs
+  Objective (LB)         : 61
+  Best bound (UB)        : 61.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 61 vertices
+  Path valid             : True
+  MIP solve time         : 5.26s
+  Total wall time        : 13.81s
+================================================================
+
