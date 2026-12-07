@@ -1,0 +1,1175 @@
+
+Gurobi 13.0.0 (win64) logging started Sun Aug 16 22:39:13 2026
+
+Set parameter TimeLimit to value 3.5980740168094635e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5980740168094635e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 85211 rows, 6000 columns and 5205200 nonzeros (Max)
+Model fingerprint: 0xea84a966
+Model has 6000 linear objective coefficients
+Variable types: 0 continuous, 6000 integer (6000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 6.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 5s)...
+Presolve added 0 rows and 6 columns
+Presolve time: 9.59s
+Presolved: 85211 rows, 6006 columns, 5195216 nonzeros
+Variable types: 0 continuous, 6006 integer (6006 binary)
+Root relaxation presolved: 6006 rows, 91217 columns, 5201222 nonzeros
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    1.0000000e+03   0.000000e+00   9.811990e+05     13s
+    2993    5.5949943e+00   0.000000e+00   1.745280e+05     15s
+    8146    5.3652726e+00   0.000000e+00   2.343681e+01     20s
+    8199    6.0000000e+00   0.000000e+00   0.000000e+00     20s
+
+Root relaxation: cutoff, 8199 iterations, 9.47 seconds (28.84 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0     cutoff    0         6.00000    6.00000  0.00%     -   20s
+
+Explored 1 nodes (8199 simplex iterations) in 20.33 seconds (35.16 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 6 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 6.000000000000e+00, best bound 6.000000000000e+00, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Sun Aug 16 22:39:36 2026
+
+Set parameter TimeLimit to value 3.5750982339382172e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5750982339382172e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 189221 rows, 11000 columns and 10923200 nonzeros (Max)
+Model fingerprint: 0xf6dba768
+Model has 11000 linear objective coefficients
+Variable types: 0 continuous, 11000 integer (11000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 11.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 6s)...
+Presolve removed 0 rows and 0 columns (presolve time = 10s)...
+Presolve removed 11 rows and 0 columns (presolve time = 15s)...
+Presolve added 0 rows and 11 columns
+Presolve time: 19.01s
+Presolved: 189221 rows, 11011 columns, 10903231 nonzeros
+Variable types: 0 continuous, 11011 integer (11011 binary)
+Root relaxation presolved: 11011 rows, 200232 columns, 10914242 nonzeros
+
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.07s
+
+Solved with dual simplex
+
+Root relaxation: cutoff, 173 iterations, 5.56 seconds (10.35 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0     cutoff    0        11.00000   11.00000  0.00%     -   27s
+
+Explored 1 nodes (173 simplex iterations) in 27.28 seconds (24.10 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 11 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.100000000000e+01, best bound 1.100000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Sun Aug 16 22:40:10 2026
+
+Set parameter TimeLimit to value 3.5414709112644196e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5414709112644196e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 293231 rows, 16000 columns and 17136200 nonzeros (Max)
+Model fingerprint: 0x2bbbacee
+Model has 16000 linear objective coefficients
+Variable types: 0 continuous, 16000 integer (16000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 16.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 5s)...
+Presolve removed 0 rows and 0 columns (presolve time = 11s)...
+Presolve removed 0 rows and 0 columns (presolve time = 15s)...
+Presolve removed 0 rows and 0 columns (presolve time = 20s)...
+Presolve removed 16 rows and 0 columns (presolve time = 25s)...
+Presolve removed 16 rows and 0 columns (presolve time = 31s)...
+Presolve added 0 rows and 16 columns
+Presolve time: 30.82s
+Presolved: 293231 rows, 16016 columns, 17106246 nonzeros
+Variable types: 0 continuous, 16016 integer (16016 binary)
+Root relaxation presolved: 16016 rows, 309247 columns, 17122262 nonzeros
+
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.06s
+
+Solved with dual simplex
+
+Root relaxation: cutoff, 319 iterations, 9.27 seconds (16.62 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0     cutoff    0        16.00000   16.00000  0.00%     -   44s
+
+Explored 1 nodes (319 simplex iterations) in 44.44 seconds (59.63 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 16 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.600000000000e+01, best bound 1.600000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Sun Aug 16 22:41:04 2026
+
+Set parameter TimeLimit to value 3.4872390494346619e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.4872390494346619e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 397241 rows, 21000 columns and 23844200 nonzeros (Max)
+Model fingerprint: 0xa66be9b6
+Model has 21000 linear objective coefficients
+Variable types: 0 continuous, 21000 integer (21000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 20.0000000
+Found heuristic solution: objective 21.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 6s)...
+Presolve removed 0 rows and 0 columns (presolve time = 11s)...
+Presolve removed 0 rows and 0 columns (presolve time = 17s)...
+Presolve removed 0 rows and 0 columns (presolve time = 20s)...
+Presolve removed 0 rows and 0 columns (presolve time = 25s)...
+Presolve removed 0 rows and 0 columns (presolve time = 30s)...
+Presolve removed 0 rows and 0 columns (presolve time = 36s)...
+Presolve removed 21 rows and 0 columns (presolve time = 40s)...
+Presolve removed 21 rows and 0 columns (presolve time = 46s)...
+Presolve added 0 rows and 21 columns
+Presolve time: 47.35s
+Presolved: 397241 rows, 21021 columns, 23804261 nonzeros
+Variable types: 0 continuous, 21021 integer (21021 binary)
+Root relaxation presolved: 21021 rows, 418262 columns, 23825282 nonzeros
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Concurrent spin time: 0.29s (can be avoided by choosing Method=3)
+
+Solved with dual simplex
+
+Root relaxation: cutoff, 699 iterations, 14.95 seconds (24.46 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0     cutoff    0        21.00000   21.00000  0.00%     -   73s
+
+Explored 1 nodes (699 simplex iterations) in 73.58 seconds (87.61 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 2: 21 20 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.100000000000e+01, best bound 2.100000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Sun Aug 16 22:42:31 2026
+
+Set parameter TimeLimit to value 3.4000876054763794e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.4000876054763794e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 501251 rows, 26000 columns and 31047200 nonzeros (Max)
+Model fingerprint: 0x95a8716d
+Model has 26000 linear objective coefficients
+Variable types: 0 continuous, 26000 integer (26000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 20.0000000
+Found heuristic solution: objective 26.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 6s)...
+Presolve removed 0 rows and 0 columns (presolve time = 10s)...
+Presolve removed 0 rows and 0 columns (presolve time = 15s)...
+Presolve removed 0 rows and 0 columns (presolve time = 21s)...
+Presolve removed 0 rows and 0 columns (presolve time = 26s)...
+Presolve removed 0 rows and 0 columns (presolve time = 30s)...
+Presolve removed 0 rows and 0 columns (presolve time = 35s)...
+Presolve removed 0 rows and 0 columns (presolve time = 40s)...
+Presolve removed 0 rows and 0 columns (presolve time = 45s)...
+Presolve removed 26 rows and 0 columns (presolve time = 52s)...
+Presolve removed 26 rows and 0 columns (presolve time = 55s)...
+Presolve removed 26 rows and 0 columns (presolve time = 61s)...
+Presolve added 0 rows and 26 columns
+Presolve time: 63.49s
+Presolved: 501251 rows, 26026 columns, 30997276 nonzeros
+Variable types: 0 continuous, 26026 integer (26026 binary)
+Root relaxation presolved: 26026 rows, 527277 columns, 31023302 nonzeros
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Concurrent spin time: 0.20s
+
+Solved with dual simplex
+
+Root relaxation: cutoff, 903 iterations, 20.47 seconds (32.62 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0     cutoff    0        26.00000   26.00000  0.00%     -   99s
+
+Explored 1 nodes (903 simplex iterations) in 99.61 seconds (115.91 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 2: 26 20 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.600000000000e+01, best bound 2.600000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Sun Aug 16 22:44:28 2026
+
+Set parameter TimeLimit to value 3.2828855855464935e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.2828855855464935e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 605261 rows, 31000 columns and 38745200 nonzeros (Max)
+Model fingerprint: 0x7e9b3376
+Model has 31000 linear objective coefficients
+Variable types: 0 continuous, 31000 integer (31000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 20.0000000
+Found heuristic solution: objective 31.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 7s)...
+Presolve removed 0 rows and 0 columns (presolve time = 10s)...
+Presolve removed 0 rows and 0 columns (presolve time = 17s)...
+Presolve removed 0 rows and 0 columns (presolve time = 20s)...
+Presolve removed 0 rows and 0 columns (presolve time = 27s)...
+Presolve removed 0 rows and 0 columns (presolve time = 30s)...
+Presolve removed 0 rows and 0 columns (presolve time = 36s)...
+Presolve removed 0 rows and 0 columns (presolve time = 40s)...
+Presolve removed 0 rows and 0 columns (presolve time = 45s)...
+Presolve removed 0 rows and 0 columns (presolve time = 50s)...
+Presolve removed 0 rows and 0 columns (presolve time = 55s)...
+Presolve removed 0 rows and 0 columns (presolve time = 61s)...
+Presolve removed 31 rows and 0 columns (presolve time = 66s)...
+Presolve removed 31 rows and 0 columns (presolve time = 70s)...
+Presolve removed 31 rows and 0 columns (presolve time = 77s)...
+Presolve removed 31 rows and 0 columns (presolve time = 80s)...
+Presolve added 0 rows and 31 columns
+Presolve time: 80.47s
+Presolved: 605261 rows, 31031 columns, 38685291 nonzeros
+Variable types: 0 continuous, 31031 integer (31031 binary)
+Root relaxation presolved: 31031 rows, 636292 columns, 38716322 nonzeros
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Concurrent spin time: 0.21s
+
+Solved with dual simplex
+
+Root relaxation: cutoff, 1060 iterations, 26.80 seconds (41.73 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0     cutoff    0        31.00000   31.00000  0.00%     -  127s
+
+Explored 1 nodes (1060 simplex iterations) in 127.28 seconds (146.73 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 2: 31 20 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.100000000000e+01, best bound 3.100000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Sun Aug 16 22:46:57 2026
+
+Set parameter TimeLimit to value 3.1338753218650818e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.1338753218650818e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 709271 rows, 36000 columns and 46938200 nonzeros (Max)
+Model fingerprint: 0x34d7d027
+Model has 36000 linear objective coefficients
+Variable types: 0 continuous, 36000 integer (36000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 20.0000000
+Found heuristic solution: objective 32.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 5s)...
+Presolve removed 0 rows and 0 columns (presolve time = 13s)...
+Presolve removed 0 rows and 0 columns (presolve time = 17s)...
+Presolve removed 0 rows and 0 columns (presolve time = 21s)...
+Presolve removed 0 rows and 0 columns (presolve time = 25s)...
+Presolve removed 0 rows and 0 columns (presolve time = 33s)...
+Presolve removed 0 rows and 0 columns (presolve time = 37s)...
+Presolve removed 0 rows and 0 columns (presolve time = 41s)...
+Presolve removed 0 rows and 0 columns (presolve time = 45s)...
+Presolve removed 0 rows and 0 columns (presolve time = 50s)...
+Presolve removed 0 rows and 0 columns (presolve time = 55s)...
+Presolve removed 0 rows and 0 columns (presolve time = 60s)...
+Presolve removed 0 rows and 0 columns (presolve time = 65s)...
+Presolve removed 0 rows and 0 columns (presolve time = 73s)...
+Presolve removed 36 rows and 0 columns (presolve time = 76s)...
+Presolve removed 36 rows and 0 columns (presolve time = 80s)...
+Presolve removed 36 rows and 0 columns (presolve time = 85s)...
+Presolve removed 36 rows and 0 columns (presolve time = 93s)...
+Presolve removed 36 rows and 0 columns (presolve time = 97s)...
+Presolve added 0 rows and 36 columns
+Presolve time: 97.43s
+Presolved: 709271 rows, 36036 columns, 46868306 nonzeros
+Variable types: 0 continuous, 36036 integer (36036 binary)
+Root relaxation presolved: 36036 rows, 745307 columns, 46904342 nonzeros
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Concurrent spin time: 0.25s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    1584    3.6000000e+01   0.000000e+00   0.000000e+00    154s
+
+Root relaxation: objective 3.600000e+01, 1584 iterations, 32.89 seconds (51.29 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+H    0     0                      36.0000000   36.00000  0.00%     -  155s
+     0     0   36.00000    0  289   36.00000   36.00000  0.00%     -  155s
+
+Explored 1 nodes (1584 simplex iterations) in 155.58 seconds (180.19 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 3: 36 32 20 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.600000000000e+01, best bound 3.600000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Sun Aug 16 22:49:59 2026
+
+Set parameter TimeLimit to value 2.9521523203849792e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  2.9521523203849792e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 813281 rows, 41000 columns and 55626200 nonzeros (Max)
+Model fingerprint: 0x278b42a2
+Model has 41000 linear objective coefficients
+Variable types: 0 continuous, 41000 integer (41000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 20.0000000
+Found heuristic solution: objective 32.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 6s)...
+Presolve removed 0 rows and 0 columns (presolve time = 11s)...
+Presolve removed 0 rows and 0 columns (presolve time = 15s)...
+Presolve removed 0 rows and 0 columns (presolve time = 20s)...
+Presolve removed 0 rows and 0 columns (presolve time = 30s)...
+Presolve removed 0 rows and 0 columns (presolve time = 30s)...
+Presolve removed 0 rows and 0 columns (presolve time = 39s)...
+Presolve removed 0 rows and 0 columns (presolve time = 44s)...
+Presolve removed 0 rows and 0 columns (presolve time = 49s)...
+Presolve removed 0 rows and 0 columns (presolve time = 53s)...
+Presolve removed 0 rows and 0 columns (presolve time = 56s)...
+Presolve removed 0 rows and 0 columns (presolve time = 60s)...
+Presolve removed 0 rows and 0 columns (presolve time = 65s)...
+Presolve removed 0 rows and 0 columns (presolve time = 70s)...
+Presolve removed 0 rows and 0 columns (presolve time = 75s)...
+Presolve removed 0 rows and 0 columns (presolve time = 80s)...
+Presolve removed 0 rows and 0 columns (presolve time = 86s)...
+Presolve removed 41 rows and 0 columns (presolve time = 95s)...
+Presolve removed 41 rows and 0 columns (presolve time = 95s)...
+Presolve removed 41 rows and 0 columns (presolve time = 100s)...
+Presolve removed 41 rows and 0 columns (presolve time = 105s)...
+Presolve removed 41 rows and 0 columns (presolve time = 111s)...
+Presolve removed 41 rows and 0 columns (presolve time = 115s)...
+Presolve added 0 rows and 41 columns
+Presolve time: 115.31s
+Presolved: 813281 rows, 41041 columns, 55546321 nonzeros
+Variable types: 0 continuous, 41041 integer (41041 binary)
+Root relaxation presolved: 41041 rows, 854322 columns, 55587362 nonzeros
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Concurrent spin time: 0.27s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    1249    4.1000000e+01   0.000000e+00   0.000000e+00    183s
+
+Root relaxation: objective 4.100000e+01, 1249 iterations, 39.27 seconds (60.89 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+H    0     0                      41.0000000   41.00000  0.00%     -  184s
+     0     0   41.00000    0  294   41.00000   41.00000  0.00%     -  184s
+
+Explored 1 nodes (1249 simplex iterations) in 184.88 seconds (214.45 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 3: 41 32 20 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.100000000000e+01, best bound 4.100000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Sun Aug 16 22:53:34 2026
+
+Set parameter TimeLimit to value 2.7368639974594116e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  2.7368639974594116e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 917291 rows, 46000 columns and 64809200 nonzeros (Max)
+Model fingerprint: 0x9b8f4aeb
+Model has 46000 linear objective coefficients
+Variable types: 0 continuous, 46000 integer (46000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 20.0000000
+Found heuristic solution: objective 32.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 7s)...
+Presolve removed 0 rows and 0 columns (presolve time = 13s)...
+Presolve removed 0 rows and 0 columns (presolve time = 18s)...
+Presolve removed 0 rows and 0 columns (presolve time = 23s)...
+Presolve removed 0 rows and 0 columns (presolve time = 28s)...
+Presolve removed 0 rows and 0 columns (presolve time = 34s)...
+Presolve removed 0 rows and 0 columns (presolve time = 45s)...
+Presolve removed 0 rows and 0 columns (presolve time = 51s)...
+Presolve removed 0 rows and 0 columns (presolve time = 56s)...
+Presolve removed 0 rows and 0 columns (presolve time = 61s)...
+Presolve removed 0 rows and 0 columns (presolve time = 65s)...
+Presolve removed 0 rows and 0 columns (presolve time = 70s)...
+Presolve removed 0 rows and 0 columns (presolve time = 75s)...
+Presolve removed 0 rows and 0 columns (presolve time = 80s)...
+Presolve removed 0 rows and 0 columns (presolve time = 85s)...
+Presolve removed 0 rows and 0 columns (presolve time = 90s)...
+Presolve removed 0 rows and 0 columns (presolve time = 99s)...
+Presolve removed 0 rows and 0 columns (presolve time = 100s)...
+Presolve removed 46 rows and 0 columns (presolve time = 109s)...
+Presolve removed 46 rows and 0 columns (presolve time = 110s)...
+Presolve removed 46 rows and 0 columns (presolve time = 115s)...
+Presolve removed 46 rows and 0 columns (presolve time = 120s)...
+Presolve removed 46 rows and 0 columns (presolve time = 128s)...
+Presolve removed 46 rows and 0 columns (presolve time = 133s)...
+Presolve added 0 rows and 46 columns
+Presolve time: 133.46s
+Presolved: 917291 rows, 46046 columns, 64719336 nonzeros
+Variable types: 0 continuous, 46046 integer (46046 binary)
+Root relaxation presolved: 46046 rows, 963337 columns, 64765382 nonzeros
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Concurrent spin time: 0.34s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    1242    4.6000000e+01   0.000000e+00   0.000000e+00    212s
+
+Root relaxation: objective 4.600000e+01, 1242 iterations, 44.90 seconds (70.92 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+H    0     0                      46.0000000   46.00000  0.00%     -  212s
+     0     0   46.00000    0  432   46.00000   46.00000  0.00%     -  212s
+
+Explored 1 nodes (1242 simplex iterations) in 213.21 seconds (250.90 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 3: 46 32 20 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.600000000000e+01, best bound 4.600000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Sun Aug 16 22:57:43 2026
+
+Set parameter TimeLimit to value 2.4881991400718689e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  2.4881991400718689e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 1021301 rows, 51000 columns and 74487200 nonzeros (Max)
+Model fingerprint: 0x1f4520e0
+Model has 51000 linear objective coefficients
+Variable types: 0 continuous, 51000 integer (51000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 20.0000000
+Found heuristic solution: objective 32.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 8s)...
+Presolve removed 0 rows and 0 columns (presolve time = 14s)...
+Presolve removed 0 rows and 0 columns (presolve time = 20s)...
+Presolve removed 0 rows and 0 columns (presolve time = 26s)...
+Presolve removed 0 rows and 0 columns (presolve time = 32s)...
+Presolve removed 0 rows and 0 columns (presolve time = 39s)...
+Presolve removed 0 rows and 0 columns (presolve time = 52s)...
+Presolve removed 0 rows and 0 columns (presolve time = 58s)...
+Presolve removed 0 rows and 0 columns (presolve time = 64s)...
+Presolve removed 0 rows and 0 columns (presolve time = 70s)...
+Presolve removed 0 rows and 0 columns (presolve time = 75s)...
+Presolve removed 0 rows and 0 columns (presolve time = 80s)...
+Presolve removed 0 rows and 0 columns (presolve time = 85s)...
+Presolve removed 0 rows and 0 columns (presolve time = 90s)...
+Presolve removed 0 rows and 0 columns (presolve time = 95s)...
+Presolve removed 0 rows and 0 columns (presolve time = 100s)...
+Presolve removed 0 rows and 0 columns (presolve time = 105s)...
+Presolve removed 0 rows and 0 columns (presolve time = 112s)...
+Presolve removed 0 rows and 0 columns (presolve time = 116s)...
+Presolve removed 51 rows and 0 columns (presolve time = 124s)...
+Presolve removed 51 rows and 0 columns (presolve time = 125s)...
+Presolve removed 51 rows and 0 columns (presolve time = 130s)...
+Presolve removed 51 rows and 0 columns (presolve time = 135s)...
+Presolve removed 51 rows and 0 columns (presolve time = 146s)...
+Presolve removed 51 rows and 0 columns (presolve time = 152s)...
+Presolve added 0 rows and 51 columns
+Presolve time: 152.41s
+Presolved: 1021301 rows, 51051 columns, 74387351 nonzeros
+Variable types: 0 continuous, 51051 integer (51051 binary)
+Root relaxation presolved: 51051 rows, 1072352 columns, 74438402 nonzeros
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Concurrent spin time: 0.33s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    1690    5.1000000e+01   0.000000e+00   0.000000e+00    241s
+
+Root relaxation: objective 5.100000e+01, 1690 iterations, 51.48 seconds (82.67 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+H    0     0                      51.0000000   51.00000  0.00%     -  242s
+     0     0   51.00000    0  512   51.00000   51.00000  0.00%     -  242s
+
+Explored 1 nodes (1690 simplex iterations) in 242.64 seconds (289.94 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 3: 51 32 20 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 5.100000000000e+01, best bound 5.100000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Sun Aug 16 23:02:26 2026
+
+Set parameter TimeLimit to value 2.2052965838909149e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  2.2052965838909149e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 1125311 rows, 56000 columns and 84660200 nonzeros (Max)
+Model fingerprint: 0x9e3d1bec
+Model has 56000 linear objective coefficients
+Variable types: 0 continuous, 56000 integer (56000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 20.0000000
+Found heuristic solution: objective 32.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 9s)...
+Presolve removed 0 rows and 0 columns (presolve time = 16s)...
+Presolve removed 0 rows and 0 columns (presolve time = 23s)...
+Presolve removed 0 rows and 0 columns (presolve time = 30s)...
+Presolve removed 0 rows and 0 columns (presolve time = 37s)...
+Presolve removed 0 rows and 0 columns (presolve time = 45s)...
+Presolve removed 0 rows and 0 columns (presolve time = 45s)...
+Presolve removed 0 rows and 0 columns (presolve time = 59s)...
+Presolve removed 0 rows and 0 columns (presolve time = 67s)...
+Presolve removed 0 rows and 0 columns (presolve time = 73s)...
+Presolve removed 0 rows and 0 columns (presolve time = 80s)...
+Presolve removed 0 rows and 0 columns (presolve time = 85s)...
+Presolve removed 0 rows and 0 columns (presolve time = 90s)...
+Presolve removed 0 rows and 0 columns (presolve time = 95s)...
+Presolve removed 0 rows and 0 columns (presolve time = 100s)...
+Presolve removed 0 rows and 0 columns (presolve time = 106s)...
+Presolve removed 0 rows and 0 columns (presolve time = 110s)...
+Presolve removed 0 rows and 0 columns (presolve time = 115s)...
+Presolve removed 0 rows and 0 columns (presolve time = 120s)...
+Presolve removed 0 rows and 0 columns (presolve time = 127s)...
+Presolve removed 0 rows and 0 columns (presolve time = 131s)...
+Presolve removed 56 rows and 0 columns (presolve time = 140s)...
+Presolve removed 56 rows and 0 columns (presolve time = 145s)...
+Presolve removed 56 rows and 0 columns (presolve time = 150s)...
+Presolve removed 56 rows and 0 columns (presolve time = 155s)...
+Presolve removed 56 rows and 0 columns (presolve time = 166s)...
+Presolve removed 56 rows and 0 columns (presolve time = 173s)...
+Presolve added 0 rows and 56 columns
+Presolve time: 172.98s
+Presolved: 1125311 rows, 56056 columns, 84550366 nonzeros
+Variable types: 0 continuous, 56056 integer (56056 binary)
+Root relaxation presolved: 56056 rows, 1181367 columns, 84606422 nonzeros
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Concurrent spin time: 0.39s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    1837    5.6000000e+01   0.000000e+00   0.000000e+00    277s
+
+Root relaxation: objective 5.600000e+01, 1837 iterations, 60.24 seconds (97.76 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   56.00000    0  449   32.00000   56.00000  75.0%     -  314s
+H    0     0                      33.0000000   56.00000  69.7%     -  318s
+H    0     0                      42.0000000   56.00000  33.3%     -  318s
+H    0     0                      56.0000000   56.00000  0.00%     -  319s
+     0     0   56.00000    0  449   56.00000   56.00000  0.00%     -  319s
+
+Explored 1 nodes (6064 simplex iterations) in 319.67 seconds (398.37 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 5: 56 42 33 ... 20
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 5.600000000000e+01, best bound 5.600000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Sun Aug 16 23:08:31 2026
+
+Set parameter TimeLimit to value 1.8401499052047729e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  1.8401499052047729e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 1229321 rows, 61000 columns and 95328200 nonzeros (Max)
+Model fingerprint: 0x289b45cb
+Model has 61000 linear objective coefficients
+Variable types: 0 continuous, 61000 integer (61000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 20.0000000
+Found heuristic solution: objective 32.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 10s)...
+Presolve removed 0 rows and 0 columns (presolve time = 11s)...
+Presolve removed 0 rows and 0 columns (presolve time = 19s)...
+Presolve removed 0 rows and 0 columns (presolve time = 26s)...
+Presolve removed 0 rows and 0 columns (presolve time = 34s)...
+Presolve removed 0 rows and 0 columns (presolve time = 42s)...
+Presolve removed 0 rows and 0 columns (presolve time = 50s)...
+Presolve removed 0 rows and 0 columns (presolve time = 67s)...
+Presolve removed 0 rows and 0 columns (presolve time = 75s)...
+Presolve removed 0 rows and 0 columns (presolve time = 83s)...
+Presolve removed 0 rows and 0 columns (presolve time = 90s)...
+Presolve removed 0 rows and 0 columns (presolve time = 95s)...
+Presolve removed 0 rows and 0 columns (presolve time = 100s)...
+Presolve removed 0 rows and 0 columns (presolve time = 105s)...
+Presolve removed 0 rows and 0 columns (presolve time = 110s)...
+Presolve removed 0 rows and 0 columns (presolve time = 115s)...
+Presolve removed 0 rows and 0 columns (presolve time = 120s)...
+Presolve removed 0 rows and 0 columns (presolve time = 125s)...
+Presolve removed 0 rows and 0 columns (presolve time = 130s)...
+Presolve removed 0 rows and 0 columns (presolve time = 135s)...
+Presolve removed 0 rows and 0 columns (presolve time = 142s)...
+Presolve removed 0 rows and 0 columns (presolve time = 147s)...
+Presolve removed 61 rows and 0 columns (presolve time = 157s)...
+Presolve removed 61 rows and 0 columns (presolve time = 160s)...
+Presolve removed 61 rows and 0 columns (presolve time = 165s)...
+Presolve removed 61 rows and 0 columns (presolve time = 170s)...
+Presolve removed 61 rows and 0 columns (presolve time = 175s)...
+Presolve removed 61 rows and 0 columns (presolve time = 186s)...
+Presolve removed 61 rows and 0 columns (presolve time = 194s)...
+Presolve added 0 rows and 61 columns
+Presolve time: 193.67s
+Presolved: 1229321 rows, 61061 columns, 95208381 nonzeros
+Variable types: 0 continuous, 61061 integer (61061 binary)
+Root relaxation presolved: 61061 rows, 1290382 columns, 95269442 nonzeros
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Concurrent spin time: 0.53s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    1898    6.1000000e+01   0.000000e+00   0.000000e+00    309s
+
+Root relaxation: objective 6.100000e+01, 1898 iterations, 66.96 seconds (110.83 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+H    0     0                      61.0000000   61.00000  0.00%     -  311s
+     0     0   61.00000    0  719   61.00000   61.00000  0.00%     -  311s
+
+Explored 1 nodes (1898 simplex iterations) in 311.83 seconds (379.25 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 3: 61 32 20 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 6.100000000000e+01, best bound 6.100000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Sun Aug 16 23:14:34 2026
+
+Set parameter TimeLimit to value 1.4773703880310059e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  1.4773703880310059e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 1333331 rows, 66000 columns and 106491200 nonzeros (Max)
+Model fingerprint: 0x417a184f
+Model has 66000 linear objective coefficients
+Variable types: 0 continuous, 66000 integer (66000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 20.0000000
+Found heuristic solution: objective 32.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 11s)...
+Presolve removed 0 rows and 0 columns (presolve time = 21s)...
+Presolve removed 0 rows and 0 columns (presolve time = 29s)...
+Presolve removed 0 rows and 0 columns (presolve time = 38s)...
+Presolve removed 0 rows and 0 columns (presolve time = 46s)...
+Presolve removed 0 rows and 0 columns (presolve time = 56s)...
+Presolve removed 0 rows and 0 columns (presolve time = 74s)...
+Presolve removed 0 rows and 0 columns (presolve time = 83s)...
+Presolve removed 0 rows and 0 columns (presolve time = 92s)...
+Presolve removed 0 rows and 0 columns (presolve time = 100s)...
+Presolve removed 0 rows and 0 columns (presolve time = 105s)...
+Presolve removed 0 rows and 0 columns (presolve time = 110s)...
+Presolve removed 0 rows and 0 columns (presolve time = 115s)...
+Presolve removed 0 rows and 0 columns (presolve time = 120s)...
+Presolve removed 0 rows and 0 columns (presolve time = 125s)...
+Presolve removed 0 rows and 0 columns (presolve time = 130s)...
+Presolve removed 0 rows and 0 columns (presolve time = 135s)...
+Presolve removed 0 rows and 0 columns (presolve time = 140s)...
+Presolve removed 0 rows and 0 columns (presolve time = 145s)...
+Presolve removed 0 rows and 0 columns (presolve time = 150s)...
+Presolve removed 0 rows and 0 columns (presolve time = 158s)...
+Presolve removed 0 rows and 0 columns (presolve time = 160s)...
+Presolve removed 66 rows and 0 columns (presolve time = 166s)...
+Presolve removed 66 rows and 0 columns (presolve time = 174s)...
+Presolve removed 66 rows and 0 columns (presolve time = 175s)...
+Presolve removed 66 rows and 0 columns (presolve time = 180s)...
+Presolve removed 66 rows and 0 columns (presolve time = 185s)...
+Presolve removed 66 rows and 0 columns (presolve time = 190s)...
+Presolve removed 66 rows and 0 columns (presolve time = 196s)...
+Presolve removed 66 rows and 0 columns (presolve time = 207s)...
+Presolve removed 66 rows and 0 columns (presolve time = 217s)...
+Presolve added 0 rows and 66 columns
+Presolve time: 216.64s
+Presolved: 1333331 rows, 66066 columns, 106361396 nonzeros
+Variable types: 0 continuous, 66066 integer (66066 binary)
+Root relaxation presolved: 66066 rows, 1399397 columns, 106427462 nonzeros
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Concurrent spin time: 0.46s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    2413    6.6000000e+01   0.000000e+00   0.000000e+00    348s
+
+Root relaxation: objective 6.600000e+01, 2413 iterations, 76.66 seconds (128.07 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   66.00000    0  149   32.00000   66.00000   106%     -  403s
+H    0     0                      46.0000000   66.00000  43.5%     -  408s
+H    0     0                      54.0000000   66.00000  22.2%     -  409s
+H    0     0                      66.0000000   66.00000  0.00%     -  409s
+     0     0   66.00000    0  149   66.00000   66.00000  0.00%     -  409s
+
+Explored 1 nodes (7352 simplex iterations) in 410.41 seconds (523.36 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 5: 66 54 46 ... 20
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 6.600000000000e+01, best bound 6.600000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Sun Aug 16 23:22:21 2026
+
+Set parameter TimeLimit to value 1.0101786322593689e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  1.0101786322593689e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 1437341 rows, 71000 columns and 118149200 nonzeros (Max)
+Model fingerprint: 0x512f98ff
+Model has 71000 linear objective coefficients
+Variable types: 0 continuous, 71000 integer (71000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 20.0000000
+Found heuristic solution: objective 32.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 12s)...
+Presolve removed 0 rows and 0 columns (presolve time = 23s)...
+Presolve removed 0 rows and 0 columns (presolve time = 33s)...
+Presolve removed 0 rows and 0 columns (presolve time = 43s)...
+Presolve removed 0 rows and 0 columns (presolve time = 52s)...
+Presolve removed 0 rows and 0 columns (presolve time = 63s)...
+Presolve removed 0 rows and 0 columns (presolve time = 84s)...
+Presolve removed 0 rows and 0 columns (presolve time = 95s)...
+Presolve removed 0 rows and 0 columns (presolve time = 105s)...
+Presolve removed 0 rows and 0 columns (presolve time = 115s)...
+Presolve removed 0 rows and 0 columns (presolve time = 116s)...
+Presolve removed 0 rows and 0 columns (presolve time = 120s)...
+Presolve removed 0 rows and 0 columns (presolve time = 125s)...
+Presolve removed 0 rows and 0 columns (presolve time = 130s)...
+Presolve removed 0 rows and 0 columns (presolve time = 135s)...
+Presolve removed 0 rows and 0 columns (presolve time = 140s)...
+Presolve removed 0 rows and 0 columns (presolve time = 145s)...
+Presolve removed 0 rows and 0 columns (presolve time = 150s)...
+Presolve removed 0 rows and 0 columns (presolve time = 155s)...
+Presolve removed 0 rows and 0 columns (presolve time = 160s)...
+Presolve removed 0 rows and 0 columns (presolve time = 165s)...
+Presolve removed 0 rows and 0 columns (presolve time = 177s)...
+Presolve removed 0 rows and 0 columns (presolve time = 180s)...
+Presolve removed 71 rows and 0 columns (presolve time = 185s)...
+Presolve removed 71 rows and 0 columns (presolve time = 195s)...
+Presolve removed 71 rows and 0 columns (presolve time = 200s)...
+Presolve removed 71 rows and 0 columns (presolve time = 205s)...
+Presolve removed 71 rows and 0 columns (presolve time = 210s)...
+Presolve removed 71 rows and 0 columns (presolve time = 215s)...
+Presolve removed 71 rows and 0 columns (presolve time = 220s)...
+Presolve removed 71 rows and 0 columns (presolve time = 232s)...
+Presolve removed 71 rows and 0 columns (presolve time = 244s)...
+Presolve added 0 rows and 71 columns
+Presolve time: 243.77s
+Presolved: 1437341 rows, 71071 columns, 118009411 nonzeros
+Variable types: 0 continuous, 71071 integer (71071 binary)
+Root relaxation presolved: 71071 rows, 1508412 columns, 118080482 nonzeros
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Concurrent spin time: 0.59s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    2846    7.1000000e+01   0.000000e+00   0.000000e+00    398s
+
+Root relaxation: objective 7.100000e+01, 2846 iterations, 88.58 seconds (145.60 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   71.00000    0  632   32.00000   71.00000   122%     -  469s
+H    0     0                      36.0000000   71.00000  97.2%     -  475s
+H    0     0                      44.0000000   71.00000  61.4%     -  476s
+H    0     0                      71.0000000   71.00000  0.00%     -  499s
+     0     0   71.00000    0  632   71.00000   71.00000  0.00%     -  499s
+
+Explored 1 nodes (9344 simplex iterations) in 500.37 seconds (631.37 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 5: 71 44 36 ... 20
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.100000000000e+01, best bound 7.100000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Sun Aug 16 23:31:44 2026
+
+Set parameter TimeLimit to value 4.4701383638381958e+02
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  4.4701383638381958e+02
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 1541351 rows, 76000 columns and 130302200 nonzeros (Max)
+Model fingerprint: 0x877cb33e
+Model has 76000 linear objective coefficients
+Variable types: 0 continuous, 76000 integer (76000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 20.0000000
+Found heuristic solution: objective 32.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 13s)...
+Presolve removed 0 rows and 0 columns (presolve time = 26s)...
+Presolve removed 0 rows and 0 columns (presolve time = 36s)...
+Presolve removed 0 rows and 0 columns (presolve time = 49s)...
+Presolve removed 0 rows and 0 columns (presolve time = 59s)...
+Presolve removed 0 rows and 0 columns (presolve time = 72s)...
+Presolve removed 0 rows and 0 columns (presolve time = 95s)...
+Presolve removed 0 rows and 0 columns (presolve time = 106s)...
+Presolve removed 0 rows and 0 columns (presolve time = 117s)...
+Presolve removed 0 rows and 0 columns (presolve time = 128s)...
+Presolve removed 0 rows and 0 columns (presolve time = 130s)...
+Presolve removed 0 rows and 0 columns (presolve time = 135s)...
+Presolve removed 0 rows and 0 columns (presolve time = 140s)...
+Presolve removed 0 rows and 0 columns (presolve time = 145s)...
+Presolve removed 0 rows and 0 columns (presolve time = 150s)...
+Presolve removed 0 rows and 0 columns (presolve time = 155s)...
+Presolve removed 0 rows and 0 columns (presolve time = 160s)...
+Presolve removed 0 rows and 0 columns (presolve time = 165s)...
+Presolve removed 0 rows and 0 columns (presolve time = 170s)...
+Presolve removed 0 rows and 0 columns (presolve time = 175s)...
+Presolve removed 0 rows and 0 columns (presolve time = 180s)...
+Presolve removed 0 rows and 0 columns (presolve time = 185s)...
+Presolve removed 0 rows and 0 columns (presolve time = 196s)...
+Presolve removed 0 rows and 0 columns (presolve time = 202s)...
+Presolve removed 76 rows and 0 columns (presolve time = 215s)...
+Presolve removed 76 rows and 0 columns (presolve time = 220s)...
+Presolve removed 76 rows and 0 columns (presolve time = 225s)...
+Presolve removed 76 rows and 0 columns (presolve time = 230s)...
+Presolve removed 76 rows and 0 columns (presolve time = 235s)...
+Presolve removed 76 rows and 0 columns (presolve time = 240s)...
+Presolve removed 76 rows and 0 columns (presolve time = 257s)...
+Presolve removed 76 rows and 0 columns (presolve time = 269s)...
+Presolve added 0 rows and 76 columns
+Presolve time: 268.57s
+Presolved: 1541351 rows, 76076 columns, 130152426 nonzeros
+Variable types: 0 continuous, 76076 integer (76076 binary)
+Root relaxation presolved: 76076 rows, 1617427 columns, 130228502 nonzeros
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Concurrent spin time: 14.46s (can be avoided by choosing Method=3)
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    3903    7.6000000e+01   0.000000e+00   0.000000e+00    452s
+
+Root relaxation: time limit, 3903 iterations, 115.84 seconds (170.76 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0          -    0        32.00000 76000.0000      -     -  451s
+
+Explored 1 nodes (3903 simplex iterations) in 452.50 seconds (541.57 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 2: 32 20 
+
+Time limit reached
+Best objective 3.200000000000e+01, best bound 7.600000000000e+04, gap 237400.0000%

@@ -1,0 +1,6 @@
+Solving instance ER_150_p015_s1_150_1724.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True
+Done. Objective=37  Gap=24.32%  Status=9  Lazycuts=0  4cycles=25634  CNcuts=9658  Time=3601.2s  Results -> results/results_ext_CUT_H_V.xlsx

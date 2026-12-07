@@ -1,0 +1,105 @@
+
+================================================================
+  Flow-based LIP solver for TREE_500_s0_500_499.dat
+  |V|=500, |E|=499, bipartite=True
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=500 |E|=499
+[heuristic] bipartite graph detected — main loop capped at 180s, stagnation limit 150 starts
+[heuristic] trying 500 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=91  start=109  terminal=287  (vertex 109, idx=0, time=0.2s)
+[heuristic]   progress: 50/500 starts  best=91  time=4.6s
+[heuristic]   progress: 100/500 starts  best=91  time=8.9s
+[heuristic]   progress: 150/500 starts  best=91  time=12.8s
+[heuristic]   no improvement for 150 starts — stopping at idx=151 (time=12.8s)
+[heuristic] graph is bipartite with 347.2s remaining — running bipartite post-processing
+[heuristic] bipartite post-processing: |L|=257 |R|=243  budget=347.2s
+[heuristic]   bipartite post-processing done: 224012 trials in 347.17s  best=91
+[heuristic] warm-start complete: length=91  start=109  terminal=287  total_time=360.00s
+[heuristic] warm-start path: [109, 426, 172, 427, 76, 392, 448, 333, 223, 69, 157, 81, 351, 465, 421, 395, 149, 394, 48, 283, 17, 232, 475, 451, 264, 106, 461, 181, 193, 75, 41, 61, 89, 187, 361, 146, 432, 42, 212, 334, 237, 372, 105, 244, 196, 373, 498, 258, 12, 35, 227, 352, 338, 441, 424, 27, 4, 88, 367, 323, 248, 234, 210, 284, 492, 208, 151, 0, 176, 356, 205, 306, 161, 335, 499, 164, 487, 346, 327, 44, 471, 217, 252, 78, 175, 274, 455, 116, 166, 321, 287]
+
+  Heuristic: 91 vertices, valid=True, time=360.00s
+
+  Enumerating induced 4-cycles ...
+  0 induced 4-cycles  (0.000s)
+  Enumerating common-neighbor pairs ...
+  0 pairs with >= 2 common neighbors  (0.000s)
+
+  Stage 2: Flow MIP  (budget 3240s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 3497 variables, 4998 constraints
+  Warm start applied: True  (heuristic path = 91 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Tue Aug 25 00:02:10 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.2399955044999951e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 4998 rows, 3497 columns and 15483 nonzeros (Max)
+Model fingerprint: 0x1d61297a
+Model has 500 linear objective coefficients
+Variable types: 1498 continuous, 1999 integer (1999 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 5e+02]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+
+Loaded user MIP start with objective 91
+
+Presolve removed 672 rows and 336 columns
+Presolve time: 0.02s
+Presolved: 4326 rows, 3161 columns, 13396 nonzeros
+Variable types: 1498 continuous, 1663 integer (1663 binary)
+
+Root relaxation: cutoff, 2050 iterations, 0.02 seconds (0.05 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0     cutoff    0        91.00000   91.00000  0.00%     -    0s
+
+Explored 1 nodes (2050 simplex iterations) in 0.04 seconds (0.10 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 91 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 9.100000000000e+01, best bound 9.100000000000e+01, gap 0.0000%
+
+================================================================
+  SUMMARY for TREE_500_s0_500_499.dat
+================================================================
+  |V|=500  |E|=499  bipartite=True
+  Heuristic LB           : 91 vertices  (360.00s)
+  Warm start applied     : True
+  4-cycle cuts           : 0
+  Common-neighbor cuts   : 0
+  Model                  : 3497 vars, 4998 constrs
+  Objective (LB)         : 91
+  Best bound (UB)        : 91.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 91 vertices
+  Path valid             : True
+  MIP solve time         : 0.04s
+  Total wall time        : 360.09s
+================================================================
+

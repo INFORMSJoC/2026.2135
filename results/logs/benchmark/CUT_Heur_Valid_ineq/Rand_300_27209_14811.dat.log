@@ -1,0 +1,5 @@
+Solving instance Rand_300_27209_14811.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True

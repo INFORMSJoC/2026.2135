@@ -1,0 +1,142 @@
+
+================================================================
+  Flow-based LIP solver for david.dat
+  |V|=87, |E|=406, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=87 |E|=406
+[heuristic] trying 87 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=19  start=0  terminal=75  (vertex 0, idx=0, time=0.0s)
+[heuristic]   progress: 50/87 starts  best=19  time=0.8s
+[heuristic] warm-start complete: length=19  start=0  terminal=75  total_time=1.41s
+[heuristic] warm-start path: [0, 76, 13, 3, 47, 65, 46, 83, 37, 36, 14, 22, 26, 66, 28, 73, 24, 44, 75]
+
+  Heuristic: 19 vertices, valid=True, time=1.41s
+
+  Enumerating induced 4-cycles ...
+  110 induced 4-cycles  (0.002s)
+  Enumerating common-neighbor pairs ...
+  1445 pairs with >= 2 common neighbors  (0.002s)
+
+  Stage 2: Flow MIP  (budget 3599s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 1566 variables, 4022 constraints
+  Warm start applied: True  (heuristic path = 19 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Thu Aug 27 04:18:59 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5985887836000038e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 4022 rows, 1566 columns and 17366 nonzeros (Max)
+Model fingerprint: 0xf1cca3d0
+Model has 87 linear objective coefficients
+Variable types: 899 continuous, 667 integer (667 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 9e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 6e+01]
+
+Loaded user MIP start with objective 19
+
+Presolve removed 58 rows and 20 columns
+Presolve time: 0.02s
+Presolved: 3964 rows, 1546 columns, 17204 nonzeros
+Variable types: 899 continuous, 647 integer (647 binary)
+
+Root relaxation: objective 4.180099e+01, 1527 iterations, 0.06 seconds (0.18 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   41.80099    0  281   19.00000   41.80099   120%     -    0s
+     0     0   32.16820    0  228   19.00000   32.16820  69.3%     -    0s
+     0     0   32.16820    0  227   19.00000   32.16820  69.3%     -    0s
+     0     0   32.07755    0  225   19.00000   32.07755  68.8%     -    0s
+     0     0   31.81745    0  233   19.00000   31.81745  67.5%     -    0s
+     0     0   31.79592    0  231   19.00000   31.79592  67.3%     -    0s
+     0     0   31.76440    0  229   19.00000   31.76440  67.2%     -    0s
+     0     0   31.76287    0  234   19.00000   31.76287  67.2%     -    0s
+     0     0   31.76260    0  238   19.00000   31.76260  67.2%     -    0s
+     0     0   31.01062    0  222   19.00000   31.01062  63.2%     -    0s
+     0     0   30.79137    0  211   19.00000   30.79137  62.1%     -    0s
+     0     0   30.65878    0  211   19.00000   30.65878  61.4%     -    0s
+     0     0   30.62641    0  216   19.00000   30.62641  61.2%     -    0s
+     0     0   30.62200    0  226   19.00000   30.62200  61.2%     -    0s
+     0     0   30.61810    0  220   19.00000   30.61810  61.1%     -    0s
+     0     0   30.61663    0  222   19.00000   30.61663  61.1%     -    0s
+     0     0   30.61624    0  228   19.00000   30.61624  61.1%     -    0s
+     0     0   30.13788    0  232   19.00000   30.13788  58.6%     -    1s
+     0     0   30.00856    0  232   19.00000   30.00856  57.9%     -    1s
+     0     0   29.97085    0  236   19.00000   29.97085  57.7%     -    1s
+     0     0   29.96092    0  237   19.00000   29.96092  57.7%     -    1s
+     0     0   29.95860    0  238   19.00000   29.95860  57.7%     -    1s
+     0     0   29.95696    0  237   19.00000   29.95696  57.7%     -    1s
+     0     0   29.95632    0  237   19.00000   29.95632  57.7%     -    1s
+     0     0   29.76187    0  233   19.00000   29.76187  56.6%     -    1s
+     0     0   29.76187    0  232   19.00000   29.76187  56.6%     -    1s
+     0     2   29.76187    0  228   19.00000   29.76187  56.6%     -    1s
+  1692   615   23.11414   14   82   19.00000   24.72716  30.1%   138    5s
+  6602  1232   21.19142   16   70   19.00000   23.09614  21.6%   104   10s
+  7748  1281   20.00000   24    4   19.00000   22.83824  20.2%   101   15s
+ 10283  1068     cutoff   12        19.00000   22.64725  19.2%  95.0   20s
+
+Cutting planes:
+  Cover: 19
+  Implied bound: 1
+  MIR: 302
+  StrongCG: 2
+  Flow cover: 847
+  Inf proof: 3
+  Zero half: 363
+  Network: 15
+  RLT: 91
+  Relax-and-lift: 2
+  BQP: 165
+
+Explored 13943 nodes (1224951 simplex iterations) in 23.88 seconds (34.53 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 19 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.900000000000e+01, best bound 1.900000000000e+01, gap 0.0000%
+
+================================================================
+  SUMMARY for david.dat
+================================================================
+  |V|=87  |E|=406  bipartite=False
+  Heuristic LB           : 19 vertices  (1.41s)
+  Warm start applied     : True
+  4-cycle cuts           : 110
+  Common-neighbor cuts   : 1445
+  Model                  : 1566 vars, 4022 constrs
+  Objective (LB)         : 19
+  Best bound (UB)        : 19.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 19 vertices
+  Path valid             : True
+  MIP solve time         : 23.88s
+  Total wall time        : 25.32s
+  Path                   : [0, 76, 13, 3, 47, 65, 46, 83, 37, 36, 14, 22, 26, 66, 28, 73, 24, 44, 75]
+================================================================
+

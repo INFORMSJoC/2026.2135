@@ -1,0 +1,107 @@
+
+================================================================
+  Flow-based LIP solver for BA20_s06.dat
+  |V|=20, |E|=51, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=20 |E|=51
+[heuristic] trying 20 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=11  start=1  terminal=19  (vertex 1, idx=0, time=0.0s)
+[heuristic] warm-start complete: length=11  start=1  terminal=19  total_time=0.13s
+[heuristic] warm-start path: [1, 17, 16, 18, 6, 11, 3, 14, 2, 15, 19]
+
+  Heuristic: 11 vertices, valid=True, time=0.13s
+
+  Enumerating induced 4-cycles ...
+  31 induced 4-cycles  (0.000s)
+  Enumerating common-neighbor pairs ...
+  69 pairs with >= 2 common neighbors  (0.000s)
+
+  Stage 2: Flow MIP  (budget 3600s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 233 variables, 457 constraints
+  Warm start applied: True  (heuristic path = 11 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Wed Aug 26 13:27:07 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5998654854999986e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 457 rows, 233 columns and 1545 nonzeros (Max)
+Model fingerprint: 0xa1c9c8fd
+Model has 20 linear objective coefficients
+Variable types: 122 continuous, 111 integer (111 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 9e+00]
+
+Loaded user MIP start with objective 11
+
+Presolve removed 18 rows and 0 columns
+Presolve time: 0.00s
+Presolved: 439 rows, 233 columns, 1473 nonzeros
+Variable types: 122 continuous, 111 integer (111 binary)
+
+Root relaxation: objective 1.324737e+01, 183 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   13.24737    0   64   11.00000   13.24737  20.4%     -    0s
+
+Cutting planes:
+  Lift-and-project: 5
+  MIR: 6
+  Flow cover: 34
+  Zero half: 11
+  Network: 1
+  RLT: 4
+  BQP: 10
+
+Explored 1 nodes (237 simplex iterations) in 0.02 seconds (0.02 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 11 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.100000000000e+01, best bound 1.100000000000e+01, gap 0.0000%
+
+================================================================
+  SUMMARY for BA20_s06.dat
+================================================================
+  |V|=20  |E|=51  bipartite=False
+  Heuristic LB           : 11 vertices  (0.13s)
+  Warm start applied     : True
+  4-cycle cuts           : 31
+  Common-neighbor cuts   : 69
+  Model                  : 233 vars, 457 constrs
+  Objective (LB)         : 11
+  Best bound (UB)        : 11.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 11 vertices
+  Path valid             : True
+  MIP solve time         : 0.02s
+  Total wall time        : 0.17s
+  Path                   : [1, 17, 16, 18, 6, 11, 3, 14, 2, 15, 19]
+================================================================
+

@@ -1,0 +1,144 @@
+
+================================================================
+  Flow-based LIP solver for mg-philadelphia.dat
+  |V|=65, |E|=258, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=65 |E|=258
+[heuristic] trying 65 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=4  start=0  terminal=11  (vertex 0, idx=0, time=0.0s)
+[heuristic]   new best: length=9  start=1  terminal=43  (vertex 1, idx=1, time=0.0s)
+[heuristic]   new best: length=10  start=21  terminal=3  (vertex 21, idx=17, time=0.1s)
+[heuristic]   progress: 50/65 starts  best=10  time=0.4s
+[heuristic] warm-start complete: length=10  start=21  terminal=3  total_time=0.53s
+[heuristic] warm-start path: [21, 23, 36, 53, 49, 24, 61, 57, 58, 3]
+
+  Heuristic: 10 vertices, valid=True, time=0.53s
+
+  Enumerating induced 4-cycles ...
+  8 induced 4-cycles  (0.001s)
+  Enumerating common-neighbor pairs ...
+  820 pairs with >= 2 common neighbors  (0.003s)
+
+  Stage 2: Flow MIP  (budget 3599s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 1034 variables, 2445 constraints
+  Warm start applied: True  (heuristic path = 10 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Thu Aug 27 06:04:25 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5994617896999989e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 2445 rows, 1034 columns and 9871 nonzeros (Max)
+Model fingerprint: 0x46bb75d7
+Model has 65 linear objective coefficients
+Variable types: 581 continuous, 453 integer (453 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 7e+01]
+
+Loaded user MIP start with objective 10
+
+Presolve removed 23 rows and 4 columns
+Presolve time: 0.01s
+Presolved: 2422 rows, 1030 columns, 9793 nonzeros
+Variable types: 581 continuous, 449 integer (449 binary)
+
+Root relaxation: objective 3.249813e+01, 879 iterations, 0.02 seconds (0.04 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   32.49813    0  166   10.00000   32.49813   225%     -    0s
+     0     0   25.78217    0  167   10.00000   25.78217   158%     -    0s
+     0     0   25.78201    0  168   10.00000   25.78201   158%     -    0s
+     0     0   25.78201    0  168   10.00000   25.78201   158%     -    0s
+     0     0   24.36629    0  176   10.00000   24.36629   144%     -    0s
+     0     0   24.13197    0  170   10.00000   24.13197   141%     -    0s
+     0     0   24.11152    0  179   10.00000   24.11152   141%     -    0s
+     0     0   24.09611    0  174   10.00000   24.09611   141%     -    0s
+     0     0   24.09415    0  175   10.00000   24.09415   141%     -    0s
+     0     0   24.09342    0  179   10.00000   24.09342   141%     -    0s
+     0     0   23.17324    0  170   10.00000   23.17324   132%     -    0s
+     0     0   23.04510    0  184   10.00000   23.04510   130%     -    0s
+     0     0   23.00453    0  182   10.00000   23.00453   130%     -    0s
+     0     0   22.94654    0  182   10.00000   22.94654   129%     -    0s
+     0     0   22.94225    0  178   10.00000   22.94225   129%     -    0s
+     0     0   22.93841    0  180   10.00000   22.93841   129%     -    0s
+     0     0   22.91838    0  176   10.00000   22.91838   129%     -    0s
+     0     0   22.91495    0  182   10.00000   22.91495   129%     -    0s
+     0     0   22.91325    0  183   10.00000   22.91325   129%     -    0s
+     0     0   22.91310    0  186   10.00000   22.91310   129%     -    0s
+     0     0   21.79481    0  170   10.00000   21.79481   118%     -    0s
+     0     0   21.79481    0  185   10.00000   21.79481   118%     -    0s
+     0     0   21.79481    0  185   10.00000   21.79481   118%     -    0s
+     0     0   21.79481    0  189   10.00000   21.79481   118%     -    0s
+     0     0   21.79481    0  195   10.00000   21.79481   118%     -    0s
+     0     0   21.79481    0  192   10.00000   21.79481   118%     -    0s
+     0     0   21.79481    0  191   10.00000   21.79481   118%     -    0s
+     0     0   21.79481    0  192   10.00000   21.79481   118%     -    0s
+     0     0   21.79481    0  189   10.00000   21.79481   118%     -    0s
+     0     0   21.19211    0  177   10.00000   21.19211   112%     -    0s
+     0     0   21.19211    0  170   10.00000   21.19211   112%     -    0s
+     0     2   21.19211    0  169   10.00000   21.19211   112%     -    1s
+
+Cutting planes:
+  Gomory: 20
+  Cover: 14
+  MIR: 66
+  Flow cover: 216
+  Inf proof: 2
+  Zero half: 93
+  Network: 22
+  RLT: 33
+  Relax-and-lift: 4
+  BQP: 69
+
+Explored 2214 nodes (85930 simplex iterations) in 2.58 seconds (4.02 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 10 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.000000000000e+01, best bound 1.000000000000e+01, gap 0.0000%
+
+================================================================
+  SUMMARY for mg-philadelphia.dat
+================================================================
+  |V|=65  |E|=258  bipartite=False
+  Heuristic LB           : 10 vertices  (0.53s)
+  Warm start applied     : True
+  4-cycle cuts           : 8
+  Common-neighbor cuts   : 820
+  Model                  : 1034 vars, 2445 constrs
+  Objective (LB)         : 10
+  Best bound (UB)        : 10.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 10 vertices
+  Path valid             : True
+  MIP solve time         : 2.58s
+  Total wall time        : 3.14s
+  Path                   : [3, 58, 57, 61, 24, 49, 53, 36, 23, 21]
+================================================================
+

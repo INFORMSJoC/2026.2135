@@ -1,0 +1,159 @@
+
+================================================================
+  Flow-based LIP solver for mg-doors.dat
+  |V|=95, |E|=567, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=95 |E|=567
+[heuristic] trying 95 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=12  start=0  terminal=42  (vertex 0, idx=0, time=0.0s)
+[heuristic]   progress: 50/95 starts  best=12  time=0.6s
+[heuristic] warm-start complete: length=12  start=0  terminal=42  total_time=1.08s
+[heuristic] warm-start path: [0, 60, 13, 18, 75, 50, 12, 70, 77, 67, 36, 42]
+
+  Heuristic: 12 vertices, valid=True, time=1.08s
+
+  Enumerating induced 4-cycles ...
+  58 induced 4-cycles  (0.003s)
+  Enumerating common-neighbor pairs ...
+  2920 pairs with >= 2 common neighbors  (0.003s)
+
+  Stage 2: Flow MIP  (budget 3599s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 2081 variables, 6290 constraints
+  Warm start applied: True  (heuristic path = 12 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Thu Aug 27 05:42:49 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5989133110000112e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 6290 rows, 2081 columns and 30235 nonzeros (Max)
+Model fingerprint: 0x8913a601
+Model has 95 linear objective coefficients
+Variable types: 1229 continuous, 852 integer (852 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+02]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+02]
+
+Loaded user MIP start with objective 12
+
+Presolve removed 21 rows and 8 columns
+Presolve time: 0.03s
+Presolved: 6269 rows, 2073 columns, 30175 nonzeros
+Variable types: 1229 continuous, 844 integer (844 binary)
+
+Root relaxation: objective 5.034802e+01, 2532 iterations, 0.08 seconds (0.21 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   50.34802    0  280   12.00000   50.34802   320%     -    0s
+     0     0   38.09463    0  285   12.00000   38.09463   217%     -    0s
+     0     0   38.09463    0  288   12.00000   38.09463   217%     -    0s
+     0     0   38.03278    0  277   12.00000   38.03278   217%     -    0s
+     0     0   38.01958    0  275   12.00000   38.01958   217%     -    0s
+     0     0   38.01764    0  276   12.00000   38.01764   217%     -    0s
+     0     0   38.01568    0  276   12.00000   38.01568   217%     -    0s
+     0     0   35.61740    0  289   12.00000   35.61740   197%     -    1s
+     0     0   35.11456    0  282   12.00000   35.11456   193%     -    1s
+     0     0   34.85799    0  275   12.00000   34.85799   190%     -    1s
+     0     0   34.78267    0  290   12.00000   34.78267   190%     -    1s
+     0     0   34.75695    0  288   12.00000   34.75695   190%     -    1s
+     0     0   34.75402    0  304   12.00000   34.75402   190%     -    1s
+     0     0   34.69327    0  305   12.00000   34.69327   189%     -    1s
+     0     0   34.69327    0  306   12.00000   34.69327   189%     -    1s
+     0     0   34.69327    0  309   12.00000   34.69327   189%     -    1s
+     0     0   34.69327    0  306   12.00000   34.69327   189%     -    1s
+     0     0   33.39020    0  273   12.00000   33.39020   178%     -    1s
+     0     0   32.87988    0  275   12.00000   32.87988   174%     -    1s
+     0     0   32.78283    0  284   12.00000   32.78283   173%     -    1s
+     0     0   32.74881    0  279   12.00000   32.74881   173%     -    1s
+     0     0   32.70539    0  279   12.00000   32.70539   173%     -    1s
+     0     0   32.68160    0  285   12.00000   32.68160   172%     -    1s
+     0     0   32.68004    0  287   12.00000   32.68004   172%     -    1s
+     0     0   31.86997    0  278   12.00000   31.86997   166%     -    2s
+     0     0   31.61701    0  281   12.00000   31.61701   163%     -    2s
+     0     0   31.46341    0  294   12.00000   31.46341   162%     -    2s
+     0     0   31.43327    0  291   12.00000   31.43327   162%     -    2s
+     0     0   31.41329    0  286   12.00000   31.41329   162%     -    2s
+     0     0   31.39126    0  285   12.00000   31.39126   162%     -    2s
+     0     0   31.38726    0  289   12.00000   31.38726   162%     -    2s
+     0     0   31.37736    0  295   12.00000   31.37736   161%     -    2s
+     0     0   31.37270    0  296   12.00000   31.37270   161%     -    2s
+     0     0   31.37156    0  290   12.00000   31.37156   161%     -    2s
+     0     0   30.98620    0  274   12.00000   30.98620   158%     -    2s
+     0     0   30.98620    0  274   12.00000   30.98620   158%     -    2s
+     0     2   30.98614    0  274   12.00000   30.98614   158%     -    3s
+   486   225   22.88489   15  190   12.00000   25.14884   110%   127    5s
+  2773   715   16.76192   26  106   12.00000   19.43583  62.0%  78.0   10s
+  3489   872   14.54088   36   65   12.00000   18.39045  53.3%  73.6   15s
+  5571  1238   14.95288   34   24   12.00000   17.34842  44.6%  63.6   20s
+  9601  1578   13.68203   11   64   12.00000   16.52578  37.7%  56.3   26s
+ 10479  1585   15.05556   17  192   12.00000   15.88085  32.3%  55.3   30s
+ 10512  1602   15.88085   19  155   12.00000   15.88085  32.3%  59.0   35s
+ 12013  1472     cutoff   33        12.00000   15.88085  32.3%  68.2   40s
+ 14128   851   14.71429   36   64   12.00000   15.88085  32.3%  71.3   45s
+ 16767     2     cutoff   45        12.00000   13.76842  14.7%  69.4   50s
+
+Cutting planes:
+  Lift-and-project: 12
+  Cover: 35
+  Implied bound: 4
+  MIR: 47
+  StrongCG: 5
+  Flow cover: 304
+  GUB cover: 2
+  Zero half: 110
+  Network: 22
+  RLT: 48
+  Relax-and-lift: 1
+  BQP: 128
+
+Explored 16778 nodes (1188090 simplex iterations) in 50.71 seconds (66.93 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 12 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.200000000000e+01, best bound 1.200000000000e+01, gap 0.0000%
+
+================================================================
+  SUMMARY for mg-doors.dat
+================================================================
+  |V|=95  |E|=567  bipartite=False
+  Heuristic LB           : 12 vertices  (1.08s)
+  Warm start applied     : True
+  4-cycle cuts           : 58
+  Common-neighbor cuts   : 2920
+  Model                  : 2081 vars, 6290 constrs
+  Objective (LB)         : 12
+  Best bound (UB)        : 12.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 12 vertices
+  Path valid             : True
+  MIP solve time         : 50.71s
+  Total wall time        : 51.84s
+  Path                   : [0, 60, 13, 18, 75, 50, 12, 70, 77, 67, 36, 42]
+================================================================
+

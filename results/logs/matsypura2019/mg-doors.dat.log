@@ -1,0 +1,6 @@
+Solving instance mg-doors.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True
+Done. Objective=12  Gap=0.00%  Status=2  Lazycuts=786  4cycles=58  CNcuts=2920  Time=11.4s  Results -> results/results_matsypura2019_CUT_H_V.xlsx

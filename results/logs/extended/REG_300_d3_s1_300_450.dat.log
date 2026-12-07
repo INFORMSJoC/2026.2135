@@ -1,0 +1,6 @@
+Solving instance REG_300_d3_s1_300_450.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True
+Done. Objective=216  Gap=0.93%  Status=9  Lazycuts=94  4cycles=1  CNcuts=2  Time=3600.1s  Results -> results/results_ext_CUT_H_V.xlsx

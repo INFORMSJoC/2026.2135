@@ -1,0 +1,111 @@
+
+================================================================
+  Flow-based LIP solver for BA30_s06.dat
+  |V|=30, |E|=81, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=30 |E|=81
+[heuristic] trying 30 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=12  start=17  terminal=27  (vertex 17, idx=0, time=0.0s)
+[heuristic]   new best: length=14  start=21  terminal=29  (vertex 21, idx=1, time=0.0s)
+[heuristic] warm-start complete: length=14  start=21  terminal=29  total_time=0.35s
+[heuristic] warm-start path: [21, 13, 16, 18, 27, 26, 1, 25, 28, 19, 5, 9, 23, 29]
+
+  Heuristic: 14 vertices, valid=True, time=0.35s
+
+  Enumerating induced 4-cycles ...
+  69 induced 4-cycles  (0.000s)
+  Enumerating common-neighbor pairs ...
+  114 pairs with >= 2 common neighbors  (0.002s)
+
+  Stage 2: Flow MIP  (budget 3600s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 363 variables, 740 constraints
+  Warm start applied: True  (heuristic path = 14 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Wed Aug 26 13:36:32 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5996454101000054e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 740 rows, 363 columns and 2531 nonzeros (Max)
+Model fingerprint: 0x710db4ed
+Model has 30 linear objective coefficients
+Variable types: 192 continuous, 171 integer (171 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 9e+00]
+
+Loaded user MIP start with objective 14
+
+Presolve removed 41 rows and 0 columns
+Presolve time: 0.00s
+Presolved: 699 rows, 363 columns, 2367 nonzeros
+Variable types: 192 continuous, 171 integer (171 binary)
+
+Root relaxation: objective 1.875000e+01, 346 iterations, 0.00 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   18.75000    0   81   14.00000   18.75000  33.9%     -    0s
+     0     0   17.25000    0   77   14.00000   17.25000  23.2%     -    0s
+     0     0   16.93355    0   77   14.00000   16.93355  21.0%     -    0s
+     0     0   14.00000    0   89   14.00000   14.00000  0.00%     -    0s
+
+Cutting planes:
+  Gomory: 8
+  Lift-and-project: 2
+  MIR: 16
+  Flow cover: 45
+  Zero half: 29
+  RLT: 7
+  BQP: 5
+
+Explored 1 nodes (1121 simplex iterations) in 0.06 seconds (0.07 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 14 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.400000000000e+01, best bound 1.400000000000e+01, gap 0.0000%
+
+================================================================
+  SUMMARY for BA30_s06.dat
+================================================================
+  |V|=30  |E|=81  bipartite=False
+  Heuristic LB           : 14 vertices  (0.35s)
+  Warm start applied     : True
+  4-cycle cuts           : 69
+  Common-neighbor cuts   : 114
+  Model                  : 363 vars, 740 constrs
+  Objective (LB)         : 14
+  Best bound (UB)        : 14.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 14 vertices
+  Path valid             : True
+  MIP solve time         : 0.06s
+  Total wall time        : 0.42s
+  Path                   : [21, 13, 16, 18, 27, 26, 1, 25, 28, 19, 5, 9, 23, 29]
+================================================================
+

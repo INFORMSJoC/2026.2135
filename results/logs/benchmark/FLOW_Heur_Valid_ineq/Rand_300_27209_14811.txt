@@ -1,0 +1,345 @@
+
+================================================================
+  Flow-based LIP solver for Rand_300_27209_14811.dat
+  |V|=300, |E|=27209, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=300 |E|=27209
+[heuristic] trying 300 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=10  start=0  terminal=150  (vertex 0, idx=0, time=0.1s)
+[heuristic]   new best: length=11  start=1  terminal=116  (vertex 1, idx=1, time=0.3s)
+[heuristic]   new best: length=12  start=27  terminal=123  (vertex 27, idx=27, time=5.0s)
+[heuristic]   progress: 50/300 starts  best=12  time=9.1s
+[heuristic]   progress: 100/300 starts  best=12  time=18.0s
+[heuristic]   progress: 150/300 starts  best=12  time=27.0s
+[heuristic]   progress: 200/300 starts  best=12  time=35.7s
+[heuristic]   progress: 250/300 starts  best=12  time=44.6s
+[heuristic] warm-start complete: length=12  start=27  terminal=123  total_time=53.43s
+[heuristic] warm-start path: [27, 1, 198, 24, 252, 143, 294, 5, 243, 148, 113, 123]
+
+  Heuristic: 12 vertices, valid=True, time=53.43s
+
+  Enumerating induced 4-cycles ...
+  20791844 induced 4-cycles  (67.862s)
+  Enumerating common-neighbor pairs ...
+  44850 pairs with >= 2 common neighbors  (1.123s)
+
+  Stage 2: Flow MIP  (budget 3478s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 82827 variables, 20974241 constraints
+  Warm start applied: True  (heuristic path = 12 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Fri Apr 10 17:00:01 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.4775837357999990e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 20974241 rows, 82827 columns and 88642619 nonzeros (Max)
+Model fingerprint: 0xad1d1d2f
+Model has 300 linear objective coefficients
+Variable types: 54718 continuous, 28109 integer (28109 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 3e+02]
+
+Loaded user MIP start with objective 12
+
+Presolve removed 0 rows and 0 columns (presolve time = 8s)...
+Presolve removed 0 rows and 0 columns (presolve time = 12s)...
+Presolve removed 0 rows and 0 columns (presolve time = 21s)...
+Presolve removed 0 rows and 0 columns (presolve time = 25s)...
+Presolve removed 0 rows and 0 columns (presolve time = 32s)...
+Presolve removed 0 rows and 0 columns (presolve time = 36s)...
+Presolve removed 0 rows and 0 columns (presolve time = 41s)...
+Presolve removed 0 rows and 0 columns (presolve time = 45s)...
+Presolve removed 0 rows and 0 columns (presolve time = 50s)...
+Presolve removed 0 rows and 0 columns (presolve time = 55s)...
+Presolve removed 0 rows and 0 columns (presolve time = 60s)...
+Presolve removed 0 rows and 0 columns (presolve time = 65s)...
+Presolve removed 0 rows and 0 columns (presolve time = 70s)...
+Presolve removed 0 rows and 0 columns (presolve time = 76s)...
+Presolve removed 0 rows and 0 columns (presolve time = 81s)...
+Presolve removed 0 rows and 0 columns (presolve time = 87s)...
+Presolve removed 0 rows and 0 columns (presolve time = 90s)...
+Presolve removed 0 rows and 0 columns (presolve time = 95s)...
+Presolve removed 0 rows and 0 columns (presolve time = 100s)...
+Presolve removed 0 rows and 0 columns (presolve time = 105s)...
+Presolve removed 0 rows and 0 columns (presolve time = 110s)...
+Presolve removed 0 rows and 0 columns (presolve time = 115s)...
+Presolve removed 0 rows and 0 columns (presolve time = 124s)...
+Presolve removed 0 rows and 0 columns (presolve time = 131s)...
+Presolve time: 130.54s
+Presolved: 20974241 rows, 82827 columns, 88642619 nonzeros
+Variable types: 54718 continuous, 28109 integer (28109 binary)
+Root relaxation presolved: 82827 rows, 21057068 columns, 88725446 nonzeros
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root relaxation presolved: 82827 rows, 21057068 columns, 88725446 nonzeros
+
+Root barrier log...
+
+Ordering time: 0.07s
+
+Barrier statistics:
+ Dense cols : 602
+ Free vars  : 602
+ AA' NZ     : 3.196e+05
+ Factor NZ  : 1.064e+06 (roughly 8.0 GB of memory)
+ Factor Ops : 2.503e+08 (less than 1 second per iteration)
+ Threads    : 22
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   5.26355592e+07  2.24986546e+02  2.90e+04 4.02e+03  5.34e+00   264s
+   1   3.99837364e+06 -1.30823970e+02  2.17e+03 1.17e+03  4.15e-01   267s
+   2   4.49306261e+05 -1.80718349e+02  1.23e+02 5.63e+02  4.75e-02   271s
+   3   1.27184855e+05 -6.94894928e+00  2.59e-10 3.45e+01  6.67e-03   274s
+   4   3.72996724e+04  1.06221945e+00  6.99e-11 1.12e+01  1.88e-03   277s
+   5   1.00161471e+04  3.90240805e+00  1.65e-11 2.75e+00  4.94e-04   280s
+   6   1.38539039e+03  5.67584344e+00  2.06e-12 1.41e-01  6.62e-05   284s
+   7   7.85169661e+02  1.07420197e+01  1.10e-12 2.96e-02  3.68e-05   287s
+   8   4.75259066e+02  1.59148114e+01  6.51e-13 9.57e-03  2.18e-05   291s
+   9   2.76056740e+02  2.03652349e+01  3.38e-13 6.22e-03  1.21e-05   294s
+  10   2.54530448e+02  3.76237769e+01  2.95e-13 4.50e-03  1.03e-05   298s
+  11   2.47824119e+02  4.55881309e+01  2.76e-13 4.18e-03  9.58e-06   300s
+  12   2.47566466e+02  5.47219958e+01  2.70e-13 3.88e-03  9.14e-06   304s
+  13   2.32287012e+02  8.62011836e+01  9.06e-14 2.92e-03  6.92e-06   309s
+  14   2.25743591e+02  1.15888572e+02  5.81e-14 2.23e-03  5.20e-06   313s
+  15   2.18698080e+02  1.45791191e+02  2.69e-14 1.49e-03  3.45e-06   318s
+  16   2.02397116e+02  1.48084140e+02  1.98e-14 8.37e-04  2.57e-06   326s
+  17   1.78868952e+02  1.49613801e+02  1.09e-14 3.41e-04  1.39e-06   332s
+  18   1.76656496e+02  1.50250088e+02  9.67e-15 1.48e-04  1.25e-06   336s
+  19   1.69077217e+02  1.50390979e+02  1.00e-14 1.24e-04  8.85e-07   340s
+  20   1.66176394e+02  1.50582891e+02  1.07e-14 6.14e-05  7.39e-07   343s
+  21   1.55298979e+02  1.50726538e+02  9.91e-15 2.84e-05  2.17e-07   346s
+  22   1.51554966e+02  1.50782676e+02  2.31e-14 1.30e-05  3.66e-08   349s
+  23   1.51000213e+02  1.50810798e+02  7.94e-15 5.48e-06  8.97e-09   352s
+  24   1.50842665e+02  1.50818971e+02  1.07e-14 3.26e-06  1.12e-09   355s
+  25   1.50831878e+02  1.50830592e+02  3.10e-14 9.88e-08  6.09e-11   358s
+  26   1.50830961e+02  1.50830897e+02  1.68e-12 1.61e-08  3.04e-12   361s
+  27   1.50830958e+02  1.50830955e+02  2.88e-11 4.37e-10  1.46e-13   364s
+  28   1.50830957e+02  1.50830957e+02  6.66e-11 2.66e-12  3.38e-15   367s
+
+Barrier solved model in 28 iterations and 367.17 seconds (513.12 work units)
+Optimal objective 1.50830957e+02
+
+
+Root crossover log...
+
+    7024 variables added to crossover basis                      370s
+    7834 variables added to crossover basis                      375s
+    8464 variables added to crossover basis                      380s
+    8884 variables added to crossover basis                      385s
+    9154 variables added to crossover basis                      390s
+    9454 variables added to crossover basis                      395s
+    9664 variables added to crossover basis                      400s
+    9874 variables added to crossover basis                      405s
+   10084 variables added to crossover basis                      411s
+   10264 variables added to crossover basis                      415s
+   10444 variables added to crossover basis                      420s
+   10624 variables added to crossover basis                      426s
+   10774 variables added to crossover basis                      431s
+   10924 variables added to crossover basis                      436s
+   11044 variables added to crossover basis                      440s
+   11194 variables added to crossover basis                      446s
+   11314 variables added to crossover basis                      451s
+   11434 variables added to crossover basis                      455s
+   11554 variables added to crossover basis                      460s
+   11704 variables added to crossover basis                      466s
+   11824 variables added to crossover basis                      471s
+   11944 variables added to crossover basis                      475s
+   12064 variables added to crossover basis                      480s
+   12214 variables added to crossover basis                      486s
+   12334 variables added to crossover basis                      491s
+   12514 variables added to crossover basis                      496s
+   12634 variables added to crossover basis                      500s
+   12784 variables added to crossover basis                      506s
+   12934 variables added to crossover basis                      510s
+   13114 variables added to crossover basis                      515s
+   13324 variables added to crossover basis                      520s
+   13504 variables added to crossover basis                      526s
+   13624 variables added to crossover basis                      531s
+   13714 variables added to crossover basis                      536s
+   13894 variables added to crossover basis                      540s
+   14074 variables added to crossover basis                      546s
+   14164 variables added to crossover basis                      552s
+   14224 variables added to crossover basis                      556s
+   14344 variables added to crossover basis                      560s
+   14434 variables added to crossover basis                      566s
+   14494 variables added to crossover basis                      570s
+   14614 variables added to crossover basis                      576s
+   14734 variables added to crossover basis                      581s
+   14884 variables added to crossover basis                      586s
+   15004 variables added to crossover basis                      591s
+   15124 variables added to crossover basis                      596s
+   15244 variables added to crossover basis                      602s
+   15304 variables added to crossover basis                      605s
+   15424 variables added to crossover basis                      611s
+   15484 variables added to crossover basis                      615s
+   15574 variables added to crossover basis                      622s
+   15634 variables added to crossover basis                      626s
+   15724 variables added to crossover basis                      630s
+   15814 variables added to crossover basis                      637s
+   15874 variables added to crossover basis                      641s
+   15934 variables added to crossover basis                      645s
+   16084 variables added to crossover basis                      651s
+   16174 variables added to crossover basis                      655s
+   16294 variables added to crossover basis                      661s
+   16414 variables added to crossover basis                      665s
+   16534 variables added to crossover basis                      671s
+   16594 variables added to crossover basis                      676s
+   16714 variables added to crossover basis                      682s
+   16774 variables added to crossover basis                      687s
+   16834 variables added to crossover basis                      691s
+   16924 variables added to crossover basis                      696s
+   16984 variables added to crossover basis                      701s
+   17074 variables added to crossover basis                      706s
+   17134 variables added to crossover basis                      711s
+   17194 variables added to crossover basis                      715s
+   17314 variables added to crossover basis                      721s
+   17404 variables added to crossover basis                      728s
+   17464 variables added to crossover basis                      731s
+   17584 variables added to crossover basis                      737s
+   17644 variables added to crossover basis                      740s
+   17704 variables added to crossover basis                      746s
+   17764 variables added to crossover basis                      751s
+   17824 variables added to crossover basis                      756s
+   17944 variables added to crossover basis                      761s
+   18034 variables added to crossover basis                      766s
+   18124 variables added to crossover basis                      771s
+   18214 variables added to crossover basis                      775s
+   18274 variables added to crossover basis                      780s
+   18364 variables added to crossover basis                      786s
+   18424 variables added to crossover basis                      791s
+   18484 variables added to crossover basis                      797s
+   18544 variables added to crossover basis                      800s
+   18664 variables added to crossover basis                      806s
+   18724 variables added to crossover basis                      811s
+   18844 variables added to crossover basis                      817s
+   18874 variables added to crossover basis                      820s
+   18964 variables added to crossover basis                      827s
+   19024 variables added to crossover basis                      831s
+   19114 variables added to crossover basis                      835s
+   19174 variables added to crossover basis                      841s
+   19264 variables added to crossover basis                      846s
+   19354 variables added to crossover basis                      851s
+   19414 variables added to crossover basis                      858s
+   19474 variables added to crossover basis                      861s
+   19564 variables added to crossover basis                      866s
+   19654 variables added to crossover basis                      872s
+   19744 variables added to crossover basis                      877s
+   19834 variables added to crossover basis                      881s
+   19924 variables added to crossover basis                      887s
+   19984 variables added to crossover basis                      890s
+   20074 variables added to crossover basis                      897s
+   20104 variables added to crossover basis                      901s
+   20164 variables added to crossover basis                      905s
+   20254 variables added to crossover basis                      912s
+   20314 variables added to crossover basis                      917s
+   20374 variables added to crossover basis                      921s
+   20464 variables added to crossover basis                      927s
+   20524 variables added to crossover basis                      931s
+   20584 variables added to crossover basis                      935s
+   20644 variables added to crossover basis                      942s
+   20704 variables added to crossover basis                      947s
+   20794 variables added to crossover basis                      951s
+   20854 variables added to crossover basis                      956s
+   20914 variables added to crossover basis                      962s
+   20974 variables added to crossover basis                      966s
+   21064 variables added to crossover basis                      971s
+   21124 variables added to crossover basis                      976s
+   21184 variables added to crossover basis                      982s
+   21244 variables added to crossover basis                      987s
+   21304 variables added to crossover basis                      991s
+   21364 variables added to crossover basis                      995s
+   21454 variables added to crossover basis                     1001s
+   21514 variables added to crossover basis                     1005s
+   21604 variables added to crossover basis                     1010s
+   21694 variables added to crossover basis                     1016s
+   21754 variables added to crossover basis                     1020s
+   21814 variables added to crossover basis                     1026s
+   21874 variables added to crossover basis                     1030s
+   21934 variables added to crossover basis                     1036s
+   22024 variables added to crossover basis                     1041s
+   22084 variables added to crossover basis                     1046s
+   22144 variables added to crossover basis                     1053s
+   22174 variables added to crossover basis                     1056s
+   22264 variables added to crossover basis                     1062s
+   22324 variables added to crossover basis                     1066s
+   22384 variables added to crossover basis                     1072s
+   22444 variables added to crossover basis                     1076s
+   22504 variables added to crossover basis                     1080s
+   22564 variables added to crossover basis                     1085s
+   22624 variables added to crossover basis                     1091s
+   22684 variables added to crossover basis                     1097s
+   22714 variables added to crossover basis                     1100s
+   22774 variables added to crossover basis                     1107s
+   22834 variables added to crossover basis                     1110s
+   22924 variables added to crossover basis                     1117s
+   22984 variables added to crossover basis                     1123s
+   23014 variables added to crossover basis                     1125s
+   23104 variables added to crossover basis                     1132s
+   23164 variables added to crossover basis                     1136s
+   23224 variables added to crossover basis                     1141s
+   23284 variables added to crossover basis                     1147s
+   23314 variables added to crossover basis                     1151s
+   23404 variables added to crossover basis                     1158s
+   23434 variables added to crossover basis                     1161s
+   23464 variables added to crossover basis                     1165s
+   23524 variables added to crossover basis                     1171s
+   23584 variables added to crossover basis                     1175s
+   23674 variables added to crossover basis                     1182s
+   23734 variables added to crossover basis                     1185s
+   23824 variables added to crossover basis                     1191s
+   23884 variables added to crossover basis                     1195s
+   23974 variables added to crossover basis                     1203s
+   24034 variables added to crossover basis                     1206s
+   24094 variables added to crossover basis                     1210s
+   24184 variables added to crossover basis                     1215s
+   24274 variables added to crossover basis                     1221s
+   24364 variables added to crossover basis                     1227s
+   24424 variables added to crossover basis                     1230s
+   24514 variables added to crossover basis                     1236s
+Crossover changed status from Optimal to Time Limit
+Concurrent spin time: 72.83s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+  141463    1.5083096e+02   0.000000e+00   0.000000e+00   1247s
+
+Root relaxation: objective 1.508310e+02, 141463 iterations, 1110.63 seconds (2181.19 work units)
+
+Cleanup yields a better solution
+
+Explored 0 nodes (0 simplex iterations) in 1308.43 seconds (2488.70 work units)
+Thread count was 1 (of 24 available processors)
+
+Solution count 1: 12 
+No other solutions better than 0
+
+Solve interrupted (error code 10001)
+Best objective 1.200000000000e+01, best bound -, gap -

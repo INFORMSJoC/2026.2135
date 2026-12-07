@@ -1,0 +1,6 @@
+Solving instance TREE_200_s0_200_199.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True
+Done. Objective=44  Gap=0.00%  Status=2  Lazycuts=0  4cycles=0  CNcuts=0  Time=361.0s  Results -> results/results_ext_CUT_H_V.xlsx

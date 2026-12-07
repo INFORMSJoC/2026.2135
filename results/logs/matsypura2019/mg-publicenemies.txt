@@ -1,0 +1,147 @@
+
+================================================================
+  Flow-based LIP solver for mg-publicenemies.dat
+  |V|=99, |E|=317, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=99 |E|=317
+[heuristic] trying 99 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=9  start=0  terminal=31  (vertex 0, idx=0, time=0.0s)
+[heuristic]   new best: length=17  start=6  terminal=65  (vertex 6, idx=1, time=0.0s)
+[heuristic]   new best: length=18  start=17  terminal=53  (vertex 17, idx=5, time=0.1s)
+[heuristic]   new best: length=19  start=31  terminal=58  (vertex 31, idx=8, time=0.1s)
+[heuristic]   progress: 50/99 starts  best=19  time=0.7s
+[heuristic] warm-start complete: length=19  start=31  terminal=58  total_time=1.30s
+[heuristic] warm-start path: [31, 93, 56, 98, 2, 17, 47, 7, 44, 63, 79, 38, 0, 39, 27, 13, 75, 69, 58]
+
+  Heuristic: 19 vertices, valid=True, time=1.30s
+
+  Enumerating induced 4-cycles ...
+  24 induced 4-cycles  (0.001s)
+  Enumerating common-neighbor pairs ...
+  999 pairs with >= 2 common neighbors  (0.001s)
+
+  Stage 2: Flow MIP  (budget 3599s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 1347 variables, 3105 constraints
+  Warm start applied: True  (heuristic path = 19 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Thu Aug 27 06:05:51 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5986991571000108e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 3105 rows, 1347 columns and 11769 nonzeros (Max)
+Model fingerprint: 0x275ba0da
+Model has 99 linear objective coefficients
+Variable types: 733 continuous, 614 integer (614 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+02]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 5e+01]
+
+Loaded user MIP start with objective 19
+
+Presolve removed 73 rows and 24 columns
+Presolve time: 0.02s
+Presolved: 3032 rows, 1323 columns, 11561 nonzeros
+Variable types: 733 continuous, 590 integer (590 binary)
+
+Root relaxation: objective 4.088776e+01, 1205 iterations, 0.03 seconds (0.06 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   40.88776    0  197   19.00000   40.88776   115%     -    0s
+     0     0   32.63746    0  155   19.00000   32.63746  71.8%     -    0s
+H    0     0                      20.0000000   32.63746  63.2%     -    0s
+     0     0   32.63746    0  157   20.00000   32.63746  63.2%     -    0s
+     0     0   32.63746    0  157   20.00000   32.63746  63.2%     -    0s
+     0     0   32.63746    0  157   20.00000   32.63746  63.2%     -    0s
+     0     0   32.16798    0  188   20.00000   32.16798  60.8%     -    0s
+     0     0   32.09369    0  191   20.00000   32.09369  60.5%     -    0s
+     0     0   32.06418    0  194   20.00000   32.06418  60.3%     -    0s
+     0     0   32.06257    0  199   20.00000   32.06257  60.3%     -    0s
+     0     0   32.05201    0  202   20.00000   32.05201  60.3%     -    0s
+     0     0   32.05160    0  207   20.00000   32.05160  60.3%     -    0s
+     0     0   30.41436    0  207   20.00000   30.41436  52.1%     -    0s
+     0     0   29.59238    0  193   20.00000   29.59238  48.0%     -    0s
+     0     0   29.45958    0  205   20.00000   29.45958  47.3%     -    0s
+     0     0   29.42993    0  216   20.00000   29.42993  47.1%     -    0s
+     0     0   29.40565    0  216   20.00000   29.40565  47.0%     -    0s
+     0     0   29.34453    0  211   20.00000   29.34453  46.7%     -    0s
+     0     0   29.31709    0  226   20.00000   29.31709  46.6%     -    0s
+     0     0   29.30933    0  225   20.00000   29.30933  46.5%     -    0s
+     0     0   29.30688    0  229   20.00000   29.30688  46.5%     -    0s
+     0     0   29.30600    0  230   20.00000   29.30600  46.5%     -    0s
+     0     0   28.84811    0  200   20.00000   28.84811  44.2%     -    0s
+     0     0   28.51666    0  203   20.00000   28.51666  42.6%     -    0s
+     0     0   28.36460    0  204   20.00000   28.36460  41.8%     -    0s
+     0     0   28.31333    0  201   20.00000   28.31333  41.6%     -    0s
+     0     0   28.29943    0  211   20.00000   28.29943  41.5%     -    0s
+     0     0   28.29866    0  210   20.00000   28.29866  41.5%     -    0s
+     0     0   27.56667    0  203   20.00000   27.56667  37.8%     -    1s
+     0     0   27.56667    0  198   20.00000   27.56667  37.8%     -    1s
+     0     2   27.56503    0  197   20.00000   27.56503  37.8%     -    1s
+  2653    16     cutoff   23        20.00000   21.93221  9.66%  75.2    5s
+
+Cutting planes:
+  Gomory: 2
+  Lift-and-project: 1
+  Cover: 11
+  Implied bound: 8
+  MIR: 137
+  Flow cover: 444
+  Inf proof: 1
+  Zero half: 191
+  Network: 12
+  RLT: 59
+  Relax-and-lift: 6
+  BQP: 104
+
+Explored 2720 nodes (211415 simplex iterations) in 5.34 seconds (7.85 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 2: 20 19 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.000000000000e+01, best bound 2.000000000000e+01, gap 0.0000%
+
+================================================================
+  SUMMARY for mg-publicenemies.dat
+================================================================
+  |V|=99  |E|=317  bipartite=False
+  Heuristic LB           : 19 vertices  (1.30s)
+  Warm start applied     : True
+  4-cycle cuts           : 24
+  Common-neighbor cuts   : 999
+  Model                  : 1347 vars, 3105 constrs
+  Objective (LB)         : 20
+  Best bound (UB)        : 20.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 20 vertices
+  Path valid             : True
+  MIP solve time         : 5.33s
+  Total wall time        : 6.66s
+  Path                   : [46, 5, 89, 56, 98, 2, 17, 47, 7, 44, 63, 79, 38, 0, 39, 27, 13, 75, 69, 58]
+================================================================
+

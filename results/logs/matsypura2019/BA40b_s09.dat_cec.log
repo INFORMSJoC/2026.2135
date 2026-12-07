@@ -1,0 +1,57 @@
+
+Gurobi 13.0.0 (win64) logging started Wed Aug 26 21:06:15 2026
+
+Set parameter TimeLimit to value 3600
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Set parameter LazyConstraints to value 1
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3600
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+LazyConstraints  1
+
+Optimize a model with 414 rows, 192 columns and 1199 nonzeros (Max)
+Model fingerprint: 0xcc14c4de
+Model has 40 linear objective coefficients
+Variable types: 0 continuous, 192 integer (192 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+00]
+Found heuristic solution: objective 6.0000000
+Presolve time: 0.00s
+Presolved: 414 rows, 192 columns, 1199 nonzeros
+Variable types: 0 continuous, 192 integer (192 binary)
+
+Root relaxation: objective 2.085714e+01, 362 iterations, 0.00 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   20.85714    0   87    6.00000   20.85714   248%     -    0s
+     0     0   20.85714    0   87    6.00000   20.85714   248%     -    0s
+     0     0   18.40000    0   61    6.00000   18.40000   207%     -    0s
+H    0     0                      17.0000000   18.40000  8.24%     -    0s
+     0     0   18.00000    0   53   17.00000   18.00000  5.88%     -    0s
+     0     0   18.00000    0    -   17.00000   18.00000  5.88%     -    0s
+
+Cutting planes:
+  Lazy constraints: 1
+
+Explored 1 nodes (487 simplex iterations) in 0.04 seconds (0.03 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 2: 17 6 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.700000000000e+01, best bound 1.700000000000e+01, gap 0.0000%
+
+User-callback calls 154, time in user-callback 0.00 sec

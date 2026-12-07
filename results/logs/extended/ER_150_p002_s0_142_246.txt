@@ -1,0 +1,130 @@
+
+================================================================
+  Flow-based LIP solver for ER_150_p002_s0_142_246.dat
+  |V|=142, |E|=246, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=142 |E|=246
+[heuristic] trying 142 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=59  start=2  terminal=91  (vertex 2, idx=0, time=0.1s)
+[heuristic]   new best: length=60  start=9  terminal=15  (vertex 9, idx=1, time=0.2s)
+[heuristic]   new best: length=63  start=28  terminal=29  (vertex 28, idx=2, time=0.3s)
+[heuristic]   new best: length=65  start=61  terminal=59  (vertex 61, idx=3, time=0.4s)
+[heuristic]   new best: length=66  start=0  terminal=13  (vertex 0, idx=32, time=2.8s)
+[heuristic]   new best: length=68  start=15  terminal=105  (vertex 15, idx=37, time=3.2s)
+[heuristic]   progress: 50/142 starts  best=68  time=4.3s
+[heuristic]   progress: 100/142 starts  best=68  time=8.4s
+[heuristic] warm-start complete: length=68  start=15  terminal=105  total_time=11.77s
+[heuristic] warm-start path: [15, 51, 128, 136, 64, 95, 112, 93, 139, 1, 81, 131, 48, 53, 62, 66, 115, 102, 60, 5, 35, 40, 85, 38, 125, 63, 89, 79, 75, 94, 72, 74, 82, 49, 45, 7, 37, 56, 86, 97, 13, 33, 34, 113, 2, 84, 129, 80, 25, 52, 88, 59, 6, 118, 39, 32, 0, 134, 11, 104, 135, 54, 140, 18, 41, 16, 61, 105]
+
+  Heuristic: 68 vertices, valid=True, time=11.77s
+
+  Enumerating induced 4-cycles ...
+  11 induced 4-cycles  (0.000s)
+  Enumerating common-neighbor pairs ...
+  22 pairs with >= 2 common neighbors  (0.000s)
+
+  Stage 2: Flow MIP  (budget 3588s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 1306 variables, 1975 constraints
+  Warm start applied: True  (heuristic path = 68 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Sun Aug 23 00:58:02 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5882291908000007e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 1975 rows, 1306 columns and 6018 nonzeros (Max)
+Model fingerprint: 0x00e1953f
+Model has 142 linear objective coefficients
+Variable types: 634 continuous, 672 integer (672 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+02]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 3e+00]
+
+Loaded user MIP start with objective 68
+
+Presolve removed 78 rows and 28 columns
+Presolve time: 0.01s
+Presolved: 1897 rows, 1278 columns, 5804 nonzeros
+Variable types: 634 continuous, 644 integer (644 binary)
+
+Root relaxation: objective 8.073889e+01, 1196 iterations, 0.02 seconds (0.06 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   80.73889    0  298   68.00000   80.73889  18.7%     -    0s
+     0     0   79.57899    0  306   68.00000   79.57899  17.0%     -    0s
+     0     0   79.57899    0  308   68.00000   79.57899  17.0%     -    0s
+     0     0   78.72900    0  300   68.00000   78.72900  15.8%     -    0s
+     0     0   78.72900    0  303   68.00000   78.72900  15.8%     -    0s
+     0     0   78.72900    0  303   68.00000   78.72900  15.8%     -    0s
+     0     0   77.92848    0  325   68.00000   77.92848  14.6%     -    0s
+     0     0   77.74016    0  315   68.00000   77.74016  14.3%     -    0s
+     0     0   77.74016    0  315   68.00000   77.74016  14.3%     -    0s
+     0     0   77.37520    0  311   68.00000   77.37520  13.8%     -    0s
+     0     0   77.34690    0  310   68.00000   77.34690  13.7%     -    0s
+     0     0   77.34690    0  309   68.00000   77.34690  13.7%     -    0s
+     0     0   77.34690    0  311   68.00000   77.34690  13.7%     -    0s
+     0     0   77.34690    0  312   68.00000   77.34690  13.7%     -    0s
+H    0     0                      74.0000000   77.34690  4.52%     -    0s
+     0     0   77.19977    0  321   74.00000   77.19977  4.32%     -    0s
+     0     0   77.19977    0  317   74.00000   77.19977  4.32%     -    0s
+H    0     0                      75.0000000   77.19977  2.93%     -    1s
+     0     2   77.19977    0  317   75.00000   77.19977  2.93%     -    1s
+
+Cutting planes:
+  Gomory: 2
+  MIR: 8
+  Flow cover: 150
+  Zero half: 41
+  RLT: 1
+  Relax-and-lift: 8
+
+Explored 81 nodes (22480 simplex iterations) in 1.88 seconds (3.03 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 3: 75 74 68 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.500000000000e+01, best bound 7.500000000000e+01, gap 0.0000%
+
+================================================================
+  SUMMARY for ER_150_p002_s0_142_246.dat
+================================================================
+  |V|=142  |E|=246  bipartite=False
+  Heuristic LB           : 68 vertices  (11.77s)
+  Warm start applied     : True
+  4-cycle cuts           : 11
+  Common-neighbor cuts   : 22
+  Model                  : 1306 vars, 1975 constrs
+  Objective (LB)         : 75
+  Best bound (UB)        : 75.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 75 vertices
+  Path valid             : True
+  MIP solve time         : 1.88s
+  Total wall time        : 13.68s
+================================================================
+

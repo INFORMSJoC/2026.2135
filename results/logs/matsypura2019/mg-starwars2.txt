@@ -1,0 +1,147 @@
+
+================================================================
+  Flow-based LIP solver for mg-starwars2.dat
+  |V|=47, |E|=148, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=47 |E|=148
+[heuristic] trying 47 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=6  start=0  terminal=42  (vertex 0, idx=0, time=0.0s)
+[heuristic]   new best: length=7  start=2  terminal=42  (vertex 2, idx=1, time=0.0s)
+[heuristic]   new best: length=8  start=9  terminal=20  (vertex 9, idx=7, time=0.1s)
+[heuristic] warm-start complete: length=8  start=9  terminal=20  total_time=0.26s
+[heuristic] warm-start path: [9, 8, 1, 5, 0, 36, 2, 20]
+
+  Heuristic: 8 vertices, valid=True, time=0.26s
+
+  Enumerating induced 4-cycles ...
+  7 induced 4-cycles  (0.000s)
+  Enumerating common-neighbor pairs ...
+  392 pairs with >= 2 common neighbors  (0.002s)
+
+  Stage 2: Flow MIP  (budget 3600s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 632 variables, 1376 constraints
+  Warm start applied: True  (heuristic path = 8 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Thu Aug 27 06:56:07 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5997323563999962e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 1376 rows, 632 columns and 5213 nonzeros (Max)
+Model fingerprint: 0x3835c382
+Model has 47 linear objective coefficients
+Variable types: 343 continuous, 289 integer (289 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 5e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 4e+01]
+
+Loaded user MIP start with objective 8
+
+Presolve removed 31 rows and 10 columns
+Presolve time: 0.00s
+Presolved: 1345 rows, 622 columns, 5124 nonzeros
+Variable types: 343 continuous, 279 integer (279 binary)
+
+Root relaxation: objective 2.195349e+01, 465 iterations, 0.00 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   21.95349    0  104    8.00000   21.95349   174%     -    0s
+     0     0   17.73872    0  109    8.00000   17.73872   122%     -    0s
+     0     0   17.73872    0  102    8.00000   17.73872   122%     -    0s
+     0     0   16.99524    0  111    8.00000   16.99524   112%     -    0s
+     0     0   16.99524    0  111    8.00000   16.99524   112%     -    0s
+     0     0   16.99524    0  110    8.00000   16.99524   112%     -    0s
+     0     0   16.99524    0  110    8.00000   16.99524   112%     -    0s
+     0     0   16.82668    0  102    8.00000   16.82668   110%     -    0s
+     0     0   16.68276    0  115    8.00000   16.68276   109%     -    0s
+     0     0   16.60321    0  112    8.00000   16.60321   108%     -    0s
+     0     0   16.57843    0  107    8.00000   16.57843   107%     -    0s
+     0     0   16.54977    0  108    8.00000   16.54977   107%     -    0s
+     0     0   16.53546    0  107    8.00000   16.53546   107%     -    0s
+     0     0   16.53044    0  117    8.00000   16.53044   107%     -    0s
+     0     0   16.52943    0  117    8.00000   16.52943   107%     -    0s
+     0     0   16.52858    0  116    8.00000   16.52858   107%     -    0s
+     0     0   16.52831    0  117    8.00000   16.52831   107%     -    0s
+     0     0   15.34527    0   99    8.00000   15.34527  91.8%     -    0s
+     0     0   15.09931    0  102    8.00000   15.09931  88.7%     -    0s
+     0     0   14.48199    0  103    8.00000   14.48199  81.0%     -    0s
+     0     0   14.48199    0  102    8.00000   14.48199  81.0%     -    0s
+     0     0   14.48199    0  103    8.00000   14.48199  81.0%     -    0s
+     0     0   13.18182    0   99    8.00000   13.18182  64.8%     -    0s
+     0     0   13.18182    0  100    8.00000   13.18182  64.8%     -    0s
+     0     0   13.18182    0  101    8.00000   13.18182  64.8%     -    0s
+     0     0   13.18182    0  105    8.00000   13.18182  64.8%     -    0s
+     0     0   13.00000    0  102    8.00000   13.00000  62.5%     -    0s
+     0     0   12.50000    0  107    8.00000   12.50000  56.3%     -    0s
+     0     0   12.50000    0  109    8.00000   12.50000  56.3%     -    0s
+     0     0   12.50000    0  109    8.00000   12.50000  56.3%     -    0s
+     0     0   12.50000    0  112    8.00000   12.50000  56.3%     -    0s
+     0     0   12.50000    0  110    8.00000   12.50000  56.3%     -    0s
+     0     0   12.50000    0  111    8.00000   12.50000  56.3%     -    0s
+     0     0   12.50000    0  112    8.00000   12.50000  56.3%     -    0s
+     0     0   12.00000    0  103    8.00000   12.00000  50.0%     -    0s
+     0     0   12.00000    0  102    8.00000   12.00000  50.0%     -    0s
+     0     2   12.00000    0  102    8.00000   12.00000  50.0%     -    0s
+
+Cutting planes:
+  Gomory: 1
+  Cover: 2
+  MIR: 10
+  StrongCG: 3
+  Flow cover: 41
+  Zero half: 20
+  Network: 7
+  RLT: 8
+  BQP: 18
+
+Explored 108 nodes (8002 simplex iterations) in 0.61 seconds (0.85 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 8 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 8.000000000000e+00, best bound 8.000000000000e+00, gap 0.0000%
+
+================================================================
+  SUMMARY for mg-starwars2.dat
+================================================================
+  |V|=47  |E|=148  bipartite=False
+  Heuristic LB           : 8 vertices  (0.26s)
+  Warm start applied     : True
+  4-cycle cuts           : 7
+  Common-neighbor cuts   : 392
+  Model                  : 632 vars, 1376 constrs
+  Objective (LB)         : 8
+  Best bound (UB)        : 8.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 8 vertices
+  Path valid             : True
+  MIP solve time         : 0.60s
+  Total wall time        : 0.89s
+  Path                   : [9, 8, 1, 5, 0, 36, 2, 20]
+================================================================
+

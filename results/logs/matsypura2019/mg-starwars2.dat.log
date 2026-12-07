@@ -1,0 +1,6 @@
+Solving instance mg-starwars2.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True
+Done. Objective=8  Gap=0.00%  Status=2  Lazycuts=81  4cycles=7  CNcuts=392  Time=0.8s  Results -> results/results_matsypura2019_CUT_H_V.xlsx

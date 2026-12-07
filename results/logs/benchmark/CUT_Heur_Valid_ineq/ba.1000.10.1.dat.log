@@ -1,0 +1,6 @@
+Solving instance ba.1000.10.1.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True
+Done. Objective=293  Gap=78.16%  Status=9  Lazycuts=4  4cycles=96644  CNcuts=70206  Time=3600.2s  Results -> results/results_CUT_Heur_Valid_ineq.xlsx

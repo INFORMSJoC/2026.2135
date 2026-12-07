@@ -1,0 +1,137 @@
+
+================================================================
+  Flow-based LIP solver for mg-catchme.dat
+  |V|=82, |E|=162, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=82 |E|=162
+[heuristic] trying 82 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=8  start=0  terminal=35  (vertex 0, idx=0, time=0.0s)
+[heuristic]   progress: 50/82 starts  best=8  time=0.4s
+[heuristic] warm-start complete: length=8  start=0  terminal=35  total_time=0.56s
+[heuristic] warm-start path: [0, 1, 70, 21, 24, 11, 36, 35]
+
+  Heuristic: 8 vertices, valid=True, time=0.56s
+
+  Enumerating induced 4-cycles ...
+  7 induced 4-cycles  (0.000s)
+  Enumerating common-neighbor pairs ...
+  323 pairs with >= 2 common neighbors  (0.003s)
+
+  Stage 2: Flow MIP  (budget 3599s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 814 variables, 1552 constraints
+  Warm start applied: True  (heuristic path = 8 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Thu Aug 27 05:41:41 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5994356377000076e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 1552 rows, 814 columns and 5195 nonzeros (Max)
+Model fingerprint: 0x34af5035
+Model has 82 linear objective coefficients
+Variable types: 406 continuous, 408 integer (408 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 8e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 3e+01]
+
+Loaded user MIP start with objective 8
+
+Presolve removed 133 rows and 46 columns
+Presolve time: 0.01s
+Presolved: 1419 rows, 768 columns, 4824 nonzeros
+Variable types: 406 continuous, 362 integer (362 binary)
+
+Root relaxation: objective 2.155556e+01, 620 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   21.55556    0   65    8.00000   21.55556   169%     -    0s
+     0     0   18.93000    0   94    8.00000   18.93000   137%     -    0s
+     0     0   18.50952    0  100    8.00000   18.50952   131%     -    0s
+     0     0   18.50401    0  100    8.00000   18.50401   131%     -    0s
+     0     0   18.50401    0  100    8.00000   18.50401   131%     -    0s
+     0     0   15.46201    0  111    8.00000   15.46201  93.3%     -    0s
+     0     0   15.25775    0  108    8.00000   15.25775  90.7%     -    0s
+     0     0   15.23590    0  113    8.00000   15.23590  90.4%     -    0s
+     0     0   15.22612    0  112    8.00000   15.22612  90.3%     -    0s
+     0     0   15.22271    0  113    8.00000   15.22271  90.3%     -    0s
+     0     0   15.22080    0  113    8.00000   15.22080  90.3%     -    0s
+     0     0   14.56176    0   98    8.00000   14.56176  82.0%     -    0s
+     0     0   14.47001    0  110    8.00000   14.47001  80.9%     -    0s
+     0     0   14.45043    0  110    8.00000   14.45043  80.6%     -    0s
+     0     0   14.44878    0  117    8.00000   14.44878  80.6%     -    0s
+     0     0   14.44878    0  117    8.00000   14.44878  80.6%     -    0s
+     0     0   11.96640    0  120    8.00000   11.96640  49.6%     -    0s
+     0     0   11.96640    0  128    8.00000   11.96640  49.6%     -    0s
+     0     0   11.77778    0  122    8.00000   11.77778  47.2%     -    0s
+     0     0   11.77778    0  120    8.00000   11.77778  47.2%     -    0s
+     0     0   11.77778    0  126    8.00000   11.77778  47.2%     -    0s
+     0     0   11.77778    0  119    8.00000   11.77778  47.2%     -    0s
+     0     0   10.85366    0  118    8.00000   10.85366  35.7%     -    0s
+     0     0   10.85366    0  117    8.00000   10.85366  35.7%     -    0s
+     0     2   10.85366    0  114    8.00000   10.85366  35.7%     -    0s
+
+Cutting planes:
+  Gomory: 6
+  Lift-and-project: 1
+  Cover: 6
+  Implied bound: 1
+  MIR: 12
+  Flow cover: 51
+  Inf proof: 2
+  Zero half: 32
+  Network: 5
+  RLT: 18
+  Relax-and-lift: 1
+  BQP: 7
+
+Explored 194 nodes (7059 simplex iterations) in 0.60 seconds (0.85 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 8 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 8.000000000000e+00, best bound 8.000000000000e+00, gap 0.0000%
+
+================================================================
+  SUMMARY for mg-catchme.dat
+================================================================
+  |V|=82  |E|=162  bipartite=False
+  Heuristic LB           : 8 vertices  (0.56s)
+  Warm start applied     : True
+  4-cycle cuts           : 7
+  Common-neighbor cuts   : 323
+  Model                  : 814 vars, 1552 constrs
+  Objective (LB)         : 8
+  Best bound (UB)        : 8.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 8 vertices
+  Path valid             : True
+  MIP solve time         : 0.60s
+  Total wall time        : 1.18s
+  Path                   : [0, 1, 70, 21, 24, 11, 36, 35]
+================================================================
+

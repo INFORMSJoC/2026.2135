@@ -1,0 +1,6 @@
+Solving instance CUBE_7_128_448.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True
+Done. Objective=51  Gap=29.41%  Status=9  Lazycuts=12673  4cycles=672  CNcuts=1344  Time=3600.5s  Results -> results/results_ext_CUT_H_V.xlsx

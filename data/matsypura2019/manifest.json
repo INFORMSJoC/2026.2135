@@ -1,0 +1,1490 @@
+[
+  {
+    "name": "karate.dat",
+    "n": 34,
+    "m": 78,
+    "source": "soc-karate.mtx",
+    "family": "real"
+  },
+  {
+    "name": "dolphins.dat",
+    "n": 62,
+    "m": 159,
+    "source": "soc-dolphins.mtx",
+    "family": "real"
+  },
+  {
+    "name": "anna.dat",
+    "n": 138,
+    "m": 493,
+    "source": "anna.col",
+    "family": "real"
+  },
+  {
+    "name": "david.dat",
+    "n": 87,
+    "m": 406,
+    "source": "david.col",
+    "family": "real"
+  },
+  {
+    "name": "huck.dat",
+    "n": 69,
+    "m": 297,
+    "source": "huck.col",
+    "family": "real"
+  },
+  {
+    "name": "jean.dat",
+    "n": 77,
+    "m": 254,
+    "source": "jean.col",
+    "family": "real"
+  },
+  {
+    "name": "sawmill.dat",
+    "n": 36,
+    "m": 62,
+    "source": "Sawmill.net",
+    "family": "real"
+  },
+  {
+    "name": "mg-2012.dat",
+    "n": 66,
+    "m": 211,
+    "source": "Moviegalaxies - 2012.json",
+    "family": "movie"
+  },
+  {
+    "name": "mg-braveheart.dat",
+    "n": 67,
+    "m": 310,
+    "source": "Moviegalaxies - Braveheart.json",
+    "family": "movie"
+  },
+  {
+    "name": "mg-catchme.dat",
+    "n": 82,
+    "m": 162,
+    "source": "Moviegalaxies - Catch Me If You Can.json",
+    "family": "movie"
+  },
+  {
+    "name": "mg-diehard.dat",
+    "n": 47,
+    "m": 237,
+    "source": "Moviegalaxies - Die Hard.json",
+    "family": "movie"
+  },
+  {
+    "name": "mg-gandhi.dat",
+    "n": 76,
+    "m": 200,
+    "source": "Moviegalaxies - Gandhi.json",
+    "family": "movie"
+  },
+  {
+    "name": "mg-oceans11.dat",
+    "n": 50,
+    "m": 145,
+    "source": "Moviegalaxies - Ocean's Eleven.json",
+    "family": "movie"
+  },
+  {
+    "name": "mg-oceans12.dat",
+    "n": 42,
+    "m": 147,
+    "source": "Moviegalaxies - Ocean's Twelve.json",
+    "family": "movie"
+  },
+  {
+    "name": "mg-philadelphia.dat",
+    "n": 65,
+    "m": 258,
+    "source": "Moviegalaxies - Philadelphia.json",
+    "family": "movie"
+  },
+  {
+    "name": "mg-publicenemies.dat",
+    "n": 99,
+    "m": 317,
+    "source": "Moviegalaxies - Public Enemies.json",
+    "family": "movie"
+  },
+  {
+    "name": "mg-pulpfiction.dat",
+    "n": 38,
+    "m": 102,
+    "source": "Moviegalaxies - Pulp Fiction.json",
+    "family": "movie"
+  },
+  {
+    "name": "mg-romeojuliet.dat",
+    "n": 41,
+    "m": 120,
+    "source": "Moviegalaxies - Romeo + Juliet.json",
+    "family": "movie"
+  },
+  {
+    "name": "mg-starwars2.dat",
+    "n": 47,
+    "m": 148,
+    "source": "Moviegalaxies - Star Wars_ Episode II - Attack of the Clones.json",
+    "family": "movie"
+  },
+  {
+    "name": "mg-abyss.dat",
+    "n": 28,
+    "m": 108,
+    "source": "Moviegalaxies - The Abyss.json",
+    "family": "movie"
+  },
+  {
+    "name": "mg-departed.dat",
+    "n": 51,
+    "m": 117,
+    "source": "Moviegalaxies - The Departed.json",
+    "family": "movie"
+  },
+  {
+    "name": "mg-doors.dat",
+    "n": 95,
+    "m": 567,
+    "source": "Moviegalaxies - The Doors.json",
+    "family": "movie"
+  },
+  {
+    "name": "mg-godfather2.dat",
+    "n": 78,
+    "m": 219,
+    "source": "Moviegalaxies - The Godfather_ Part II.json",
+    "family": "movie"
+  },
+  {
+    "name": "mg-watchmen.dat",
+    "n": 76,
+    "m": 201,
+    "source": "Moviegalaxies - Watchmen.json",
+    "family": "movie"
+  },
+  {
+    "name": "BA20_s00.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 0
+    }
+  },
+  {
+    "name": "BA20_s01.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 1
+    }
+  },
+  {
+    "name": "BA20_s02.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 2
+    }
+  },
+  {
+    "name": "BA20_s03.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 3
+    }
+  },
+  {
+    "name": "BA20_s04.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 4
+    }
+  },
+  {
+    "name": "BA20_s05.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 5
+    }
+  },
+  {
+    "name": "BA20_s06.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 6
+    }
+  },
+  {
+    "name": "BA20_s07.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 7
+    }
+  },
+  {
+    "name": "BA20_s08.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 8
+    }
+  },
+  {
+    "name": "BA20_s09.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 9
+    }
+  },
+  {
+    "name": "BA20_s10.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 10
+    }
+  },
+  {
+    "name": "BA20_s11.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 11
+    }
+  },
+  {
+    "name": "BA20_s12.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 12
+    }
+  },
+  {
+    "name": "BA20_s13.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 13
+    }
+  },
+  {
+    "name": "BA20_s14.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 14
+    }
+  },
+  {
+    "name": "BA20_s15.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 15
+    }
+  },
+  {
+    "name": "BA20_s16.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 16
+    }
+  },
+  {
+    "name": "BA20_s17.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 17
+    }
+  },
+  {
+    "name": "BA20_s18.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 18
+    }
+  },
+  {
+    "name": "BA20_s19.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 19
+    }
+  },
+  {
+    "name": "BA20_s20.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 20
+    }
+  },
+  {
+    "name": "BA20_s21.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 21
+    }
+  },
+  {
+    "name": "BA20_s22.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 22
+    }
+  },
+  {
+    "name": "BA20_s23.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 23
+    }
+  },
+  {
+    "name": "BA20_s24.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 24
+    }
+  },
+  {
+    "name": "BA20_s25.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 25
+    }
+  },
+  {
+    "name": "BA20_s26.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 26
+    }
+  },
+  {
+    "name": "BA20_s27.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 27
+    }
+  },
+  {
+    "name": "BA20_s28.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 28
+    }
+  },
+  {
+    "name": "BA20_s29.dat",
+    "n": 20,
+    "m": 51,
+    "family": "BA20",
+    "params": {
+      "n": 20,
+      "m": 3,
+      "seed": 29
+    }
+  },
+  {
+    "name": "BA30_s00.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 0
+    }
+  },
+  {
+    "name": "BA30_s01.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 1
+    }
+  },
+  {
+    "name": "BA30_s02.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 2
+    }
+  },
+  {
+    "name": "BA30_s03.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 3
+    }
+  },
+  {
+    "name": "BA30_s04.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 4
+    }
+  },
+  {
+    "name": "BA30_s05.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 5
+    }
+  },
+  {
+    "name": "BA30_s06.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 6
+    }
+  },
+  {
+    "name": "BA30_s07.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 7
+    }
+  },
+  {
+    "name": "BA30_s08.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 8
+    }
+  },
+  {
+    "name": "BA30_s09.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 9
+    }
+  },
+  {
+    "name": "BA30_s10.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 10
+    }
+  },
+  {
+    "name": "BA30_s11.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 11
+    }
+  },
+  {
+    "name": "BA30_s12.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 12
+    }
+  },
+  {
+    "name": "BA30_s13.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 13
+    }
+  },
+  {
+    "name": "BA30_s14.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 14
+    }
+  },
+  {
+    "name": "BA30_s15.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 15
+    }
+  },
+  {
+    "name": "BA30_s16.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 16
+    }
+  },
+  {
+    "name": "BA30_s17.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 17
+    }
+  },
+  {
+    "name": "BA30_s18.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 18
+    }
+  },
+  {
+    "name": "BA30_s19.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 19
+    }
+  },
+  {
+    "name": "BA30_s20.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 20
+    }
+  },
+  {
+    "name": "BA30_s21.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 21
+    }
+  },
+  {
+    "name": "BA30_s22.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 22
+    }
+  },
+  {
+    "name": "BA30_s23.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 23
+    }
+  },
+  {
+    "name": "BA30_s24.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 24
+    }
+  },
+  {
+    "name": "BA30_s25.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 25
+    }
+  },
+  {
+    "name": "BA30_s26.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 26
+    }
+  },
+  {
+    "name": "BA30_s27.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 27
+    }
+  },
+  {
+    "name": "BA30_s28.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 28
+    }
+  },
+  {
+    "name": "BA30_s29.dat",
+    "n": 30,
+    "m": 81,
+    "family": "BA30",
+    "params": {
+      "n": 30,
+      "m": 3,
+      "seed": 29
+    }
+  },
+  {
+    "name": "BA40a_s00.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 0
+    }
+  },
+  {
+    "name": "BA40a_s01.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 1
+    }
+  },
+  {
+    "name": "BA40a_s02.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 2
+    }
+  },
+  {
+    "name": "BA40a_s03.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 3
+    }
+  },
+  {
+    "name": "BA40a_s04.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 4
+    }
+  },
+  {
+    "name": "BA40a_s05.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 5
+    }
+  },
+  {
+    "name": "BA40a_s06.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 6
+    }
+  },
+  {
+    "name": "BA40a_s07.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 7
+    }
+  },
+  {
+    "name": "BA40a_s08.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 8
+    }
+  },
+  {
+    "name": "BA40a_s09.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 9
+    }
+  },
+  {
+    "name": "BA40a_s10.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 10
+    }
+  },
+  {
+    "name": "BA40a_s11.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 11
+    }
+  },
+  {
+    "name": "BA40a_s12.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 12
+    }
+  },
+  {
+    "name": "BA40a_s13.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 13
+    }
+  },
+  {
+    "name": "BA40a_s14.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 14
+    }
+  },
+  {
+    "name": "BA40a_s15.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 15
+    }
+  },
+  {
+    "name": "BA40a_s16.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 16
+    }
+  },
+  {
+    "name": "BA40a_s17.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 17
+    }
+  },
+  {
+    "name": "BA40a_s18.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 18
+    }
+  },
+  {
+    "name": "BA40a_s19.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 19
+    }
+  },
+  {
+    "name": "BA40a_s20.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 20
+    }
+  },
+  {
+    "name": "BA40a_s21.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 21
+    }
+  },
+  {
+    "name": "BA40a_s22.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 22
+    }
+  },
+  {
+    "name": "BA40a_s23.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 23
+    }
+  },
+  {
+    "name": "BA40a_s24.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 24
+    }
+  },
+  {
+    "name": "BA40a_s25.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 25
+    }
+  },
+  {
+    "name": "BA40a_s26.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 26
+    }
+  },
+  {
+    "name": "BA40a_s27.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 27
+    }
+  },
+  {
+    "name": "BA40a_s28.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 28
+    }
+  },
+  {
+    "name": "BA40a_s29.dat",
+    "n": 40,
+    "m": 76,
+    "family": "BA40a",
+    "params": {
+      "n": 40,
+      "m": 2,
+      "seed": 29
+    }
+  },
+  {
+    "name": "BA40b_s00.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 0
+    }
+  },
+  {
+    "name": "BA40b_s01.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 1
+    }
+  },
+  {
+    "name": "BA40b_s02.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 2
+    }
+  },
+  {
+    "name": "BA40b_s03.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 3
+    }
+  },
+  {
+    "name": "BA40b_s04.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 4
+    }
+  },
+  {
+    "name": "BA40b_s05.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 5
+    }
+  },
+  {
+    "name": "BA40b_s06.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 6
+    }
+  },
+  {
+    "name": "BA40b_s07.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 7
+    }
+  },
+  {
+    "name": "BA40b_s08.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 8
+    }
+  },
+  {
+    "name": "BA40b_s09.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 9
+    }
+  },
+  {
+    "name": "BA40b_s10.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 10
+    }
+  },
+  {
+    "name": "BA40b_s11.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 11
+    }
+  },
+  {
+    "name": "BA40b_s12.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 12
+    }
+  },
+  {
+    "name": "BA40b_s13.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 13
+    }
+  },
+  {
+    "name": "BA40b_s14.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 14
+    }
+  },
+  {
+    "name": "BA40b_s15.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 15
+    }
+  },
+  {
+    "name": "BA40b_s16.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 16
+    }
+  },
+  {
+    "name": "BA40b_s17.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 17
+    }
+  },
+  {
+    "name": "BA40b_s18.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 18
+    }
+  },
+  {
+    "name": "BA40b_s19.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 19
+    }
+  },
+  {
+    "name": "BA40b_s20.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 20
+    }
+  },
+  {
+    "name": "BA40b_s21.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 21
+    }
+  },
+  {
+    "name": "BA40b_s22.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 22
+    }
+  },
+  {
+    "name": "BA40b_s23.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 23
+    }
+  },
+  {
+    "name": "BA40b_s24.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 24
+    }
+  },
+  {
+    "name": "BA40b_s25.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 25
+    }
+  },
+  {
+    "name": "BA40b_s26.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 26
+    }
+  },
+  {
+    "name": "BA40b_s27.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 27
+    }
+  },
+  {
+    "name": "BA40b_s28.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 28
+    }
+  },
+  {
+    "name": "BA40b_s29.dat",
+    "n": 40,
+    "m": 111,
+    "family": "BA40b",
+    "params": {
+      "n": 40,
+      "m": 3,
+      "seed": 29
+    }
+  }
+]

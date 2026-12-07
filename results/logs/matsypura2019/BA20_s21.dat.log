@@ -1,0 +1,6 @@
+Solving instance BA20_s21.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True
+Done. Objective=9  Gap=0.00%  Status=2  Lazycuts=1  4cycles=46  CNcuts=81  Time=0.2s  Results -> results/results_matsypura2019_CUT_H_V.xlsx

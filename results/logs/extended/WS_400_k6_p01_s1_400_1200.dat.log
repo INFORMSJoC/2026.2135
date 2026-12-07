@@ -1,0 +1,6 @@
+Solving instance WS_400_k6_p01_s1_400_1200.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True
+Done. Objective=202  Gap=3.47%  Status=9  Lazycuts=254  4cycles=109  CNcuts=1624  Time=3600.3s  Results -> results/results_ext_CUT_H_V.xlsx

@@ -1,0 +1,1029 @@
+
+Gurobi 13.0.0 (win64) logging started Tue Aug 18 10:50:31 2026
+
+Set parameter TimeLimit to value 3.5998518970012665e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5998518970012665e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 14963 rows, 1800 columns and 487692 nonzeros (Max)
+Model fingerprint: 0xfebeeb3a
+Model has 1800 linear objective coefficients
+Variable types: 0 continuous, 1800 integer (1800 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 6.0000000
+Presolve added 0 rows and 6 columns
+Presolve time: 0.24s
+Presolved: 14963 rows, 1806 columns, 484708 nonzeros
+Variable types: 0 continuous, 1806 integer (1806 binary)
+Root relaxation presolved: 14962 rows, 1805 columns, 484706 nonzeros
+
+
+Root relaxation: cutoff, 9710 iterations, 4.35 seconds (13.78 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0     cutoff    0         6.00000    6.00000  0.00%     -    4s
+
+Explored 1 nodes (9710 simplex iterations) in 4.66 seconds (14.30 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 6 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 6.000000000000e+00, best bound 6.000000000000e+00, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Tue Aug 18 10:50:36 2026
+
+Set parameter TimeLimit to value 3.5949391541481018e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5949391541481018e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 32913 rows, 3300 columns and 1060272 nonzeros (Max)
+Model fingerprint: 0x07eb2007
+Model has 3300 linear objective coefficients
+Variable types: 0 continuous, 3300 integer (3300 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 8.0000000
+Found heuristic solution: objective 11.0000000
+Presolve added 0 rows and 11 columns
+Presolve time: 1.14s
+Presolved: 32913 rows, 3311 columns, 1054303 nonzeros
+Variable types: 0 continuous, 3311 integer (3311 binary)
+Root relaxation presolved: 32912 rows, 3310 columns, 1054301 nonzeros
+
+Warning: Markowitz tolerance tightened to 0.125
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    5402    1.1005284e+01   1.148324e+07   0.000000e+00      5s
+   10200    1.0999469e+01   1.029824e+05   0.000000e+00     10s
+
+Root relaxation: cutoff, 14153 iterations, 12.71 seconds (32.56 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0     cutoff    0        11.00000   11.00000  0.00%     -   14s
+
+Explored 1 nodes (14153 simplex iterations) in 14.15 seconds (35.16 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 2: 11 8 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.100000000000e+01, best bound 1.100000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Tue Aug 18 10:50:51 2026
+
+Set parameter TimeLimit to value 3.5800203216075897e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5800203216075897e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 50863 rows, 4800 columns and 1715052 nonzeros (Max)
+Model fingerprint: 0x1877492d
+Model has 4800 linear objective coefficients
+Variable types: 0 continuous, 4800 integer (4800 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 8.0000000
+Found heuristic solution: objective 16.0000000
+Presolve added 0 rows and 16 columns
+Presolve time: 2.20s
+Presolved: 50863 rows, 4816 columns, 1706098 nonzeros
+Variable types: 0 continuous, 4816 integer (4816 binary)
+Root relaxation presolved: 4816 rows, 55679 columns, 1710914 nonzeros
+
+
+Root relaxation: cutoff, 306 iterations, 0.72 seconds (1.61 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0     cutoff    0        16.00000   16.00000  0.00%     -    3s
+
+Explored 1 nodes (306 simplex iterations) in 3.43 seconds (5.86 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 2: 16 8 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.600000000000e+01, best bound 1.600000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Tue Aug 18 10:50:55 2026
+
+Set parameter TimeLimit to value 3.5753571658134460e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5753571658134460e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 68813 rows, 6300 columns and 2452032 nonzeros (Max)
+Model fingerprint: 0xc82a5bf8
+Model has 6300 linear objective coefficients
+Variable types: 0 continuous, 6300 integer (6300 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 8.0000000
+Found heuristic solution: objective 20.0000000
+Presolve added 0 rows and 21 columns
+Presolve time: 3.26s
+Presolved: 68813 rows, 6321 columns, 2440093 nonzeros
+Variable types: 0 continuous, 6321 integer (6321 binary)
+Root relaxation presolved: 6321 rows, 75134 columns, 2446414 nonzeros
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.0000000e+02   0.000000e+00   8.701100e+04      5s
+    5273    2.1000000e+01   0.000000e+00   0.000000e+00      8s
+    5273    2.1000000e+01   0.000000e+00   0.000000e+00      8s
+
+Root relaxation: objective 2.100000e+01, 5273 iterations, 4.08 seconds (10.71 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+H    0     0                      21.0000000   21.00000  0.00%     -    8s
+     0     0   21.00000    0  194   21.00000   21.00000  0.00%     -    8s
+
+Explored 1 nodes (5273 simplex iterations) in 8.19 seconds (16.90 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 3: 21 20 8 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.100000000000e+01, best bound 2.100000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Tue Aug 18 10:51:05 2026
+
+Set parameter TimeLimit to value 3.5655019805431366e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5655019805431366e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 86763 rows, 7800 columns and 3271212 nonzeros (Max)
+Model fingerprint: 0x1da913fd
+Model has 7800 linear objective coefficients
+Variable types: 0 continuous, 7800 integer (7800 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 8.0000000
+Found heuristic solution: objective 20.0000000
+Presolve added 0 rows and 26 columns
+Presolve time: 4.75s
+Presolved: 86763 rows, 7826 columns, 3256288 nonzeros
+Variable types: 0 continuous, 7826 integer (7826 binary)
+Root relaxation presolved: 7826 rows, 94589 columns, 3264114 nonzeros
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.0000000e+02   0.000000e+00   8.701100e+04      7s
+    4560    2.5992171e+01   0.000000e+00   9.145267e+03     10s
+    6650    2.6000000e+01   0.000000e+00   0.000000e+00     13s
+    6650    2.6000000e+01   0.000000e+00   0.000000e+00     13s
+
+Root relaxation: objective 2.600000e+01, 6650 iterations, 7.22 seconds (17.65 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+H    0     0                      26.0000000   26.00000  0.00%     -   13s
+     0     0   26.00000    0  264   26.00000   26.00000  0.00%     -   13s
+
+Explored 1 nodes (6650 simplex iterations) in 13.21 seconds (25.99 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 3: 26 20 8 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.600000000000e+01, best bound 2.600000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Tue Aug 18 10:51:21 2026
+
+Set parameter TimeLimit to value 3.5500819606781006e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5500819606781006e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 104713 rows, 9300 columns and 4172592 nonzeros (Max)
+Model fingerprint: 0xb3c3cd9b
+Model has 9300 linear objective coefficients
+Variable types: 0 continuous, 9300 integer (9300 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 8.0000000
+Found heuristic solution: objective 20.0000000
+Presolve removed 31 rows and 0 columns (presolve time = 5s)...
+Presolve added 0 rows and 31 columns
+Presolve time: 6.23s
+Presolved: 104713 rows, 9331 columns, 4154683 nonzeros
+Variable types: 0 continuous, 9331 integer (9331 binary)
+Root relaxation presolved: 9331 rows, 114044 columns, 4164014 nonzeros
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.0000000e+02   0.000000e+00   8.701100e+04     10s
+     620    2.9992847e+02   0.000000e+00   1.191644e+06     10s
+    6821    3.0988282e+01   0.000000e+00   6.887767e+02     15s
+    8997    3.1000000e+01   0.000000e+00   0.000000e+00     19s
+    8997    3.1000000e+01   0.000000e+00   0.000000e+00     19s
+
+Root relaxation: objective 3.100000e+01, 8997 iterations, 11.16 seconds (27.48 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+H    0     0                      31.0000000   31.00000  0.00%     -   18s
+     0     0   31.00000    0  310   31.00000   31.00000  0.00%     -   18s
+
+Explored 1 nodes (8997 simplex iterations) in 19.00 seconds (38.17 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 3: 31 20 8 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.100000000000e+01, best bound 3.100000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Tue Aug 18 10:51:42 2026
+
+Set parameter TimeLimit to value 3.5283649210929871e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5283649210929871e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 122663 rows, 10800 columns and 5156172 nonzeros (Max)
+Model fingerprint: 0x783938b7
+Model has 10800 linear objective coefficients
+Variable types: 0 continuous, 10800 integer (10800 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 8.0000000
+Found heuristic solution: objective 20.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 5s)...
+Presolve added 0 rows and 36 columns
+Presolve time: 7.97s
+Presolved: 122663 rows, 10836 columns, 5135278 nonzeros
+Variable types: 0 continuous, 10836 integer (10836 binary)
+Root relaxation presolved: 10836 rows, 133499 columns, 5146114 nonzeros
+
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.0000000e+02   0.000000e+00   8.701100e+04     12s
+Concurrent spin time: 0.07s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    1218    3.6000000e+01   0.000000e+00   0.000000e+00     13s
+
+Root relaxation: objective 3.600000e+01, 1218 iterations, 3.13 seconds (6.45 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+H    0     0                      36.0000000   36.00000  0.00%     -   13s
+     0     0   36.00000    0  358   36.00000   36.00000  0.00%     -   13s
+
+Explored 1 nodes (1218 simplex iterations) in 13.20 seconds (19.83 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 3: 36 20 8 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.600000000000e+01, best bound 3.600000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Tue Aug 18 10:51:59 2026
+
+Set parameter TimeLimit to value 3.5119039111137390e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5119039111137390e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 140613 rows, 12300 columns and 6221952 nonzeros (Max)
+Model fingerprint: 0x4c89b336
+Model has 12300 linear objective coefficients
+Variable types: 0 continuous, 12300 integer (12300 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 8.0000000
+Found heuristic solution: objective 20.0000000
+Presolve removed 11 rows and 0 columns (presolve time = 5s)...
+Presolve removed 37 rows and 0 columns (presolve time = 10s)...
+Presolve added 0 rows and 41 columns
+Presolve removed 37 rows and 0 columns
+Presolve time: 14.77s
+Presolved: 140576 rows, 12341 columns, 6198162 nonzeros
+Variable types: 0 continuous, 12341 integer (12341 binary)
+Root relaxation presolved: 12341 rows, 152917 columns, 6210503 nonzeros
+
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.0000000e+02   0.000000e+00   8.701100e+04     20s
+Concurrent spin time: 0.09s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    1610    4.1000000e+01   0.000000e+00   0.000000e+00     21s
+
+Root relaxation: objective 4.100000e+01, 1610 iterations, 4.00 seconds (8.47 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+H    0     0                      41.0000000   41.00000  0.00%     -   21s
+     0     0   41.00000    0  528   41.00000   41.00000  0.00%     -   21s
+
+Explored 1 nodes (1610 simplex iterations) in 21.31 seconds (32.21 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 3: 41 20 8 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.100000000000e+01, best bound 4.100000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Tue Aug 18 10:52:24 2026
+
+Set parameter TimeLimit to value 3.4867460663318634e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.4867460663318634e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 158563 rows, 13800 columns and 7369932 nonzeros (Max)
+Model fingerprint: 0x48ce128d
+Model has 13800 linear objective coefficients
+Variable types: 0 continuous, 13800 integer (13800 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 8.0000000
+Found heuristic solution: objective 20.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 5s)...
+Presolve removed 26 rows and 0 columns (presolve time = 10s)...
+Presolve removed 72 rows and 0 columns (presolve time = 15s)...
+Presolve added 0 rows and 46 columns
+Presolve removed 26 rows and 0 columns
+Presolve time: 17.07s
+Presolved: 158537 rows, 13846 columns, 7343291 nonzeros
+Variable types: 0 continuous, 13846 integer (13846 binary)
+Root relaxation presolved: 13846 rows, 172383 columns, 7357137 nonzeros
+
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.0000000e+02   0.000000e+00   8.701100e+04     24s
+Concurrent spin time: 0.14s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    1566    4.6000000e+01   0.000000e+00   0.000000e+00     25s
+
+Root relaxation: objective 4.600000e+01, 1566 iterations, 4.72 seconds (9.96 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+H    0     0                      46.0000000   46.00000  0.00%     -   24s
+     0     0   46.00000    0  489   46.00000   46.00000  0.00%     -   24s
+
+Explored 1 nodes (1566 simplex iterations) in 24.81 seconds (36.22 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 3: 46 20 8 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.600000000000e+01, best bound 4.600000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Tue Aug 18 10:52:53 2026
+
+Set parameter TimeLimit to value 3.4574084074497223e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.4574084074497223e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 176513 rows, 15300 columns and 8600112 nonzeros (Max)
+Model fingerprint: 0xa0567fde
+Model has 15300 linear objective coefficients
+Variable types: 0 continuous, 15300 integer (15300 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 8.0000000
+Found heuristic solution: objective 20.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 5s)...
+Presolve removed 19 rows and 0 columns (presolve time = 10s)...
+Presolve removed 19 rows and 0 columns (presolve time = 15s)...
+Presolve removed 70 rows and 0 columns (presolve time = 20s)...
+Presolve added 0 rows and 51 columns
+Presolve removed 19 rows and 0 columns
+Presolve time: 20.04s
+Presolved: 176494 rows, 15351 columns, 8570359 nonzeros
+Variable types: 0 continuous, 15351 integer (15351 binary)
+Root relaxation presolved: 15351 rows, 191845 columns, 8585710 nonzeros
+
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.0000000e+02   0.000000e+00   8.701100e+04     28s
+Concurrent spin time: 0.20s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    2573    5.1000000e+01   0.000000e+00   0.000000e+00     30s
+
+Root relaxation: objective 5.100000e+01, 2573 iterations, 6.67 seconds (14.79 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+H    0     0                      51.0000000   51.00000  0.00%     -   30s
+     0     0   51.00000    0  780   51.00000   51.00000  0.00%     -   30s
+
+Explored 1 nodes (2573 simplex iterations) in 30.27 seconds (43.64 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 3: 51 20 8 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 5.100000000000e+01, best bound 5.100000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Tue Aug 18 10:53:29 2026
+
+Set parameter TimeLimit to value 3.4220379302501678e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.4220379302501678e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 194463 rows, 16800 columns and 9912492 nonzeros (Max)
+Model fingerprint: 0xfc3055d1
+Model has 16800 linear objective coefficients
+Variable types: 0 continuous, 16800 integer (16800 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 8.0000000
+Found heuristic solution: objective 20.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 5s)...
+Presolve removed 12 rows and 0 columns (presolve time = 10s)...
+Presolve removed 68 rows and 0 columns (presolve time = 15s)...
+Presolve added 0 rows and 56 columns
+Presolve removed 12 rows and 0 columns
+Presolve time: 16.48s
+Presolved: 194451 rows, 16856 columns, 9879593 nonzeros
+Variable types: 0 continuous, 16856 integer (16856 binary)
+Root relaxation presolved: 16856 rows, 211307 columns, 9896449 nonzeros
+
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.0000000e+02   0.000000e+00   8.701100e+04     25s
+Concurrent spin time: 0.18s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    2474    5.6000000e+01   0.000000e+00   0.000000e+00     28s
+
+Root relaxation: objective 5.600000e+01, 2474 iterations, 7.38 seconds (16.26 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   56.00000    0  626   20.00000   56.00000   180%     -   36s
+H    0     0                      35.0000000   56.00000  60.0%     -   36s
+H    0     0                      36.0000000   56.00000  55.6%     -   36s
+H    0     0                      37.0000000   56.00000  51.4%     -   37s
+H    0     0                      43.0000000   56.00000  30.2%     -   37s
+H    0     0                      56.0000000   56.00000  0.00%     -   38s
+     0     0   56.00000    0  626   56.00000   56.00000  0.00%     -   38s
+
+Explored 1 nodes (7097 simplex iterations) in 38.77 seconds (66.06 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 7: 56 43 37 ... 8
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 5.600000000000e+01, best bound 5.600000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Tue Aug 18 10:54:13 2026
+
+Set parameter TimeLimit to value 3.3774856531620026e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.3774856531620026e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 212413 rows, 18300 columns and 11307072 nonzeros (Max)
+Model fingerprint: 0x9f4b2331
+Model has 18300 linear objective coefficients
+Variable types: 0 continuous, 18300 integer (18300 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 8.0000000
+Found heuristic solution: objective 20.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 6s)...
+Presolve removed 12 rows and 0 columns (presolve time = 10s)...
+Presolve removed 73 rows and 0 columns (presolve time = 16s)...
+Presolve added 0 rows and 61 columns
+Presolve removed 12 rows and 0 columns
+Presolve time: 19.31s
+Presolved: 212401 rows, 18361 columns, 11271069 nonzeros
+Variable types: 0 continuous, 18361 integer (18361 binary)
+Root relaxation presolved: 18361 rows, 230762 columns, 11289430 nonzeros
+
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.0000000e+02   0.000000e+00   8.701100e+04     29s
+     996    6.0992236e+01   0.000000e+00   1.750305e+06     30s
+Concurrent spin time: 0.22s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    2862    6.1000000e+01   0.000000e+00   0.000000e+00     32s
+
+Root relaxation: objective 6.100000e+01, 2862 iterations, 8.51 seconds (18.86 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   61.00000    0  627   20.00000   61.00000   205%     -   40s
+H    0     0                      50.0000000   61.00000  22.0%     -   41s
+H    0     0                      53.0000000   61.00000  15.1%     -   41s
+H    0     0                      61.0000000   61.00000  0.00%     -   43s
+     0     0   61.00000    0  627   61.00000   61.00000  0.00%     -   43s
+
+Explored 1 nodes (7836 simplex iterations) in 43.08 seconds (71.48 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 5: 61 53 50 ... 8
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 6.100000000000e+01, best bound 6.100000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Tue Aug 18 10:55:03 2026
+
+Set parameter TimeLimit to value 3.3279011430740356e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.3279011430740356e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 230363 rows, 19800 columns and 12783852 nonzeros (Max)
+Model fingerprint: 0x00b27ccc
+Model has 19800 linear objective coefficients
+Variable types: 0 continuous, 19800 integer (19800 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 8.0000000
+Found heuristic solution: objective 20.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 5s)...
+Presolve removed 0 rows and 0 columns (presolve time = 10s)...
+Presolve removed 0 rows and 0 columns (presolve time = 15s)...
+Presolve removed 66 rows and 0 columns (presolve time = 20s)...
+Presolve added 0 rows and 66 columns
+Presolve time: 20.99s
+Presolved: 230363 rows, 19866 columns, 12745048 nonzeros
+Variable types: 0 continuous, 19866 integer (19866 binary)
+Root relaxation presolved: 19866 rows, 250229 columns, 12764914 nonzeros
+
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.0000000e+02   0.000000e+00   8.701100e+04     33s
+    1548    6.5989392e+01   0.000000e+00   9.540578e+05     35s
+Concurrent spin time: 0.00s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    3280    6.6000000e+01   0.000000e+00   0.000000e+00     37s
+
+Root relaxation: objective 6.600000e+01, 3280 iterations, 10.70 seconds (23.91 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   66.00000    0  730   20.00000   66.00000   230%     -   50s
+H    0     0                      30.0000000   66.00000   120%     -   51s
+H    0     0                      34.0000000   66.00000  94.1%     -   51s
+H    0     0                      66.0000000   66.00000  0.00%     -   53s
+     0     0   66.00000    0  730   66.00000   66.00000  0.00%     -   53s
+
+Explored 1 nodes (11085 simplex iterations) in 53.46 seconds (91.39 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 5: 66 34 30 ... 8
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 6.600000000000e+01, best bound 6.600000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Tue Aug 18 10:56:04 2026
+
+Set parameter TimeLimit to value 3.2671579639911652e+03
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.2671579639911652e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 248313 rows, 21300 columns and 14342832 nonzeros (Max)
+Model fingerprint: 0xe6d613e8
+Model has 21300 linear objective coefficients
+Variable types: 0 continuous, 21300 integer (21300 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 8.0000000
+Found heuristic solution: objective 20.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 5s)...
+Presolve removed 0 rows and 0 columns (presolve time = 10s)...
+Presolve removed 0 rows and 0 columns (presolve time = 15s)...
+Presolve removed 71 rows and 0 columns (presolve time = 20s)...
+Presolve added 0 rows and 71 columns
+Presolve time: 23.39s
+Presolved: 248313 rows, 21371 columns, 14301043 nonzeros
+Variable types: 0 continuous, 21371 integer (21371 binary)
+Root relaxation presolved: 21371 rows, 269684 columns, 14322414 nonzeros
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root relaxation presolved: 21371 rows, 269684 columns, 14322414 nonzeros
+
+Root barrier log...
+
+Ordering time: 2.98s
+
+Barrier performed 0 iterations in 43.75 seconds (62.33 work units)
+Barrier solve interrupted - model solved by another algorithm
+
+Concurrent spin time: 3.78s (can be avoided by choosing Method=3)
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    3098    7.1000000e+01   0.000000e+00   0.000000e+00     44s
+
+Root relaxation: objective 7.100000e+01, 3098 iterations, 14.86 seconds (23.73 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   71.00000    0  716   20.00000   71.00000   255%     -   60s
+H    0     0                      22.0000000   71.00000   223%     -   61s
+H    0     0                      28.0000000   71.00000   154%     -   61s
+H    0     0                      44.0000000   71.00000  61.4%     -   63s
+     0     0   71.00000    0  718   44.00000   71.00000  61.4%     -  133s
+H    0     0                      45.0000000   71.00000  57.8%     -  139s
+     0     0   71.00000    0  699   45.00000   71.00000  57.8%     -  150s
+     0     0   71.00000    0  720   45.00000   71.00000  57.8%     -  198s
+     0     0   71.00000    0  542   45.00000   71.00000  57.8%     -  258s
+H    0     0                      47.0000000   71.00000  51.1%     -  264s
+H    0     0                      49.0000000   71.00000  44.9%     -  264s
+H    0     0                      52.0000000   71.00000  36.5%     -  265s
+H    0     0                      53.0000000   71.00000  34.0%     -  265s
+H    0     0                      55.0000000   71.00000  29.1%     -  265s
+H    0     0                      56.0000000   71.00000  26.8%     -  265s
+H    0     0                      57.0000000   71.00000  24.6%     -  266s
+     0     0   71.00000    0  561   57.00000   71.00000  24.6%     -  273s
+     0     0   71.00000    0  541   57.00000   71.00000  24.6%     -  312s
+     0     0   71.00000    0  541   57.00000   71.00000  24.6%     -  376s
+     0     0   71.00000    0  624   57.00000   71.00000  24.6%     -  388s
+     0     0   71.00000    0  716   57.00000   71.00000  24.6%     -  455s
+H    0     0                      58.0000000   71.00000  22.4%     -  463s
+H    0     0                      60.0000000   71.00000  18.3%     -  465s
+H    0     0                      61.0000000   71.00000  16.4%     -  467s
+H    0     0                      64.0000000   71.00000  10.9%     -  470s
+H    0     0                      65.0000000   71.00000  9.23%     -  470s
+H    0     0                      66.0000000   71.00000  7.58%     -  472s
+H    0     0                      67.0000000   71.00000  5.97%     -  473s
+     0     0   71.00000    0  692   67.00000   71.00000  5.97%     -  479s
+     0     0   71.00000    0  697   67.00000   71.00000  5.97%     -  525s
+H    0     0                      70.0000000   71.00000  1.43%     -  735s
+     0     2   71.00000    0  697   70.00000   71.00000  1.43%     -  784s
+     1     4   71.00000    1  560   70.00000   71.00000  1.43%   817  839s
+     2     4   71.00000    1  519   70.00000   71.00000  1.43%  1883  840s
+     3     8   71.00000    2  483   70.00000   71.00000  1.43%  1420  889s
+     6     8   71.00000    2  437   70.00000   71.00000  1.43%  1500  890s
+     7    16   71.00000    3  434   70.00000   71.00000  1.43%  1324  941s
+    14    16   71.00000    3  536   70.00000   71.00000  1.43%  1384  945s
+    15    32   71.00000    4  463   70.00000   71.00000  1.43%  1538 1023s
+    31    56   71.00000    5  471   70.00000   71.00000  1.43%  2248 1153s
+    55    80   71.00000    6  450   70.00000   71.00000  1.43%  1643 1617s
+    79   104   71.00000    7  414   70.00000   71.00000  1.43%  1545 2171s
+   103   260   71.00000    8  501   70.00000   71.00000  1.43%  1357 3002s
+H  127   260                      71.0000000   71.00000  0.00%  1316 3002s
+
+Cutting planes:
+  Clique: 840
+  Zero half: 111
+
+Explored 259 nodes (388074 simplex iterations) in 3004.54 seconds (4332.13 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 10: 71 70 67 ... 57
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.100000000000e+01, best bound 7.100000000000e+01, gap 0.0000%
+
+Gurobi 13.0.0 (win64) logging started Tue Aug 18 11:46:23 2026
+
+Set parameter TimeLimit to value 2.4804188060760498e+02
+Set parameter MIPFocus to value 1
+Set parameter Cuts to value 2
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  2.4804188060760498e+02
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 266263 rows, 22800 columns and 15984012 nonzeros (Max)
+Model fingerprint: 0xb291b6f3
+Model has 22800 linear objective coefficients
+Variable types: 0 continuous, 22800 integer (22800 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 8.0000000
+Found heuristic solution: objective 20.0000000
+Presolve removed 0 rows and 0 columns (presolve time = 6s)...
+Presolve removed 0 rows and 0 columns (presolve time = 10s)...
+Presolve removed 0 rows and 0 columns (presolve time = 15s)...
+Presolve removed 76 rows and 0 columns (presolve time = 20s)...
+Presolve removed 76 rows and 0 columns (presolve time = 26s)...
+Presolve added 0 rows and 76 columns
+Presolve time: 26.81s
+Presolved: 266263 rows, 22876 columns, 15939238 nonzeros
+Variable types: 0 continuous, 22876 integer (22876 binary)
+Root relaxation presolved: 22876 rows, 289139 columns, 15962114 nonzeros
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root relaxation presolved: 22876 rows, 289139 columns, 15962114 nonzeros
+
+Root barrier log...
+
+Ordering time: 3.83s
+
+Barrier performed 0 iterations in 50.86 seconds (72.38 work units)
+Barrier solve interrupted - model solved by another algorithm
+
+Concurrent spin time: 2.87s (can be avoided by choosing Method=3)
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    4030    7.6000000e+01   0.000000e+00   0.000000e+00     51s
+
+Root relaxation: objective 7.600000e+01, 4030 iterations, 16.96 seconds (29.99 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   76.00000    0  937   20.00000   76.00000   280%     -  144s
+H    0     0                      44.0000000   76.00000  72.7%     -  148s
+     0     0   76.00000    0  827   44.00000   76.00000  72.7%     -  222s
+     0     0   76.00000    0  852   44.00000   76.00000  72.7%     -  246s
+
+Cutting planes:
+  Clique: 539
+  Zero half: 4
+
+Explored 1 nodes (30377 simplex iterations) in 253.59 seconds (442.68 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 3: 44 20 8 
+
+Time limit reached
+Best objective 4.400000000000e+01, best bound 7.600000000000e+01, gap 72.7273%

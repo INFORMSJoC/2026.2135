@@ -1,0 +1,6 @@
+Solving instance GRID_15_15_225_420.dat ...
+  total_time_limit=3600.0s
+  heuristic_time_limit=360.0s
+  use_heuristic=True
+  valid_ineq=True
+Done. Objective=142  Gap=3.52%  Status=9  Lazycuts=81  4cycles=196  CNcuts=392  Time=3600.4s  Results -> results/results_ext_CUT_H_V.xlsx

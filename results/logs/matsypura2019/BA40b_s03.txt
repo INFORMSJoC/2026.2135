@@ -1,0 +1,113 @@
+
+================================================================
+  Flow-based LIP solver for BA40b_s03.dat
+  |V|=40, |E|=111, bipartite=False
+  use_heuristic=True, valid_ineq=True
+================================================================
+
+  Stage 1: Heuristic warm start  (budget 360s)
+  ----------------------------------------------------------
+[heuristic] starting warm-start heuristic for |V|=40 |E|=111
+[heuristic] trying 40 start vertices (sorted by decreasing eccentricity)
+[heuristic]   new best: length=13  start=3  terminal=15  (vertex 3, idx=0, time=0.0s)
+[heuristic]   new best: length=15  start=13  terminal=37  (vertex 13, idx=1, time=0.0s)
+[heuristic]   new best: length=16  start=19  terminal=37  (vertex 19, idx=2, time=0.0s)
+[heuristic]   new best: length=17  start=30  terminal=14  (vertex 30, idx=4, time=0.1s)
+[heuristic]   new best: length=18  start=14  terminal=18  (vertex 14, idx=20, time=0.2s)
+[heuristic] warm-start complete: length=18  start=14  terminal=18  total_time=0.46s
+[heuristic] warm-start path: [14, 33, 24, 7, 38, 9, 8, 23, 10, 19, 13, 16, 25, 36, 28, 20, 11, 18]
+
+  Heuristic: 18 vertices, valid=True, time=0.46s
+
+  Enumerating induced 4-cycles ...
+  106 induced 4-cycles  (0.000s)
+  Enumerating common-neighbor pairs ...
+  224 pairs with >= 2 common neighbors  (0.002s)
+
+  Stage 2: Flow MIP  (budget 3600s)
+  ----------------------------------------------------------
+  Building MIP ...
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+  Model: 493 variables, 1087 constraints
+  Warm start applied: True  (heuristic path = 18 vertices)
+
+  Solving ...
+
+
+Gurobi 13.0.0 (win64) logging started Wed Aug 26 19:07:27 2026
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 285, instruction set [SSE2|AVX|AVX2]
+Thread count: 24 physical cores, 24 logical processors, using up to 24 threads
+
+Non-default parameters:
+TimeLimit  3.5995410335999914e+03
+MIPFocus  1
+Cuts  2
+LogToConsole  0
+
+Optimize a model with 1087 rows, 493 columns and 3804 nonzeros (Max)
+Model fingerprint: 0x446b67e9
+Model has 40 linear objective coefficients
+Variable types: 262 continuous, 231 integer (231 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 2e+01]
+
+Loaded user MIP start with objective 18
+
+Presolve removed 54 rows and 0 columns
+Presolve time: 0.00s
+Presolved: 1033 rows, 493 columns, 3588 nonzeros
+Variable types: 262 continuous, 231 integer (231 binary)
+
+Root relaxation: objective 2.112903e+01, 539 iterations, 0.02 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   21.12903    0   98   18.00000   21.12903  17.4%     -    0s
+
+Cutting planes:
+  Gomory: 1
+  Lift-and-project: 1
+  MIR: 3
+  Flow cover: 50
+  Zero half: 10
+  Network: 3
+  RLT: 3
+  Relax-and-lift: 1
+  BQP: 14
+
+Explored 1 nodes (844 simplex iterations) in 0.06 seconds (0.07 work units)
+Thread count was 24 (of 24 available processors)
+
+Solution count 1: 18 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.800000000000e+01, best bound 1.800000000000e+01, gap 0.0000%
+
+================================================================
+  SUMMARY for BA40b_s03.dat
+================================================================
+  |V|=40  |E|=111  bipartite=False
+  Heuristic LB           : 18 vertices  (0.46s)
+  Warm start applied     : True
+  4-cycle cuts           : 106
+  Common-neighbor cuts   : 224
+  Model                  : 493 vars, 1087 constrs
+  Objective (LB)         : 18
+  Best bound (UB)        : 18.0000
+  MIP gap                : 0.00%
+  Gurobi status          : OPTIMAL
+  Path length            : 18 vertices
+  Path valid             : True
+  MIP solve time         : 0.05s
+  Total wall time        : 0.52s
+  Path                   : [14, 33, 24, 7, 38, 9, 8, 23, 10, 19, 13, 16, 25, 36, 28, 20, 11, 18]
+================================================================
+
