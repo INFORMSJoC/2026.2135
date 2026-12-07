@@ -8,7 +8,7 @@ Computing](https://pubsonline.informs.org/journal/ijoc) under the [MIT License](
 The software and data in this repository are a snapshot of the software and data
 that were used in the research reported on in the paper
 [The Longest Induced Path Problem: Approximation Hardness, Primal Heuristics, and MIP Formulations](https://doi.org/10.1287/ijoc.2026.2135)
-by S. Kroger and H. Validi.
+by Samuel Kroger and Hamidreza Validi.
 
 ## Cite
 
@@ -22,7 +22,7 @@ Below is the BibTex for citing this snapshot of the repository.
 
 ```
 @misc{Kroger2026,
-  author =        {S. Kroger and H. Validi},
+  author =        {Samuel Kroger and Hamidreza Validi},
   publisher =     {INFORMS Journal on Computing},
   title =         {The Longest Induced Path Problem: Approximation Hardness, Primal Heuristics, and {MIP} Formulations},
   year =          {2026},
